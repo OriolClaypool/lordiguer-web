@@ -401,6 +401,88 @@ def web_restaurant():
     return frame(SAND, body)
 
 
+
+def perfil_instagram():
+    """Un mòbil amb el perfil d'Instagram d'una casa rural i els tres posts fixos a dalt de la graella."""
+    x0, y0, w, h = 560, 110, 400, 800
+    ph = [f'<rect x="{x0}" y="{y0}" width="{w}" height="{h}" rx="54" fill="{INK}"/>',
+          f'<rect x="{x0+20}" y="{y0+20}" width="{w-40}" height="{h-40}" rx="38" fill="{PAPER}"/>']
+    # capçalera: foto de perfil, nom i bio
+    ph.append(f'<circle cx="{x0+92}" cy="{y0+118}" r="42" fill="{SAGE_INK}"/>')
+    ph.append(lines(x0 + 156, y0 + 92, [150], INK, 0, 16))
+    ph.append(lines(x0 + 156, y0 + 124, [110], SAND2, 0, 12))
+    ph.append(lines(x0 + 52, y0 + 186, [290, 220], SAND2, 26, 12))
+    ph.append(f'<rect x="{x0+52}" y="{y0+244}" width="120" height="30" rx="15" fill="{TERRA}"/>')
+    # destacats
+    for i in range(4):
+        ph.append(f'<circle cx="{x0+82+i*78}" cy="{y0+322}" r="27" fill="{PAPER2}" stroke="{INK}" stroke-width="4"/>')
+    # graella: tres fixos i la resta
+    gx, gy, gw, gh, gap = x0 + 36, y0 + 376, 106, 122, 6
+    for r in range(3):
+        for c in range(3):
+            fill = TERRA if r == 0 else (SAGE_L if (r + c) % 2 else SAND2)
+            ph.append(f'<rect x="{gx+c*(gw+gap)}" y="{gy+r*(gh+gap)}" width="{gw}" height="{gh}" fill="{fill}"/>')
+            if r == 0:
+                cx, cy = gx + c * (gw + gap) + gw - 20, gy + 20
+                ph.append(f'<circle cx="{cx}" cy="{cy}" r="9" fill="{PAPER}"/>')
+    pin = (f'<g transform="translate(1110 330) rotate(28)">'
+           f'<circle cx="0" cy="0" r="58" fill="{TERRA}"/><circle cx="-14" cy="-14" r="16" fill="{TERRA_L}"/>'
+           f'<rect x="-7" y="52" width="14" height="120" rx="7" fill="{INK}"/></g>')
+    body = sun(380, 260, 110, PAPER) + hills(650, (SAND2, SAGE_L, SAGE), 1) + "".join(ph) + pin
+    return frame(TERRA_BG, body)
+
+
+def fotos_plataformes():
+    """Tres fotos horitzontals d'una casa, en ventall i numerades: la primera és la que ven."""
+    def photo(x, y, rot, n, accent=False):
+        w, h = 520, 360
+        border = TERRA if accent else PAPER
+        house = (f'<rect x="{x+20}" y="{y+20}" width="{w-40}" height="{h-40}" fill="{TERRA_BG if accent else SAND}"/>'
+                 f'<circle cx="{x+w-110}" cy="{y+90}" r="34" fill="{TERRA if accent else PAPER}"/>'
+                 f'<path d="M{x+20} {y+250} C {x+160} {y+210} {x+300} {y+230} {x+w-20} {y+200} V{y+h-20} H{x+20}Z" fill="{SAGE_L}"/>'
+                 f'<path d="M{x+20} {y+290} C {x+200} {y+260} {x+340} {y+280} {x+w-20} {y+262} V{y+h-20} H{x+20}Z" fill="{SAGE}"/>'
+                 f'<rect x="{x+170}" y="{y+170}" width="150" height="100" fill="{PAPER}"/>'
+                 f'<polygon points="{x+158},{y+176} {x+245},{y+118} {x+332},{y+176}" fill="{TERRA_INK}"/>'
+                 f'<rect x="{x+228}" y="{y+218}" width="34" height="52" fill="{INK}"/>')
+        badge = (f'<circle cx="{x+w-26}" cy="{y+26}" r="40" fill="{INK if not accent else TERRA}" stroke="{PAPER}" stroke-width="6"/>'
+                 f'<text x="{x+w-26}" y="{y+42}" text-anchor="middle" font-family="Georgia, serif" font-size="46" fill="{PAPER}">{n}</text>')
+        return (f'<g transform="rotate({rot} {x+w/2} {y+h/2})">'
+                f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" fill="{border}"/>' + house + badge + '</g>')
+    body = (sun(1320, 200, 90, TERRA_L) + ground(760, SAND2)
+            + photo(860, 330, 9, 3) + photo(560, 300, -2, 2) + photo(250, 340, -10, 1, accent=True))
+    return frame(SAND, body)
+
+
+def ressenyes_google():
+    """Un mostrador amb una targeta amb codi QR i una bombolla amb cinc estrelles."""
+    import random
+    rnd = random.Random(11)
+    qx, qy, cell, n = 560, 380, 26, 11
+    card = [f'<path d="M520 820 L540 330 H880 L900 820Z" fill="{PAPER}"/>',
+            f'<rect x="{qx-14}" y="{qy-14}" width="{cell*n+28}" height="{cell*n+28}" fill="{PAPER2}"/>']
+    corners = ((0, 0), (0, n - 3), (n - 3, 0))
+    finder = {(r, c) for r0, c0 in corners for r in range(r0, r0 + 3) for c in range(c0, c0 + 3)}
+    quiet = {(r, c) for r0, c0 in corners for r in range(r0 - 1, r0 + 4) for c in range(c0 - 1, c0 + 4)}
+    for r in range(n):
+        for c in range(n):
+            on = (r, c) in finder or ((r, c) not in quiet and rnd.random() < 0.5)
+            if on:
+                card.append(f'<rect x="{qx+c*cell}" y="{qy+r*cell}" width="{cell}" height="{cell}" fill="{INK}"/>')
+    for r0, c0 in ((0, 0), (0, n - 3), (n - 3, 0)):
+        card.append(f'<rect x="{qx+c0*cell+cell}" y="{qy+r0*cell+cell}" width="{cell}" height="{cell}" fill="{PAPER2}"/>')
+    card.append(lines(600, 720, [220, 160], SAND2, 30, 14))
+    bubble = [f'<rect x="960" y="210" width="460" height="190" rx="28" fill="{PAPER}"/>',
+              f'<path d="M1040 396 l-20 70 l80 -70z" fill="{PAPER}"/>']
+    for i in range(5):
+        bubble.append(star(1030 + i * 80, 280, 32, TERRA))
+    bubble.append(lines(1000, 336, [300, 220], SAND2, 28, 12))
+    cup = (f'<path d="M1120 690 h130 v80 a40 40 0 0 1 -40 40 h-50 a40 40 0 0 1 -40 -40z" fill="{TERRA_INK}"/>'
+           f'<path d="M1250 712 a28 28 0 0 1 0 56" fill="none" stroke="{TERRA_INK}" stroke-width="14"/>')
+    body = (sun(300, 230, 100, PAPER) + hills(560, (SAGE_L, SAGE, SAGE_INK), 0) + ground(800, KRAFT)
+            + "".join(card) + "".join(bubble) + cup)
+    return frame(SAGE_BG, body)
+
+
 COVERS = {
     "preparar-casa-rural-sessio-fotos": casa_rural,
     "que-explicar-producte-local-xarxes": producte_xarxes,
@@ -414,6 +496,9 @@ COVERS = {
     "fotografiar-lots-de-nadal": lots_nadal,
     "videos-restaurant-sense-aturar-servei": videos_restaurant,
     "que-ha-de-tenir-web-restaurant": web_restaurant,
+    "perfil-instagram-casa-rural-tres-posts-fixos": perfil_instagram,
+    "fotos-booking-airbnb-web-mides-ordre": fotos_plataformes,
+    "mes-ressenyes-google-sense-perseguir-clients": ressenyes_google,
 }
 
 

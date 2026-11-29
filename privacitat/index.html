@@ -25,14 +25,14 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/libre-caslon-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=f8add502">
+<link rel="stylesheet" href="/assets/css/site.css?v=814af796">
 <script>(function(d){if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('js-anim');setTimeout(function(){d.classList.remove('js-anim')},2500)}})(document.documentElement)</script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@graph": [
   {
-   "@type": "Organization",
+   "@type": "ProfessionalService",
    "@id": "https://lordiguer.cat/#organitzacio",
    "name": "L’Ordiguer Estudi",
    "alternateName": "L’Ordiguer",
@@ -43,16 +43,72 @@
     "width": 512,
     "height": 512
    },
-   "email": "agenciaordiguer@gmail.com",
+   "image": "https://lordiguer.cat/assets/og/default.png",
+   "email": "hola@lordiguer.cat",
    "description": "Estudi creatiu i agència de contingut en català. Fotografia, vídeo, xarxes i web per a turisme rural, productors, cooperatives, restaurants i comerç de proximitat de Catalunya.",
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Catalunya"
-   },
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "Catalunya"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Berguedà",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "Catalunya"
+     }
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Osona",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "Catalunya"
+     }
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Lluçanès",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "Catalunya"
+     }
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Vallès Occidental",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "Catalunya"
+     }
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Barcelonès",
+     "containedInPlace": {
+      "@type": "AdministrativeArea",
+      "name": "Catalunya"
+     }
+    }
+   ],
+   "founder": [
+    {
+     "@type": "Person",
+     "name": "Oriol",
+     "jobTitle": "Vídeo, xarxes i web"
+    },
+    {
+     "@type": "Person",
+     "name": "Paula",
+     "jobTitle": "Fotografia"
+    }
+   ],
    "knowsLanguage": [
     "ca",
     "es"
    ],
+   "priceRange": "390 € – 950 €",
    "sameAs": [
     "https://www.instagram.com/estudiordiguer/"
    ]
@@ -62,7 +118,10 @@
    "@id": "https://lordiguer.cat/#web",
    "url": "https://lordiguer.cat/",
    "name": "L’Ordiguer Estudi",
-   "inLanguage": "ca",
+   "inLanguage": [
+    "ca",
+    "es"
+   ],
    "publisher": {
     "@id": "https://lordiguer.cat/#organitzacio"
    }
@@ -118,11 +177,14 @@
   <nav class="nav" aria-label="Principal">
     <a href="/serveis/">Serveis</a><a href="/portfolio/">Portfolio</a><a href="/diari/">Diari</a><a href="/qui-som/">Qui som</a>
   </nav>
-  <a class="cta-link" href="/contacte/">Parlem</a>
-  <button class="menu-btn" id="obre-menu" type="button" aria-expanded="false" aria-controls="menu-mobil">
-    Menú
-    <span class="menu-btn__lines" aria-hidden="true"><span></span><span></span></span>
-  </button>
+  <div class="site-header__end">
+    
+    <a class="cta-link" href="/contacte/">Parlem</a>
+    <button class="menu-btn" id="obre-menu" type="button" aria-expanded="false" aria-controls="menu-mobil">
+      Menú
+      <span class="menu-btn__lines" aria-hidden="true"><span></span><span></span></span>
+    </button>
+  </div>
 </header>
 <div class="menu" id="menu-mobil" hidden>
   <div class="menu__top">
@@ -138,6 +200,7 @@
     <a href="/serveis/">Serveis</a><a href="/portfolio/">Portfolio</a><a href="/diari/">Diari</a><a href="/qui-som/">Qui som</a>
     <a class="is-cta" href="/contacte/">Parlem</a>
   </nav>
+  
 </div>
 <main id="contingut">
 <nav class="crumbs" aria-label="Ruta"><ol><li><a href="/">Inici</a></li><li aria-current="page">Avís legal i privacitat</li></ol></nav>
@@ -149,10 +212,10 @@
   <div class="article-body">
     <div class="prose">
       <h2>Titular de la web</h2>
-      <p>Aquesta web, lordiguer.cat, és de [NOM I COGNOMS O RAÓ SOCIAL], amb NIF [NIF] i domicili a [ADREÇA]. Pots contactar-nos a <a href="mailto:agenciaordiguer@gmail.com">agenciaordiguer@gmail.com</a>.</p>
+      <p>Aquesta web, lordiguer.cat, és de L’Ordiguer Estudi. <span class="is-pending local-note">Falta a SITE: titular, NIF, domicili.</span> Pots contactar-nos a <a href="mailto:hola@lordiguer.cat">hola@lordiguer.cat</a>.</p>
 
       <h2>Quines dades recollim</h2>
-      <p>Només les que ens envies pel formulari de contacte: el teu nom, el correu electrònic, el nom del negoci, el sector, els serveis que t’interessen i el missatge.</p>
+      <p>Només les que ens envies pels formularis de contacte i del configurador: el teu nom, el correu electrònic, el telèfon si ens el dones, el nom del negoci i el poble, el sector, els serveis que t’interessen, quan et va bé que et truquem i el missatge.</p>
 
       <h2>Per a què les fem servir</h2>
       <p>Per respondre la teva consulta i, si ho vols, preparar-te un pressupost. No les fem servir per enviar-te publicitat ni les cedim a ningú.</p>
@@ -167,7 +230,7 @@
       <p>El temps necessari per atendre la consulta i, si arribem a treballar junts, el que marqui la normativa fiscal i comptable.</p>
 
       <h2>Els teus drets</h2>
-      <p>Pots demanar-nos en qualsevol moment l’accés, la rectificació o la supressió de les teves dades, així com oposar-te al tractament, limitar-lo o demanar-ne la portabilitat. Escriu-nos a <a href="mailto:agenciaordiguer@gmail.com">agenciaordiguer@gmail.com</a>. Si creus que no les hem tractat correctament, pots presentar una reclamació a l’Agència Espanyola de Protecció de Dades (aepd.es).</p>
+      <p>Pots demanar-nos en qualsevol moment l’accés, la rectificació o la supressió de les teves dades, així com oposar-te al tractament, limitar-lo o demanar-ne la portabilitat. Escriu-nos a <a href="mailto:hola@lordiguer.cat">hola@lordiguer.cat</a>. Si creus que no les hem tractat correctament, pots presentar una reclamació a l’Agència Espanyola de Protecció de Dades (aepd.es).</p>
 
       <h2>Galetes</h2>
       <p>Aquesta web no fa servir galetes (cookies) de seguiment, d’analítica ni de publicitat. Les tipografies i el codi s’allotgen a la mateixa web, sense serveis de tercers.</p>
@@ -185,16 +248,15 @@
     <div class="footer__contact">
       <p class="footer__lead">Si el teu projecte comparteix aquesta mirada, ens agradarà conèixer-ne la història.</p>
       <div class="email">
-        <span class="email__addr" data-email>agenciaordiguer@gmail.com</span>
+        <span class="email__addr" data-email>hola@lordiguer.cat</span>
         <button class="copy" type="button" data-copy>Copia</button>
       </div>
+      
       <p class="footer__small"><a href="https://www.instagram.com/estudiordiguer/" rel="noopener">Instagram · @estudiordiguer</a></p><p class="footer__small"><a href="https://www.instagram.com/lordiguer/" rel="noopener">Comunitat · @lordiguer</a></p>
     </div>
   </div>
   <nav class="footer__cols" aria-label="Peu de pàgina">
-    <div><p class="footer__h">Sectors</p><ul><li><a href="/turisme-rural/">Turisme rural</a></li><li><a href="/productors/">Productors i cellers</a></li><li><a href="/cooperatives/">Cooperatives</a></li><li><a href="/restaurants/">Restaurants</a></li><li><a href="/comerc-proximitat/">Comerç de proximitat</a></li></ul></div>
-    <div><p class="footer__h">Serveis</p><ul><li><a href="/fotografia/">Fotografia</a></li><li><a href="/video/">Vídeo</a></li><li><a href="/xarxes-socials/">Xarxes socials</a></li><li><a href="/disseny-web/">Disseny web</a></li><li><a href="/campanya-de-nadal/">Campanya de Nadal</a></li></ul></div>
-    <div><p class="footer__h">L’Ordiguer</p><ul><li><a href="/portfolio/">Portfolio</a></li><li><a href="/comunitat/">Comunitat</a></li><li><a href="/diari/">Diari</a></li><li><a href="/on-treballem/">On treballem</a></li><li><a href="/qui-som/">Qui som</a></li><li><a href="/contacte/">Contacte</a></li><li><a href="/configura/">Configura el projecte</a></li></ul></div>
+    <div><p class="footer__h">Sectors</p><ul><li><a href="/turisme-rural/">Turisme rural</a></li><li><a href="/productors/">Productors i cellers</a></li><li><a href="/cooperatives/">Cooperatives</a></li><li><a href="/restaurants/">Restaurants</a></li><li><a href="/comerc-proximitat/">Comerç de proximitat</a></li></ul></div><div><p class="footer__h">Serveis</p><ul><li><a href="/fotografia/">Fotografia</a></li><li><a href="/video/">Vídeo</a></li><li><a href="/xarxes-socials/">Xarxes socials</a></li><li><a href="/disseny-web/">Disseny web</a></li><li><a href="/campanya-de-nadal/">Campanya de Nadal</a></li></ul></div><div><p class="footer__h">L’Ordiguer</p><ul><li><a href="/portfolio/">Portfolio</a></li><li><a href="/comunitat/">Comunitat</a></li><li><a href="/diari/">Diari</a></li><li><a href="/on-treballem/">On treballem</a></li><li><a href="/qui-som/">Qui som</a></li><li><a href="/contacte/">Contacte</a></li><li><a href="/configura/">Configura el projecte</a></li></ul></div>
   </nav>
   <div class="footer__bar">
     <span>© 2026 L’Ordiguer Estudi</span>
@@ -203,10 +265,11 @@
   </div>
   <div class="wordmark" aria-hidden="true"><span class="marca-gran">L’Ordiguer</span></div>
 </footer>
+
 <div class="cursor-view" id="cursor-veure" aria-hidden="true">Veure</div>
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/lenis.min.js" defer></script>
-<script src="/assets/js/site.js?v=863ecb9e" defer></script>
+<script src="/assets/js/site.js?v=1e163fa6" defer></script>
 </body>
 </html>

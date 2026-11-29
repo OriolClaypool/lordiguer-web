@@ -4,9 +4,9 @@
   "path": "/contacte/",
   "nav": "contacte",
   "page_type": "ContactPage",
-  "title": "Contacte · Parlem del teu projecte | L’Ordiguer Estudi",
-  "og_title": "Parlem del teu projecte",
-  "description": "Explica’ns el teu projecte. Fotografia, vídeo, xarxes i web per a negocis del territori català. Escriu-nos a agenciaordiguer@gmail.com.",
+  "title": "Contacte · Una trucada de 20 minuts | L’Ordiguer Estudi",
+  "og_title": "Comencem per una trucada de 20 minuts",
+  "description": "El primer pas és una trucada de 20 minuts. Responem en menys de 48 hores, la proposta arriba en 3 dies feiners i el lliurament, en 7–10 dies feiners.",
   "crumbs": [["Contacte", null]],
   "priority": 0.8
 }
@@ -14,30 +14,125 @@
 <section class="page-hero">
   <div class="page-hero__text">
     <p class="eyebrow" data-intro>Contacte</p>
-    <h1 class="page-title" data-split>Parlem del teu <em>projecte</em>.</h1>
+    <h1 class="page-title" data-split>Comencem per una trucada de <em>20 minuts</em>.</h1>
   </div>
   <div class="page-hero__side">
-    <p data-intro>Explica’ns qui ets, quin negoci tens i què necessites. Responem en menys de 48 hores.</p>
+    <p data-intro>Ens expliques el negoci i què necessites, i et diem com ho faríem, quan i què costaria. Sense compromís.</p>
+    <a class="btn" href="#formulari" data-intro>Demana la trucada {{arrow}}</a>
   </div>
 </section>
 
-<section class="section section--tight" aria-label="Formulari de contacte">
+<section class="section section--tight" aria-labelledby="primer-pas">
+  <div class="split">
+    <h2 class="eyebrow split__label" id="primer-pas">El primer pas</h2>
+    <div class="split__body">
+      <p class="split__intro">Una trucada de 20 minuts, per telèfon o per videotrucada, el dia i l’hora que et vagin bé. Abans de pressupostar res volem entendre el negoci i veure si som l’equip que busques. Només et preguntarem tres coses:</p>
+      <div class="values values--3">
+        <div class="value" data-reveal><h3>Què és i on és</h3><p>El negoci, el poble i a qui ven: hostes, veïns, botigues o empreses.</p></div>
+        <div class="value" data-reveal><h3>Què vols aconseguir</h3><p>Més reserves, vendre un producte, una fitxa de Google al dia o un perfil que expliqui la casa.</p></div>
+        <div class="value" data-reveal><h3>Per a quan</h3><p>Si hi ha una data que mana: la temporada, una fira, Nadal o una obertura.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="que-passa">
+  <div class="section-head">
+    <h2 class="eyebrow" id="que-passa">Què passa quan escrius</h2>
+    <p class="section-head__note">Terminis que podem complir.</p>
+  </div>
+  <ol class="timeline timeline--steps">
+    <li data-reveal><span class="timeline__when">En menys de 48 hores</span><h3>Et responem</h3><p>Llegim el missatge i et proposem dia i hora per a la trucada.</p></li>
+    <li data-reveal><span class="timeline__when">Quan et vagi bé</span><h3>Trucada de 20 minuts</h3><p>Ens expliques el negoci i el que necessites, i resolem els dubtes.</p></li>
+    <li data-reveal><span class="timeline__when">En 3 dies feiners</span><h3>Proposta tancada</h3><p>Per escrit: què farem, quan i què costa. No comencem fins que hi estàs d’acord.</p></li>
+    <li data-reveal><span class="timeline__when">En 7–10 dies feiners</span><h3>Lliurament</h3><p>Des del dia de la sessió, les fotos i els vídeos editats, a punt per publicar.</p></li>
+  </ol>
+</section>
+
+<section class="section section--tight" aria-labelledby="graons">
+  <div class="section-head">
+    <h2 class="eyebrow" id="graons">Tres punts de partida</h2>
+    <a class="text-link" href="/serveis/#preus">Què inclou cada un {{arrow}}</a>
+  </div>
+  <ul class="tiers">
+    <li class="tier" data-reveal>
+      <p class="offer__tag">Per començar</p>
+      <h3 class="tier__name">Fotos i fitxa de Google</h3>
+      <p class="tier__price"><small>Des de</small> {{preu:per-comencar}}</p>
+      <p class="tier__desc">Mitja jornada de fotografia i la fitxa de Google posada a punt.</p>
+    </li>
+    <li class="tier" data-reveal>
+      <p class="offer__tag">Foto, vídeo i perfil</p>
+      <h3 class="tier__name">Un dia al teu negoci</h3>
+      <p class="tier__price"><small>Des de</small> {{preu:foto-video}}</p>
+      <p class="tier__desc">Tot l’anterior, amb 4 reels i l’Instagram al dia: foto de perfil, bio i destacats.</p>
+    </li>
+    <li class="tier" data-reveal>
+      <p class="offer__tag">Complet</p>
+      <h3 class="tier__name">El perfil complet</h3>
+      <p class="tier__price"><small>Des de</small> {{preu:complet}}</p>
+      <p class="tier__desc">Tot l’anterior, amb tres publicacions fixades i històries de reserves.</p>
+    </li>
+  </ul>
+  <x-obertura><p class="tiers__note">Preus d’obertura, sense IVA, per als cinc primers projectes i fins al {{obertura-fins}}.</p></x-obertura>
+</section>
+
+<section class="section section--tight" aria-labelledby="casos">
+  <div class="section-head">
+    <h2 class="eyebrow" id="casos">La feina, explicada</h2>
+    <a class="text-link" href="/portfolio/">Tot el portfolio {{arrow}}</a>
+  </div>
+  <x-part name="cases"></x-part>
+</section>
+
+<section class="section" aria-labelledby="preguntes">
+  <div class="split">
+    <h2 class="eyebrow split__label" id="preguntes">Dubtes freqüents</h2>
+    <div class="split__body">
+      <div class="faq">
+        <details class="faq__item">
+          <summary>He de tenir clar què necessito?</summary>
+          <div class="faq__answer">No. Per això comencem per la trucada: amb el que ens expliquis, et diem per on començaríem i per què.</div>
+        </details>
+        <details class="faq__item">
+          <summary>Quant costa?</summary>
+          <div class="faq__answer">Tens tres punts de partida, i cada un inclou l’anterior: des de {{preu:per-comencar}}, des de {{preu:foto-video}} i des de {{preu:complet}}, sense IVA. Després de la trucada, et fem un pressupost tancat.</div>
+        </details>
+        <details class="faq__item">
+          <summary>Treballeu a tot Catalunya?</summary>
+          <div class="faq__answer">Sí. El desplaçament és inclòs fins a 30&nbsp;km de Terrassa o de Bagà. Més enllà, 0,40&nbsp;€ per quilòmetre.</div>
+        </details>
+        <details class="faq__item">
+          <summary>Com es paga?</summary>
+          <div class="faq__answer">La meitat en reservar la data i la resta en el lliurament.</div>
+        </details>
+        <details class="faq__item">
+          <summary>En quina llengua treballeu?</summary>
+          <div class="faq__answer">En català i en castellà, també els textos per a la web i les xarxes.</div>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight" id="formulari" aria-labelledby="formulari-titol">
   <div class="contact">
     <div class="contact__info">
-      <p>Treballem amb pocs clients a la vegada per poder fer-ho bé. Abans de pressupostar res, ens agrada entendre el projecte i veure si encaixem.</p>
-      <p>Prefereixes anar pas a pas? <a href="/configura/">Configura el teu projecte</a> en sis preguntes.</p>
+      <h2 class="eyebrow" id="formulari-titol">Demana la trucada</h2>
+      <p>Quatre línies són suficients. Et responem en menys de 48 hores per quedar.</p>
       <div class="email">
         <span class="email__addr" data-email>{{email}}</span>
         <button class="copy" type="button" data-copy>Copia</button>
       </div>
+      <x-part name="telefon"></x-part>
       <x-part name="instagram-estudi"></x-part>
-      <p class="pull">Treballem amb qui té alguna cosa a explicar.</p>
+      <p>Prefereixes anar pas a pas? <a href="/configura/">Configura el teu projecte</a> en sis preguntes.</p>
     </div>
 
     <div class="contact__form">
-      <form class="form" id="formulari-contacte" action="https://formsubmit.co/{{email}}" method="POST" data-endpoint="https://formsubmit.co/ajax/{{email}}" data-email="{{email}}">
+      <form class="form" id="formulari-contacte" action="https://formsubmit.co/{{email-formulari}}" method="POST" data-endpoint="https://formsubmit.co/ajax/{{email-formulari}}" data-email="{{email}}">
         <input type="hidden" name="_next" value="https://lordiguer.cat/contacte/gracies/">
-        <input type="hidden" name="_subject" value="Nou missatge des de lordiguer.cat">
+        <input type="hidden" name="_subject" value="Petició de trucada des de lordiguer.cat">
         <input type="hidden" name="_template" value="table">
         <div class="hp" aria-hidden="true">
           <label for="camp-honey">No omplis aquest camp</label>
@@ -57,38 +152,29 @@
 
         <div class="form__row">
           <div class="field">
-            <label for="camp-negoci">Negoci o projecte (opcional)</label>
-            <input id="camp-negoci" name="negoci" type="text" autocomplete="organization">
+            <label for="camp-telefon">Telèfon (opcional)</label>
+            <input id="camp-telefon" name="telefon" type="tel" autocomplete="tel" inputmode="tel">
           </div>
           <div class="field">
-            <label for="camp-sector">Sector (opcional)</label>
-            <select id="camp-sector" name="sector">
-              <option value="">Tria’n un</option>
-              <option>Turisme rural</option>
-              <option>Productor o celler</option>
-              <option>Cooperativa o agrupació</option>
-              <option>Restaurant</option>
-              <option>Comerç de proximitat</option>
-              <option>Un altre</option>
-            </select>
+            <label for="camp-negoci">Negoci i poble</label>
+            <input id="camp-negoci" name="negoci" type="text" autocomplete="organization" placeholder="Per exemple, una casa rural a Bagà">
           </div>
+        </div>
+
+        <div class="field">
+          <label for="camp-missatge">Què necessites?</label>
+          <textarea class="is-short" id="camp-missatge" name="missatge" required placeholder="En poques línies: què vols aconseguir i per a quan."></textarea>
         </div>
 
         <fieldset class="field">
-          <legend>Què necessites?</legend>
+          <legend>Quan et va bé que et truquem?</legend>
           <div class="chips">
-            <label class="chip"><input type="checkbox" name="serveis" value="Fotografia" id="servei-fotografia"><span>Fotografia</span></label>
-            <label class="chip"><input type="checkbox" name="serveis" value="Vídeo" id="servei-video"><span>Vídeo</span></label>
-            <label class="chip"><input type="checkbox" name="serveis" value="Xarxes socials" id="servei-xarxes"><span>Xarxes socials</span></label>
-            <label class="chip"><input type="checkbox" name="serveis" value="Web" id="servei-web"><span>Web</span></label>
-            <label class="chip"><input type="checkbox" name="serveis" value="Encara no ho sé" id="servei-no-ho-se"><span>Encara no ho sé</span></label>
+            <label class="chip"><input type="radio" name="trucada" value="Matí"><span>Matí</span></label>
+            <label class="chip"><input type="radio" name="trucada" value="Migdia"><span>Migdia</span></label>
+            <label class="chip"><input type="radio" name="trucada" value="Tarda"><span>Tarda</span></label>
+            <label class="chip"><input type="radio" name="trucada" value="Per correu" checked><span>Prefereixo per correu</span></label>
           </div>
         </fieldset>
-
-        <div class="field">
-          <label for="camp-missatge">Missatge</label>
-          <textarea id="camp-missatge" name="missatge" required placeholder="Explica’ns el projecte, les dates i el que t’agradaria aconseguir."></textarea>
-        </div>
 
         <label class="check" for="camp-privacitat">
           <input type="checkbox" id="camp-privacitat" name="privacitat" value="Acceptada" required>
@@ -96,7 +182,7 @@
         </label>
 
         <div class="form__foot">
-          <button class="btn" type="submit">Envia el missatge {{arrow}}</button>
+          <button class="btn" type="submit">Demana la trucada {{arrow}}</button>
           <p class="form__status" id="estat-formulari" role="status" aria-live="polite"></p>
         </div>
       </form>

@@ -14,7 +14,11 @@ La web es genera amb `python3 _build/build.py` (només Python, sense dependènci
 - Capçalera, peu, menú i dades de contacte: `_build/build.py` (constants `SITE`, `NAV`, `SECTORS`, `SERVICES`).
 - Icones: dibuixades a mà a `build.py` (constant `ICONS`). Les dels serveis i sectors es posen soles; en qualsevol pàgina es poden inserir amb `{{icon:nom}}`.
 - Diari: cada article porta `tags` (temes del filtre, vegeu `TOPICS` a `build.py`) i, si cal, `"featured": true` per sortir destacat a dalt.
-- Portades del Diari: il·lustracions generades amb `_build/portades.py` (cal Playwright). La imatge final és `assets/covers/<article>.jpg`; si no n’hi ha, l’article fa servir la foto del bloc `image`.
+- Portades del Diari: il·lustracions generades amb `_build/portades.py` (cal Playwright). La imatge final és `assets/covers/<article>.jpg`; si no n’hi ha, l’article fa servir la foto del bloc `image`. Cada article porta el text alternatiu de la portada a `cover_alt`.
+- Imatges per compartir (1200 × 630): `_build/og.py` (cal Playwright) fa les que falten a `assets/og/<id>.png` amb el títol per compartir de cada pàgina.
+- Versió en castellà: pàgines a `_build/es/pages/` i blocs a `_build/es/parts/`. Cada pàgina diu a `"alt"` quina és la seva parella en català; el generador hi posa l’hreflang recíproc (ca, es i x-default), l’enllaç d’idioma de la capçalera i les dues adreces al sitemap.
+- Dades de l’estudi a `SITE` (`build.py`): correu públic (`email`), adreça dels formularis (`email_formulari`), telèfon amb WhatsApp (`telefon`; buit, no surt enlloc, tampoc el botó fix del mòbil) i titular, NIF i domicili per a l’avís legal.
+- Notes i blocs que només s’han de veure en local: classe `is-pending`. Les seccions amb classe `needs-media` no surten a la web publicada mentre totes les seves fotos siguin pendents.
 - Infografies dins dels articles i de les pàgines de servei: components `.fig` d’`assets/css/site.css` (comparació, formats, mesos, calendari, camí en passos, dia i sol, temes, esquema amb números, una jornada i diverses peces). Copia’n un d’un article i canvia’n els textos.
 - Estils: `assets/css/site.css`. Animacions i formulari: `assets/js/site.js`.
 

@@ -23,7 +23,22 @@ SRC = ROOT / "_build"
 SITE = {
     "name": "L’Ordiguer Estudi",
     "base": "https://lordiguer.cat",
-    "email": "agenciaordiguer@gmail.com",
+    # Correu de l’estudi: surt al peu, a Contacte, a l’avís legal i a les dades per a Google.
+    "email": "hola@lordiguer.cat",
+    # Adreça on FormSubmit envia els dos formularis (Contacte i Configura). Ja està activada.
+    # Si hi poses hola@lordiguer.cat, el primer missatge que arribi demanarà activar-la des d’aquell correu.
+    "email_formulari": "agenciaordiguer@gmail.com",
+    # Telèfon de l’estudi, amb WhatsApp Business, tal com s’ha de veure: "+34 600 00 00 00".
+    # Mentre sigui buit, no surt enlloc: ni al peu, ni a Contacte, ni el botó fix del mòbil.
+    "telefon": "",
+    "whatsapp": True,  # el número té WhatsApp Business
+    # Titular de la web per a l’avís legal (/privacitat/): nom i cognoms, NIF i domicili.
+    # Mentre en falti algun, la frase surt sense aquestes dades i el generador ho avisa.
+    "titular": "",
+    "nif": "",
+    "domicili": "",
+    # Fundadors, per a les dades estructurades (JSON-LD).
+    "fundadors": [("Oriol", "Vídeo, xarxes i web"), ("Paula", "Fotografia")],
     # Comptes d’Instagram, sense @. El de l’Estudi surt al peu, a Contacte i a les dades per a Google;
     # el de la Comunitat, a la pàgina de la Comunitat i al peu. Mentre l’Estudi no en tingui, deixa-ho buit.
     "instagram_estudi": "estudiordiguer",
@@ -40,7 +55,7 @@ SITE = {
 # {{preu-normal:clau}} és el normal i <x-obertura>…</x-obertura> només surt durant l’obertura.
 # Quan s’acabi l’obertura (o arribin els cinc primers projectes), posa "activa": False i torna a generar la web.
 OBERTURA = {"activa": True, "fins": datetime.date(2027, 3, 31), "fins_text": "31 de març del 2027",
-            "descompte": 20}
+            "fins_text_es": "31 de marzo de 2027", "descompte": 20}
 PREUS = {
     "per-comencar": {"normal": 490, "obertura": 390},
     "foto-video": {"normal": 890, "obertura": 710},
@@ -75,6 +90,64 @@ SERVICES = [
 SEASONAL = [
     ("Campanya de Nadal", "/campanya-de-nadal/", ""),
 ]
+
+# Casos del portfolio. Surten al peu de la versió en castellà i a les crides «Cas següent».
+CASES = [
+    ("El Permanyer", "/portfolio/el-permanyer/", "Turisme rural · Fotografia, vídeo i perfil"),
+    ("La panera de Nadal d’Arrela’t", "/portfolio/panera-de-nadal-arrelat/", "Producte local · Fotografia"),
+]
+
+# ---------------------------------------------------------------- castellà
+# Les pàgines en castellà són a _build/es/pages (blocs compartits a _build/es/parts). Cada una diu a
+# "alt" quina és la seva pàgina en català: el generador hi posa l’hreflang recíproc (ca, es i x-default).
+NAV_ES = [
+    ("serveis", "Servicios", "/es/servicios/"),
+    ("portfolio", "Casos", "/es/#casos"),
+]
+SECTORS_ES = [
+    ("Turismo rural", "/es/turismo-rural/", "Casas rurales, masías y pequeños hoteles."),
+    ("Productores y bodegas", "/es/productores/", "Bodegas, queserías, obradores y fincas."),
+    ("Cooperativas", "/es/cooperativas/", "Cooperativas agrarias y agrupaciones de productores."),
+    ("Restaurantes", "/es/restaurantes/", "Cocina de territorio y de km 0."),
+    ("Comercio de proximidad", "/es/comercio-de-proximidad/", "Tiendas de producto local y obradores."),
+]
+CASES_ES = [
+    ("El Permanyer", "/es/portfolio/el-permanyer/", "Turismo rural · Fotografía, vídeo y perfil"),
+    ("La cesta de Navidad de Arrela’t", "/es/portfolio/cesta-de-navidad-arrelat/", "Producto local · Fotografía"),
+]
+
+# Textos de la capçalera, el peu i el formulari en cada idioma.
+UI = {
+    "ca": {
+        "home": "/", "home_label": "Inici", "contact": "/contacte/", "cta": "Parlem",
+        "logo_label": "L’Ordiguer Estudi, inici", "nav_label": "Principal", "menu": "Menú",
+        "close": "Tanca", "menu_label": "Menú mòbil", "skip": "Salta al contingut",
+        "crumbs": "Ruta", "copy": "Copia", "footer_label": "Peu de pàgina",
+        "footer_lead": "Si el teu projecte comparteix aquesta mirada, ens agradarà conèixer-ne la història.",
+        "legal": "Avís legal i privacitat", "made": "Fet amb cura al territori català.",
+        "big": "Parlem", "big_label": "Parlem?", "view": "Veure", "phone": "Telèfon i WhatsApp",
+        "wa_fix": "WhatsApp", "wa_fix_label": "Escriu-nos per WhatsApp",
+        "wa_text": "Hola! Us escric des de lordiguer.cat.",
+        "lang_other": "es", "lang_short": "ES", "lang_long": "Castellano", "lang_title": "Versión en castellano",
+    },
+    "es": {
+        "home": "/es/", "home_label": "Inicio", "contact": "/es/contacto/", "cta": "Hablemos",
+        "logo_label": "L’Ordiguer Estudi, inicio", "nav_label": "Principal", "menu": "Menú",
+        "close": "Cerrar", "menu_label": "Menú móvil", "skip": "Saltar al contenido",
+        "crumbs": "Ruta", "copy": "Copiar", "footer_label": "Pie de página",
+        "footer_lead": "Si tu proyecto comparte esta mirada, nos gustará conocer su historia.",
+        "legal": "Aviso legal y privacidad", "made": "Hecho con cuidado en el territorio catalán.",
+        "big": "Hablemos", "big_label": "¿Hablemos?", "view": "Ver", "phone": "Teléfono y WhatsApp",
+        "wa_fix": "WhatsApp", "wa_fix_label": "Escríbenos por WhatsApp",
+        "wa_text": "¡Hola! Os escribo desde lordiguer.cat.",
+        "lang_other": "ca", "lang_short": "CA", "lang_long": "Català", "lang_title": "Versió en català",
+    },
+}
+
+# Pàgines amb el botó fix de WhatsApp al mòbil (només surt si hi ha telèfon a SITE):
+# les de servei i de sector, en català i en castellà, i les de servei de cada comarca.
+WA_PAGES = ({href for _, href, _ in SECTORS + SERVICES + SEASONAL + SECTORS_ES}
+            | {"/serveis/", "/es/servicios/"})
 
 # Adreces de la web anterior que ara redirigeixen a la pàgina nova.
 REDIRECTS = {
@@ -112,6 +185,8 @@ ICON_FOR_HREF = {
     "/fotografia/": "fotografia", "/video/": "video", "/xarxes-socials/": "xarxes-socials",
     "/disseny-web/": "disseny-web", "/turisme-rural/": "turisme-rural", "/productors/": "productors",
     "/cooperatives/": "cooperatives", "/restaurants/": "restaurants", "/comerc-proximitat/": "comerc-proximitat",
+    "/es/turismo-rural/": "turisme-rural", "/es/productores/": "productors", "/es/cooperativas/": "cooperatives",
+    "/es/restaurantes/": "restaurants", "/es/comercio-de-proximidad/": "comerc-proximitat",
 }
 
 
@@ -148,6 +223,8 @@ def add_icons(body):
 
 TODAY = datetime.date.today()
 SLOTS = {}  # slot -> {ratio, label, pages, status}
+ALTERNATES = {}  # adreça -> {"ca": adreça en català, "es": adreça en castellà}
+PAGE_IDS = {}  # adreça -> id de la pàgina (per a les imatges per compartir)
 
 
 # ---------------------------------------------------------------- utilities
@@ -265,7 +342,7 @@ def expand_slots(body, page_path):
 
 # Contenidors d’una foto: si la foto és pendent, s’amaga tot el contenidor (amb el peu de foto).
 PENDING_BOX = re.compile(r'<(?:figure|div|a)\b[^>]*?\bclass="(?:[^"]*\s)?'
-                         r'(?:hero-media|frame|person__media|feature__media|post-card__cover)(?=[\s"])')
+                         r'(?:hero-media|frame|person__media|feature__media|post-card__cover|case-card__media)(?=[\s"])')
 
 
 def hide_pending(body, page_path):
@@ -336,7 +413,11 @@ def cover_html(a, eager=False, cls="fill"):
     url = cover_url(a)
     if url:
         loading = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy"'
-        return (f'<img class="{cls}" src="{url}" alt="" width="1600" height="1000" {loading} decoding="async">')
+        alt = a.get("cover_alt")
+        if not alt:
+            print(f"Avís: la portada de {a['id']} no té text alternatiu (cover_alt a les metadades).")
+            alt = ""
+        return (f'<img class="{cls}" src="{url}" alt="{esc(alt)}" width="1600" height="1000" {loading} decoding="async">')
     extra = " eager" if eager else ""
     return (f'<x-img slot="{a["image"]}" ratio="16/10" alt="{esc(a["image_alt"])}" '
             f'label="{esc(a["image_alt"])}"{extra}></x-img>')
@@ -440,24 +521,76 @@ def preu(clau, quin=None):
     return euros(p[quin])
 
 
-def fill_prices(body):
+def fill_prices(body, lang="ca"):
     body = re.sub(r"\{\{preu:([a-z-]+)\}\}", lambda m: preu(m.group(1)), body)
     body = re.sub(r"\{\{preu-normal:([a-z-]+)\}\}", lambda m: preu(m.group(1), "normal"), body)
-    body = body.replace("{{obertura-fins}}", OBERTURA["fins_text"])
+    body = body.replace("{{obertura-fins}}", OBERTURA["fins_text_es" if lang == "es" else "fins_text"])
     body = body.replace("{{descompte}}", f"{OBERTURA['descompte']}\u00a0%")
     if obertura_activa():
         return re.sub(r"</?x-obertura>", "", body)
     return re.sub(r"<x-obertura>.*?</x-obertura>", "", body, flags=re.S)
 
 
+def phone_digits():
+    """El telèfon només amb xifres i el prefix (34…), per als enllaços tel: i wa.me."""
+    digits = re.sub(r"\D", "", SITE.get("telefon", ""))
+    if digits and len(digits) == 9:
+        digits = "34" + digits
+    return digits
+
+
+def whatsapp_url(lang="ca"):
+    if not (SITE.get("telefon") and SITE.get("whatsapp")):
+        return ""
+    from urllib.parse import quote
+    return f"https://wa.me/{phone_digits()}?text={quote(UI[lang]['wa_text'])}"
+
+
+def phone_block(lang="ca", cls="contact-direct"):
+    """Telèfon i WhatsApp de l’estudi. Sense número a SITE, no surt res."""
+    if not SITE.get("telefon"):
+        return ""
+    tel = f'<a href="tel:+{phone_digits()}">{esc(SITE["telefon"])}</a>'
+    wa = ""
+    if SITE.get("whatsapp"):
+        label = "Escriu-nos per WhatsApp" if lang == "ca" else "Escríbenos por WhatsApp"
+        wa = f' <a class="text-link" href="{whatsapp_url(lang)}" rel="noopener">{label} {ARROW}</a>'
+    return f'<p class="{cls}"><span class="{cls.split()[-1]}__label">{UI[lang]["phone"]}</span> {tel}{wa}</p>'
+
+
+def holder_sentence():
+    """Primera frase de l’avís legal, amb les dades fiscals de SITE quan hi són totes."""
+    t, n, d = SITE.get("titular"), SITE.get("nif"), SITE.get("domicili")
+    if t and n and d:
+        return f"Aquesta web, lordiguer.cat, és de {esc(t)}, amb NIF {esc(n)} i domicili a {esc(d)}."
+    missing = [k for k, v in (("titular", t), ("NIF", n), ("domicili", d)) if not v]
+    print(f"Avís: a l’avís legal hi falten dades del titular ({', '.join(missing)}); omple-les a SITE.")
+    return ("Aquesta web, lordiguer.cat, és de L’Ordiguer Estudi."
+            f' <span class="is-pending local-note">Falta a SITE: {", ".join(missing)}.</span>')
+
+
 def expand_parts(body, ctx):
+    lang = ctx.get("lang", "ca")
+
     def part(m):
         attrs = parse_attrs(m.group(1))
         name = attrs["name"]
         if name == "sectors":
-            return link_cards(SECTORS, ctx.get("path"))
+            return link_cards(SECTORS_ES if lang == "es" else SECTORS, ctx.get("path"))
         if name == "services":
             return link_cards(SERVICES, ctx.get("path"))
+        if name == "cases":
+            return link_cards(CASES_ES if lang == "es" else CASES, ctx.get("path"))
+        if name == "telefon":
+            return phone_block(lang)
+        if name == "whatsapp-btn":
+            url = whatsapp_url(lang)
+            if not url:
+                return ""
+            label = "O escriu-nos per WhatsApp" if lang == "ca" else "O escríbenos por WhatsApp"
+            return f'<a class="text-link" href="{url}" rel="noopener">{label} {ARROW}</a>'
+        if name == "titular":
+            return holder_sentence()
         if name == "diari-cards":
             return article_cards(ctx["articles"], int(attrs.get("limit", 2)), "community" in attrs)
         if name == "diari-index":
@@ -475,6 +608,8 @@ def expand_parts(body, ctx):
         if name == "comarca-options":
             return comarca_options()
         path = SRC / "parts" / f"{name}.html"
+        if lang == "es" and (SRC / "es" / "parts" / f"{name}.html").exists():
+            path = SRC / "es" / "parts" / f"{name}.html"
         if not path.exists():
             raise SystemExit(f"No trobo el bloc {name} ({path})")
         return path.read_text(encoding="utf-8")
@@ -482,47 +617,74 @@ def expand_parts(body, ctx):
         body = re.sub(r"<x-part\s+([^>]*)></x-part>", part, body)
     body = body.replace("{{ig-comunitat-url}}", ig_url(SITE["instagram_comunitat"]))
     body = body.replace("{{ig-comunitat}}", SITE["instagram_comunitat"])
-    return fill_prices(body.replace("{{email}}", SITE["email"]).replace("{{arrow}}", ARROW))
+    body = body.replace("{{ig-estudi-url}}", ig_url(SITE["instagram_estudi"]))
+    body = body.replace("{{ig-estudi}}", SITE["instagram_estudi"])
+    body = body.replace("{{email-formulari}}", SITE["email_formulari"])
+    return fill_prices(body.replace("{{email}}", SITE["email"]).replace("{{arrow}}", ARROW), lang)
 
 
 # ---------------------------------------------------------------- layout
 
-def header_html(current):
+def lang_link(meta, where="header"):
+    """Enllaç a la mateixa pàgina en l’altre idioma, si n’hi ha."""
+    lang = meta.get("lang", "ca")
+    alts = ALTERNATES.get(meta["path"])
+    if not alts:
+        return ""
+    t = UI[lang]
+    other = t["lang_other"]
+    href = alts[other]
+    if where == "menu":
+        return f'<a class="menu__lang" href="{href}" hreflang="{other}" lang="{other}">{t["lang_long"]}</a>'
+    return (f'<a class="lang-link" href="{href}" hreflang="{other}" lang="{other}" '
+            f'title="{t["lang_title"]}">{t["lang_short"]}</a>')
+
+
+def header_html(meta):
+    current = meta.get("nav")
+    lang = meta.get("lang", "ca")
+    t = UI[lang]
+    nav = NAV_ES if lang == "es" else NAV
     links = []
-    for key, label, href in NAV:
+    for key, label, href in nav:
         cur = ' aria-current="page"' if key == current else ""
         links.append(f'<a href="{href}"{cur}>{label}</a>')
     cta_cur = ' aria-current="page"' if current == "contacte" else ""
-    mobile = "".join(f'<a href="{href}">{label}</a>' for _, label, href in NAV)
+    mobile = "".join(f'<a href="{href}">{label}</a>' for _, label, href in nav)
+    sub = "Estudi"
     return f"""<header class="site-header" id="capcalera">
-  <a class="logo" href="/" aria-label="L’Ordiguer Estudi, inici">
+  <a class="logo" href="{t['home']}" aria-label="{t['logo_label']}">
     <span class="logo__name">L’Ordiguer</span>
     <span class="logo__bar" aria-hidden="true"></span>
-    <span class="logo__sub">Estudi</span>
+    <span class="logo__sub">{sub}</span>
   </a>
-  <nav class="nav" aria-label="Principal">
+  <nav class="nav" aria-label="{t['nav_label']}">
     {''.join(links)}
   </nav>
-  <a class="cta-link" href="/contacte/"{cta_cur}>Parlem</a>
-  <button class="menu-btn" id="obre-menu" type="button" aria-expanded="false" aria-controls="menu-mobil">
-    Menú
-    <span class="menu-btn__lines" aria-hidden="true"><span></span><span></span></span>
-  </button>
+  <div class="site-header__end">
+    {lang_link(meta)}
+    <a class="cta-link" href="{t['contact']}"{cta_cur}>{t['cta']}</a>
+    <button class="menu-btn" id="obre-menu" type="button" aria-expanded="false" aria-controls="menu-mobil">
+      {t['menu']}
+      <span class="menu-btn__lines" aria-hidden="true"><span></span><span></span></span>
+    </button>
+  </div>
 </header>
 <div class="menu" id="menu-mobil" hidden>
   <div class="menu__top">
     <span class="logo">
       <span class="logo__name">L’Ordiguer</span>
       <span class="logo__bar" aria-hidden="true"></span>
-      <span class="logo__sub">Estudi</span>
+      <span class="logo__sub">{sub}</span>
     </span>
-    <button class="menu__close" id="tanca-menu" type="button">Tanca</button>
+    <button class="menu__close" id="tanca-menu" type="button">{t['close']}</button>
   </div>
-  <nav class="menu__links" aria-label="Menú mòbil">
-    <a href="/">Inici</a>
+  <nav class="menu__links" aria-label="{t['menu_label']}">
+    <a href="{t['home']}">{t['home_label']}</a>
     {mobile}
-    <a class="is-cta" href="/contacte/">Parlem</a>
+    <a class="is-cta" href="{t['contact']}">{t['cta']}</a>
   </nav>
+  {lang_link(meta, "menu")}
 </div>"""
 
 
@@ -534,51 +696,76 @@ def footer_instagram():
     return "".join(f'<p class="footer__small">{l}</p>' for l in links)
 
 
-def footer_html():
+def footer_html(lang="ca"):
+    t = UI[lang]
+
     def col(title, items):
         lis = "".join(f'<li><a href="{href}">{esc(label)}</a></li>' for label, href, _ in items)
         return f'<div><p class="footer__h">{title}</p><ul>{lis}</ul></div>'
-    studio = [("Portfolio", "/portfolio/", ""), ("Comunitat", "/comunitat/", ""),
-              ("Diari", "/diari/", ""), ("On treballem", "/on-treballem/", ""),
-              ("Qui som", "/qui-som/", ""), ("Contacte", "/contacte/", ""),
-              ("Configura el projecte", "/configura/", "")]
-    letters = "".join(f'<span aria-hidden="true">{c}</span>' for c in "Parlem")
+    if lang == "es":
+        cols = (col("Sectores", SECTORS_ES)
+                + col("Casos", CASES_ES)
+                + col("L’Ordiguer", [("Servicios", "/es/servicios/", ""), ("Contacto", "/es/contacto/", ""),
+                                     ("Web en catalán", "/", "")]))
+    else:
+        studio = [("Portfolio", "/portfolio/", ""), ("Comunitat", "/comunitat/", ""),
+                  ("Diari", "/diari/", ""), ("On treballem", "/on-treballem/", ""),
+                  ("Qui som", "/qui-som/", ""), ("Contacte", "/contacte/", ""),
+                  ("Configura el projecte", "/configura/", "")]
+        cols = col('Sectors', SECTORS) + col('Serveis', SERVICES + SEASONAL) + col('L’Ordiguer', studio)
+    letters = "".join(f'<span aria-hidden="true">{c}</span>' for c in t["big"])
     return f"""<footer class="site-footer">
   <div class="footer__grid">
-    <a class="big-cta" href="/contacte/" aria-label="Parlem?">{letters}<span class="q" aria-hidden="true">?</span></a>
+    <a class="big-cta" href="{t['contact']}" aria-label="{t['big_label']}">{letters}<span class="q" aria-hidden="true">?</span></a>
     <div class="footer__contact">
-      <p class="footer__lead">Si el teu projecte comparteix aquesta mirada, ens agradarà conèixer-ne la història.</p>
+      <p class="footer__lead">{t['footer_lead']}</p>
       <div class="email">
         <span class="email__addr" data-email>{SITE['email']}</span>
-        <button class="copy" type="button" data-copy>Copia</button>
+        <button class="copy" type="button" data-copy>{t['copy']}</button>
       </div>
+      {phone_block(lang, "footer__small footer__phone")}
       {footer_instagram()}
     </div>
   </div>
-  <nav class="footer__cols" aria-label="Peu de pàgina">
-    {col('Sectors', SECTORS)}
-    {col('Serveis', SERVICES + SEASONAL)}
-    {col('L’Ordiguer', studio)}
+  <nav class="footer__cols" aria-label="{t['footer_label']}">
+    {cols}
   </nav>
   <div class="footer__bar">
     <span>© {TODAY.year} L’Ordiguer Estudi</span>
-    <a href="/privacitat/">Avís legal i privacitat</a>
-    <span>Fet amb cura al territori català.</span>
+    <a href="/privacitat/">{t['legal']}</a>
+    <span>{t['made']}</span>
   </div>
   <div class="wordmark" aria-hidden="true"><span class="marca-gran">L’Ordiguer</span></div>
 </footer>"""
 
 
-def crumbs_html(crumbs):
+def wa_fixed(meta):
+    """Botó fix i discret de WhatsApp al mòbil, a les pàgines de servei i de sector."""
+    path = meta["path"]
+    local_service = path.startswith(HUB) and path.rstrip("/").rsplit("/", 1)[-1] in SERVICE_KEYS
+    if not (path in WA_PAGES or local_service):
+        return ""
+    url = whatsapp_url(meta.get("lang", "ca"))
+    if not url:
+        return ""
+    t = UI[meta.get("lang", "ca")]
+    return (f'<a class="wa-fix" href="{url}" rel="noopener" aria-label="{t["wa_fix_label"]}">'
+            f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.8z"/>'
+            f'<path d="M9.2 8.6c.2 2.6 3 5.4 5.6 5.6l1-1.2-1.8-.9-.8.8c-1-.4-2-1.4-2.4-2.4l.8-.8-.9-1.8z"/></svg>'
+            f'<span>{t["wa_fix"]}</span></a>')
+
+
+def crumbs_html(crumbs, lang="ca"):
     if not crumbs:
         return ""
-    items = ['<li><a href="/">Inici</a></li>']
+    t = UI[lang]
+    items = [f'<li><a href="{t["home"]}">{t["home_label"]}</a></li>']
     for label, href in crumbs:
         if href:
             items.append(f'<li><a href="{href}">{esc(label)}</a></li>')
         else:
             items.append(f'<li aria-current="page">{esc(label)}</li>')
-    return f'<nav class="crumbs" aria-label="Ruta"><ol>{"".join(items)}</ol></nav>'
+    return f'<nav class="crumbs" aria-label="{t["crumbs"]}"><ol>{"".join(items)}</ol></nav>'
 
 
 def faq_entities(body):
@@ -587,30 +774,56 @@ def faq_entities(body):
              "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in items]
 
 
+BASE_COMARQUES = ["Berguedà", "Osona", "Lluçanès", "Vallès Occidental", "Barcelonès"]
+
+
+def price_range():
+    """Del graó més petit al més gran, amb els preus que es veuen ara a la web."""
+    keys = ["per-comencar", "foto-video", "complet"]
+    lo, hi = preu(keys[0]), preu(keys[-1])
+    return f"{lo} – {hi}".replace(" ", " ")
+
+
+def business_entity(org_id):
+    base = SITE["base"]
+    area = [{"@type": "AdministrativeArea", "name": "Catalunya"}]
+    area += [{"@type": "AdministrativeArea", "name": n,
+              "containedInPlace": {"@type": "AdministrativeArea", "name": "Catalunya"}} for n in BASE_COMARQUES]
+    same = [ig_url(h) for h in (SITE["instagram_estudi"],) if h]
+    entity = {
+        "@type": "ProfessionalService",
+        "@id": org_id,
+        "name": SITE["name"],
+        "alternateName": "L’Ordiguer",
+        "url": base + "/",
+        "logo": {"@type": "ImageObject", "url": base + "/assets/icons/icon-512.png",
+                 "width": 512, "height": 512},
+        "image": base + "/assets/og/default.png",
+        "email": SITE["email"],
+        "description": SITE["description"],
+        "areaServed": area,
+        "founder": [{"@type": "Person", "name": n, "jobTitle": role} for n, role in SITE["fundadors"]],
+        "knowsLanguage": ["ca", "es"],
+        "priceRange": price_range(),
+        "sameAs": same,
+    }
+    if SITE.get("telefon"):
+        entity["telephone"] = "+" + phone_digits()
+    return entity
+
+
 def structured_data(meta, url, body):
     base = SITE["base"]
+    lang = meta.get("lang", "ca")
     org_id = base + "/#organitzacio"
     graph = [
-        {
-            "@type": "Organization",
-            "@id": org_id,
-            "name": SITE["name"],
-            "alternateName": "L’Ordiguer",
-            "url": base + "/",
-            "logo": {"@type": "ImageObject", "url": base + "/assets/icons/icon-512.png",
-                     "width": 512, "height": 512},
-            "email": SITE["email"],
-            "description": SITE["description"],
-            "areaServed": {"@type": "AdministrativeArea", "name": "Catalunya"},
-            "knowsLanguage": ["ca", "es"],
-            "sameAs": [ig_url(SITE["instagram_estudi"] or SITE["instagram_comunitat"])],
-        },
+        business_entity(org_id),
         {
             "@type": "WebSite",
             "@id": base + "/#web",
             "url": base + "/",
             "name": SITE["name"],
-            "inLanguage": "ca",
+            "inLanguage": ["ca", "es"],
             "publisher": {"@id": org_id},
         },
     ]
@@ -620,14 +833,15 @@ def structured_data(meta, url, body):
         "url": url,
         "name": plain(meta["title"]),
         "description": meta["description"],
-        "inLanguage": "ca",
+        "inLanguage": lang,
         "isPartOf": {"@id": base + "/#web"},
         "about": {"@id": org_id},
     }
     crumbs = meta.get("crumbs")
     if crumbs:
         page["breadcrumb"] = {"@id": url + "#ruta"}
-        elements = [{"@type": "ListItem", "position": 1, "name": "Inici", "item": base + "/"}]
+        elements = [{"@type": "ListItem", "position": 1, "name": UI[lang]["home_label"],
+                     "item": base + UI[lang]["home"]}]
         for i, (label, href) in enumerate(crumbs, start=2):
             item = {"@type": "ListItem", "position": i, "name": label}
             item["item"] = base + href if href else url
@@ -660,7 +874,7 @@ def structured_data(meta, url, body):
             "description": meta["description"],
             "datePublished": meta["date"],
             "dateModified": lastmod(meta),
-            "inLanguage": "ca",
+            "inLanguage": lang,
             "articleSection": meta["category"],
             "wordCount": len(plain(body).split()),
             "mainEntityOfPage": {"@id": url + "#pagina"},
@@ -672,21 +886,36 @@ def structured_data(meta, url, body):
     faqs = faq_entities(body)
     if faqs:
         graph.append({"@type": "FAQPage", "@id": url + "#preguntes", "mainEntity": faqs,
-                      "inLanguage": "ca"})
+                      "inLanguage": lang})
 
     data = {"@context": "https://schema.org", "@graph": graph}
     return json.dumps(data, ensure_ascii=False, indent=1).replace("</", "<\\/")
 
 
 def og_image(meta):
-    specific = ROOT / "assets" / "og" / f"{meta['id']}.png"
-    if specific.exists():
-        return f"/assets/og/{meta['id']}.png"
+    ids = [meta["id"]]
+    if meta.get("alt") in PAGE_IDS:  # una pàgina en castellà fa servir la imatge de la seva parella en català
+        ids.append(PAGE_IDS[meta["alt"]])
+    for page_id in ids:
+        if (ROOT / "assets" / "og" / f"{page_id}.png").exists():
+            return f"/assets/og/{page_id}.png"
     return "/assets/og/default.png"
+
+
+def hreflang_links(meta):
+    alts = ALTERNATES.get(meta["path"])
+    if not alts:
+        return ""
+    base = SITE["base"]
+    return (f'<link rel="alternate" hreflang="ca" href="{base}{alts["ca"]}">\n'
+            f'<link rel="alternate" hreflang="es" href="{base}{alts["es"]}">\n'
+            f'<link rel="alternate" hreflang="x-default" href="{base}{alts["ca"]}">\n')
 
 
 def layout(meta, body):
     base = SITE["base"]
+    lang = meta.get("lang", "ca")
+    t = UI[lang]
     url = base + meta["path"]
     css_v = asset_version("assets/css/site.css")
     js_v = asset_version("assets/js/site.js")
@@ -697,10 +926,14 @@ def layout(meta, body):
     if meta.get("kind") == "article":
         article_meta = (f'<meta property="article:published_time" content="{meta["date"]}">\n'
                         f'<meta property="article:section" content="{esc(meta["category"])}">\n')
+    locale = "es_ES" if lang == "es" else "ca_ES"
+    alt_locale = ""
+    if ALTERNATES.get(meta["path"]):
+        alt_locale = f'<meta property="og:locale:alternate" content="{"ca_ES" if lang == "es" else "es_ES"}">\n'
     ld = structured_data(meta, url, body)
     body_class = f'page-{meta["id"]}'
     return f"""<!doctype html>
-<html lang="ca">
+<html lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -708,10 +941,10 @@ def layout(meta, body):
 <meta name="description" content="{esc(meta['description'])}">
 <meta name="google-site-verification" content="oEAVnYSO-CpscZ7BsTSx1ffOWHXM_ok3HwmSdKp7LBQ">
 <link rel="canonical" href="{url}">
-{robots}<meta property="og:type" content="{og_type}">
+{hreflang_links(meta)}{robots}<meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="L’Ordiguer Estudi">
-<meta property="og:locale" content="ca_ES">
-<meta property="og:title" content="{esc(og_title)}">
+<meta property="og:locale" content="{locale}">
+{alt_locale}<meta property="og:title" content="{esc(og_title)}">
 <meta property="og:description" content="{esc(meta['description'])}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{base}{og_image(meta)}">
@@ -732,15 +965,16 @@ def layout(meta, body):
 </script>
 </head>
 <body class="{body_class}">
-<a class="skip" href="#contingut">Salta al contingut</a>
+<a class="skip" href="#contingut">{t['skip']}</a>
 <div class="progress" aria-hidden="true"><span id="progres"></span></div>
-{header_html(meta.get('nav'))}
+{header_html(meta)}
 <main id="contingut">
-{crumbs_html(meta.get('crumbs'))}
+{crumbs_html(meta.get('crumbs'), lang)}
 {body}
 </main>
-{footer_html()}
-<div class="cursor-view" id="cursor-veure" aria-hidden="true">Veure</div>
+{footer_html(lang)}
+{wa_fixed(meta)}
+<div class="cursor-view" id="cursor-veure" aria-hidden="true">{t['view']}</div>
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/lenis.min.js" defer></script>
@@ -1218,10 +1452,23 @@ def build():
 
     pages = [read_source(p) for p in sorted((SRC / "pages").glob("*.html"))]
     pages += local_pages()
+
+    # Versió en castellà: cada pàgina diu quina és la seva parella en català ("alt").
+    ca_paths = {m["path"] for m, _ in pages}
+    PAGE_IDS.update({m["path"]: m["id"] for m, _ in pages})
+    for path in sorted((SRC / "es" / "pages").glob("*.html")):
+        meta, body = read_source(path)
+        meta["lang"] = "es"
+        alt = meta.get("alt")
+        if alt:
+            if alt not in ca_paths:
+                raise SystemExit(f"{path}: la pàgina en català {alt} no existeix")
+            ALTERNATES[alt] = ALTERNATES[meta["path"]] = {"ca": alt, "es": meta["path"]}
+        pages.append((meta, body))
     sitemap = []
 
     for meta, body in pages:
-        ctx = {"path": meta["path"], "articles": article_index}
+        ctx = {"path": meta["path"], "articles": article_index, "lang": meta.get("lang", "ca")}
         html_body = add_icons(expand_parts(body, ctx))
         html_body = expand_slots(html_body, meta["path"])
         doc = layout(meta, html_body)
@@ -1249,13 +1496,22 @@ def build():
     for old, new in REDIRECTS.items():
         (ROOT / old).write_text(redirect_stub(new), encoding="utf-8")
 
+    def alternates_xml(path):
+        alts = ALTERNATES.get(path)
+        if not alts:
+            return ""
+        base = SITE["base"]
+        return "".join(f'<xhtml:link rel="alternate" hreflang="{hl}" href="{base}{alts[k]}"/>'
+                       for hl, k in (("ca", "ca"), ("es", "es"), ("x-default", "ca")))
+
     urls = "\n".join(
         f"  <url><loc>{SITE['base']}{path}</loc><lastmod>{mod}</lastmod>"
-        f"<priority>{prio}</priority></url>"
+        f"<priority>{prio}</priority>{alternates_xml(path)}</url>"
         for path, mod, prio in sorted(sitemap, key=lambda s: (-s[2], s[0])))
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
         f"{urls}\n</urlset>\n", encoding="utf-8")
 
     (ROOT / "robots.txt").write_text(

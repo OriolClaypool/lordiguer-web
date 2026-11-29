@@ -8,6 +8,14 @@
   if (location.protocol === 'file:' || /^(localhost|127\.0\.0\.1|\[::1\]|.+\.local)$/.test(location.hostname)) {
     root.classList.add('is-local');
   }
+  /* Textos de la interfície en català o en castellà, segons l'idioma de la pàgina */
+  var T = root.lang === 'es'
+    ? { copy: 'Copiar', copied: 'Copiado', selected: 'Seleccionado', sending: 'Enviando…',
+        sent: 'Mensaje enviado. Gracias, te responderemos pronto.',
+        failed: 'No se ha podido enviar. Escríbenos directamente a ' }
+    : { copy: 'Copia', copied: 'Copiat', selected: 'Seleccionat', sending: 'Enviant…',
+        sent: 'Missatge enviat. Gràcies, et respondrem aviat.',
+        failed: 'No s’ha pogut enviar. Escriu-nos directament a ' };
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   function $(sel, ctx) { return (ctx || document).querySelector(sel); }
@@ -42,11 +50,11 @@
         var sel = window.getSelection();
         sel.removeAllRanges();
         sel.addRange(range);
-        btn.textContent = 'Seleccionat';
+        btn.textContent = T.selected;
       }
       function done() {
-        btn.textContent = 'Copiat';
-        setTimeout(function () { btn.textContent = 'Copia'; }, 2200);
+        btn.textContent = T.copied;
+        setTimeout(function () { btn.textContent = T.copy; }, 2200);
       }
       try {
         navigator.clipboard.writeText(text).then(done, selectText);
@@ -90,6 +98,15 @@
   onScroll();
   if (header) header.addEventListener('focusin', function () { header.classList.remove('is-hidden'); });
 
+  /* Botó fix de WhatsApp (mòbil): s'aparta quan arriba el peu, que ja té el contacte */
+  var waFix = $('.wa-fix');
+  var siteFooter = $('.site-footer');
+  if (waFix && siteFooter && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      waFix.classList.toggle('is-away', entries[0].isIntersecting);
+    }).observe(siteFooter);
+  }
+
   /* ---------- Contact form (sent through FormSubmit) ---------- */
   var form = $('#formulari-contacte');
   if (form) {
@@ -110,11 +127,11 @@
         if (key === 'serveis') return;
         data[key] = value;
       });
-      data.serveis = fd.getAll('serveis').join(', ') || 'No indicat';
-      data._subject = 'Nou missatge des de lordiguer.cat';
+      if (form.querySelector('[name="serveis"]')) data.serveis = fd.getAll('serveis').join(', ') || 'No indicat';
+      data._subject = fd.get('_subject') || 'Nou missatge des de lordiguer.cat';
       data._template = 'table';
       submit.disabled = true;
-      setStatus('Enviant…');
+      setStatus(T.sending);
       fetch(endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
@@ -124,13 +141,13 @@
         .then(function (res) {
           if (String(res.success) === 'true') {
             form.reset();
-            setStatus('Missatge enviat. Gràcies, et respondrem aviat.', 'ok');
+            setStatus(T.sent, 'ok');
           } else {
             throw new Error(res.message || 'error');
           }
         })
         .catch(function () {
-          setStatus('No s’ha pogut enviar. Escriu-nos directament a ' + form.getAttribute('data-email') + '.', 'err');
+          setStatus(T.failed + form.getAttribute('data-email') + '.', 'err');
         })
         .then(function () { submit.disabled = false; });
     });
