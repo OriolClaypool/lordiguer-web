@@ -4,85 +4,133 @@
   "path": "/es/servicios/",
   "alt": "/serveis/",
   "nav": "serveis",
-  "title": "Servicios de fotografía, vídeo, redes y web | L’Ordiguer Estudi",
+  "title": "Servicios y precios de fotografía, vídeo, redes y web | L’Ordiguer Estudi",
   "og_title": "Fotografía, vídeo, redes y web con una sola mirada",
-  "description": "Fotografía, vídeo, redes sociales y diseño web para negocios de Cataluña: turismo rural, productores, cooperativas, restaurantes y comercio, con precios a la vista.",
+  "description": "Fotografía, vídeo, redes sociales, ficha de Google y diseño web para negocios de Cataluña, con tres puntos de partida y precios claros.",
   "crumbs": [["Servicios", null]],
   "priority": 0.8
 }
 -->
 <section class="page-hero">
   <div class="page-hero__text">
-    <p class="eyebrow" data-intro>Servicios</p>
-    <h1 class="page-title" data-split>Fotografía, vídeo, redes y web con una sola <em>mirada</em>.</h1>
-  </div>
-  <div class="page-hero__side">
-    <p data-intro>Cuatro disciplinas que usamos juntas o por separado, según lo que necesite tu proyecto. Siempre con luz natural y sin prisas.</p>
-    <a class="btn" href="/es/contacto/" data-intro>Hablemos de tu proyecto {{arrow}}</a>
+    <p class="eyebrow">Servicios y precios</p>
+    <h1 class="page-title">Fotografía, vídeo, redes y web con una sola <em>mirada</em>.</h1>
+    <p class="page-hero__lead">Cuatro disciplinas que trabajamos juntas o por separado según el momento de tu negocio. Siempre con luz natural y con presupuesto cerrado de entrada.</p>
+    <a class="btn" href="/es/contacto/">Hablemos de tu proyecto {{arrow}}</a>
   </div>
 </section>
 
-<section class="section section--tight" aria-labelledby="disciplines">
-  <div class="section-head">
-    <h2 class="eyebrow" id="disciplines">Disciplinas</h2>
-    <p class="section-head__note">Herramientas creativas para negocios que quieren que los recuerden.</p>
+<section class="section section--flush section--tight" aria-label="Muestra visual">
+  <div class="spread spread--9-4">
+    <figure class="frame">
+      <div class="frame__media" style="aspect-ratio: 3/2">
+        <x-img slot="el-permanyer-sala-arcs" ratio="3/2" alt="Salón con vigas de madera y ventanas abiertas al jardín en El Permanyer" label="Fotografia d’espais" eager></x-img>
+      </div>
+      <figcaption><span class="caption">Fotografía de espacios y estancias</span><span class="caption-meta">Alojamientos y sala</span></figcaption>
+    </figure>
+    <figure class="frame">
+      <div class="frame__media" style="aspect-ratio: 2/3">
+        <x-img slot="panera-arrelat-vi-mans" ratio="2/3" alt="Manos sosteniendo la botella de vino Ça Liula con vacas pastando detrás" label="Fotografia de producte" eager></x-img>
+      </div>
+      <figcaption><span class="caption">Producto y oficio</span><span class="caption-meta">Proximidad</span></figcaption>
+    </figure>
   </div>
-  <ul class="svc-list svc-list--static">
-    <li class="svc"><span class="svc__rule" aria-hidden="true"></span><div class="svc__link"><span class="svc__name">Fotografía</span><span class="svc__desc">Espacios, producto, retrato y reportaje. Trabajamos con luz natural y paciencia.</span></div></li>
-    <li class="svc"><span class="svc__rule" aria-hidden="true"></span><div class="svc__link"><span class="svc__name">Vídeo</span><span class="svc__desc">Marca, reportaje y piezas cortas para redes. Hecho para explicar, no para impresionar.</span></div></li>
-    <li class="svc"><span class="svc__rule" aria-hidden="true"></span><div class="svc__link"><span class="svc__name">Redes sociales</span><span class="svc__desc">Estrategia, contenido y publicación con criterio editorial. Para quien no tiene tiempo, pero sí gusto.</span></div></li>
-    <li class="svc"><span class="svc__rule" aria-hidden="true"></span><div class="svc__link"><span class="svc__name">Web</span><span class="svc__desc">Webs a medida, rápidas y preparadas para que Google las entienda.</span></div></li>
-  </ul>
 </section>
 
-<section class="section section--tight" id="precios" aria-labelledby="preus-titol">
-  <div class="section-head">
-    <h2 class="eyebrow" id="preus-titol">Precios</h2>
-    <p class="section-head__note">Tres puntos de partida, y cada uno incluye el anterior. El resto, hablándolo.</p>
+<section class="section section--sand" id="precios" aria-labelledby="preus-titol">
+  <div class="sec-head">
+    <p class="sec-head__idx"><span class="sec-head__n">01</span><span class="sec-head__label">Tarifas</span></p>
+    <div class="sec-head__main">
+      <div class="sec-head__copy">
+        <h2 class="h2" id="preus-titol">Tres puntos de partida, y cada uno incluye el anterior.</h2>
+        <p class="sec-head__lead">Puedes empezar por el primer escalón o ir directamente al perfil completo. El resto de opciones se suman con presupuesto cerrado después de hablarlo.</p>
+      </div>
+    </div>
   </div>
+
   <ul class="offers">
     <li class="offer" data-reveal>
       <p class="offer__tag">Para empezar</p>
       <h3 class="offer__name">Fotos y ficha de Google</h3>
       <p class="offer__price"><small>Desde</small> {{preu:per-comencar}}</p>
       <x-obertura><p class="offer__note">Precio de apertura. Después, {{preu-normal:per-comencar}}.</p></x-obertura>
-      <p class="offer__desc">Fotos nuevas y la ficha de Google al día, para que quien te busca te encuentre y te elija. Sirve a cualquier negocio, también si no usas Instagram.</p>
-      <span class="svc-card__list"><span>Media jornada de fotografía</span><span>25–30 fotografías editadas, para la web, la carta o las reservas y las redes</span><span>Ficha de Google: categorías, descripción, servicios y fotos nuevas</span></span>
+      <p class="offer__desc">Fotografías nuevas y la ficha de Google al día para que quien te busca te encuentre y te elija, incluso si no usas Instagram.</p>
+      <span class="svc-card__list">
+        <span>Media jornada de fotografía</span>
+        <span>25–30 fotografías editadas para la web, la carta, las reservas y las redes</span>
+        <span>Ficha de Google: categorías, descripción, servicios y fotos nuevas</span>
+      </span>
       <a class="text-link offer__more" href="/es/contacto/">Hablémoslo {{arrow}}</a>
     </li>
-    <li class="offer" data-reveal>
-      <p class="offer__tag">Foto, vídeo y perfil</p>
+
+    <li class="offer offer--featured" data-reveal>
+      <div class="offer__top"><p class="offer__tag">Foto, vídeo y perfil</p><span class="tier__badge">Más elegido</span></div>
       <h3 class="offer__name">Un día en tu negocio</h3>
       <p class="offer__price"><small>Desde</small> {{preu:foto-video}}</p>
       <x-obertura><p class="offer__note">Precio de apertura. Después, {{preu-normal:foto-video}}.</p></x-obertura>
-      <p class="offer__desc">Una sesión con fotografía y vídeo, y el Instagram al día. Conviene a los negocios que encuentran clientes en las redes.</p>
-      <span class="svc-card__list"><span>Todo lo que incluye «Para empezar»</span><span>La sesión, con los dos</span><span>4 reels, que también sirven para TikTok y la web</span><span>Instagram: foto de perfil, bio y destacados</span></span>
+      <p class="offer__desc">Una sesión conjunta de fotografía y vídeo, y la cabecera de Instagram al día. Pensado para negocios que captan clientes en redes.</p>
+      <span class="svc-card__list">
+        <span>Todo lo que incluye «Para empezar»</span>
+        <span>Sesión con los dos (fotografía y vídeo)</span>
+        <span>4 reels verticales, útiles también para TikTok y la web</span>
+        <span>Instagram: foto de perfil, bio y destacados</span>
+      </span>
       <a class="text-link offer__more" href="/es/contacto/">Hablémoslo {{arrow}}</a>
     </li>
+
     <li class="offer" data-reveal>
       <p class="offer__tag">Completo</p>
       <h3 class="offer__name">El perfil completo</h3>
       <p class="offer__price"><small>Desde</small> {{preu:complet}}</p>
       <x-obertura><p class="offer__note">Precio de apertura. Después, {{preu-normal:complet}}.</p></x-obertura>
-      <p class="offer__desc">Un perfil que explica el negocio a quien entra por primera vez. Conviene a quien vende estancias o experiencias desde Instagram. Es lo que hicimos en El Permanyer.</p>
-      <span class="svc-card__list"><span>Todo lo que incluye «Foto, vídeo y perfil»</span><span>Tres publicaciones fijadas, con texto y diseño</span><span>Historias de reservas, con enlace</span><span>El perfil entero, listo para publicar</span></span>
+      <p class="offer__desc">Un perfil que explica todo el negocio a quien aterriza por primera vez. Es exactamente el trabajo hecho en El Permanyer.</p>
+      <span class="svc-card__list">
+        <span>Todo lo que incluye «Foto, vídeo y perfil»</span>
+        <span>Tres publicaciones fijadas, con texto y diseño</span>
+        <span>Historias de reservas con enlace directo</span>
+        <span>El perfil entero, listo para publicar</span>
+      </span>
       <a class="text-link offer__more" href="/es/portfolio/el-permanyer/">Ver el caso de El Permanyer {{arrow}}</a>
     </li>
+
     <li class="offer offer--plain offer--wide" data-reveal>
       <div class="offer__head">
-        <p class="offer__tag">Aparte</p>
-        <h3 class="offer__name">Extras</h3>
-        <p class="offer__desc">Se suman a cualquiera de los tres, con presupuesto aparte.</p>
+        <p class="offer__tag">A medida</p>
+        <h3 class="offer__name">Extras y continuidad</h3>
+        <p class="offer__desc">Se pueden sumar a cualquiera de los tres escalones o contratarse por separado.</p>
       </div>
-      <span class="svc-card__list"><span>Redes cada mes, desde {{preu:xarxes}}</span><span>Vídeo de presentación, desde {{preu:video}}</span><span>Web: retoques, web nueva o SEO local</span><span>Perfil de TikTok</span></span>
+      <span class="svc-card__list">
+        <span>Redes cada mes, desde {{preu:xarxes}}/mes</span>
+        <span>Vídeo de presentación (60–90 s), desde {{preu:video}}</span>
+        <span>Diseño web: web nueva, retoques o SEO local</span>
+        <span>Puesta en marcha de TikTok</span>
+      </span>
       <a class="text-link offer__more" href="/es/contacto/">Cuéntanos qué necesitas {{arrow}}</a>
     </li>
   </ul>
+
   <div class="values values--3 offers__terms">
-    <x-obertura><div class="value"><h3>Tarifa de apertura</h3><p>Los cinco primeros proyectos tienen un {{descompte}} menos, hasta el {{obertura-fins}}, extras incluidos. A cambio, te pedimos unas palabras, una reseña en Google y permiso para enseñar el trabajo.</p></div></x-obertura>
+    <x-obertura><div class="value"><h3>Tarifa de apertura</h3><p>Los cinco primeros proyectos tienen un {{descompte}} menos hasta el {{obertura-fins}}, extras incluidos. A cambio te pedimos unas palabras, una reseña en Google y permiso para enseñar el trabajo.</p></div></x-obertura>
     <div class="value"><h3>Desplazamiento</h3><p>Incluido hasta 30&nbsp;km de Terrassa o de Bagà. Más allá, 0,40&nbsp;€ por kilómetro.</p></div>
     <div class="value"><h3>Pago</h3><p>La mitad al reservar la fecha y el resto en la entrega. Precios sin IVA.</p></div>
   </div>
+</section>
+
+<section class="section" aria-labelledby="disciplines">
+  <div class="sec-head">
+    <p class="sec-head__idx"><span class="sec-head__n">02</span><span class="sec-head__label">Disciplinas</span></p>
+    <div class="sec-head__main">
+      <div class="sec-head__copy">
+        <h2 class="h2" id="disciplines">Cada servicio al detalle.</h2>
+      </div>
+    </div>
+  </div>
+  <ul class="svc-list svc-list--static">
+    <li class="svc"><span class="svc__rule" aria-hidden="true"></span><div class="svc__link"><span class="svc__name"><span class="svc__icon">{{icon:fotografia}}</span>Fotografía</span><span class="svc__desc">Espacios, producto, gastronomía, retrato y reportaje con luz natural.</span></div></li>
+    <li class="svc"><span class="svc__rule" aria-hidden="true"></span><div class="svc__link"><span class="svc__name"><span class="svc__icon">{{icon:video}}</span>Vídeo</span><span class="svc__desc">Piezas cortas para redes y vídeos de presentación para la web, hechos para explicar.</span></div></li>
+    <li class="svc"><span class="svc__rule" aria-hidden="true"></span><div class="svc__link"><span class="svc__name"><span class="svc__icon">{{icon:xarxes-socials}}</span>Redes sociales</span><span class="svc__desc">Estrategia, contenido propio y publicación constante con criterio editorial.</span></div></li>
+    <li class="svc"><span class="svc__rule" aria-hidden="true"></span><div class="svc__link"><span class="svc__name"><span class="svc__icon">{{icon:disseny-web}}</span>Diseño web</span><span class="svc__desc">Webs a medida, rápidas y preparadas para Google, las reservas o la venta directa.</span></div></li>
+  </ul>
 </section>
 
 <x-part name="for-whom"></x-part>
@@ -91,7 +139,7 @@
 
 <section class="closing" aria-labelledby="tancament">
   <p class="eyebrow">El siguiente paso</p>
-  <h2 class="closing__title" id="tancament">Cuéntanos tu <em>proyecto</em>.</h2>
-  <p class="lead">Trabajamos con pocos clientes a la vez para poder hacerlo bien. Antes de presupuestar nada, nos gusta entender el proyecto y ver si encajamos. Atendemos en catalán y en castellano.</p>
-  <a class="btn" href="/es/contacto/">Escríbenos {{arrow}}</a>
+  <h2 class="closing__title" id="tancament">Cuéntanos tu proyecto.</h2>
+  <p class="lead">Trabajamos con pocos clientes a la vez para poder hacerlo bien. Atendemos en catalán y en castellano.</p>
+  <a class="btn" href="/es/contacto/">Pide la llamada {{arrow}}</a>
 </section>

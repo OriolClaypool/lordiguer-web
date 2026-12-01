@@ -25,7 +25,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/libre-caslon-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=814af796">
+<link rel="stylesheet" href="/assets/css/site.css?v=a850b646">
 <script>(function(d){if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('js-anim');setTimeout(function(){d.classList.remove('js-anim')},2500)}})(document.documentElement)</script>
 <script type="application/ld+json">
 {
@@ -148,21 +148,23 @@
 <a class="skip" href="#contingut">Salta al contingut</a>
 <div class="progress" aria-hidden="true"><span id="progres"></span></div>
 <header class="site-header" id="capcalera">
-  <a class="logo" href="/" aria-label="L’Ordiguer Estudi, inici">
-    <span class="logo__name">L’Ordiguer</span>
-    <span class="logo__bar" aria-hidden="true"></span>
-    <span class="logo__sub">Estudi</span>
-  </a>
-  <nav class="nav" aria-label="Principal">
-    <a href="/serveis/">Serveis</a><a href="/portfolio/">Portfolio</a><a href="/diari/">Diari</a><a href="/qui-som/">Qui som</a>
-  </nav>
-  <div class="site-header__end">
-    
-    <a class="cta-link" href="/contacte/">Parlem</a>
-    <button class="menu-btn" id="obre-menu" type="button" aria-expanded="false" aria-controls="menu-mobil">
-      Menú
-      <span class="menu-btn__lines" aria-hidden="true"><span></span><span></span></span>
-    </button>
+  <div class="site-header__inner">
+    <a class="logo" href="/" aria-label="L’Ordiguer Estudi, inici">
+      <span class="logo__name">L’Ordiguer</span>
+      <span class="logo__bar" aria-hidden="true"></span>
+      <span class="logo__sub">Estudi</span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="/serveis/">Serveis</a><a href="/portfolio/">Portfolio</a><a href="/diari/">Guies</a><a href="/qui-som/">Qui som</a>
+    </nav>
+    <div class="site-header__end">
+      
+      <a class="cta-link" href="/contacte/">Parlem</a>
+      <button class="menu-btn" id="obre-menu" type="button" aria-expanded="false" aria-controls="menu-mobil">
+        Menú
+        <span class="menu-btn__lines" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
   </div>
 </header>
 <div class="menu" id="menu-mobil" hidden>
@@ -176,7 +178,7 @@
   </div>
   <nav class="menu__links" aria-label="Menú mòbil">
     <a href="/">Inici</a>
-    <a href="/serveis/">Serveis</a><a href="/portfolio/">Portfolio</a><a href="/diari/">Diari</a><a href="/qui-som/">Qui som</a>
+    <a href="/serveis/">Serveis</a><a href="/portfolio/">Portfolio</a><a href="/diari/">Guies</a><a href="/qui-som/">Qui som</a>
     <a class="is-cta" href="/contacte/">Parlem</a>
   </nav>
   
@@ -199,38 +201,41 @@
 
 <section class="section section--tight" aria-labelledby="sectors-404">
   <div class="section-head"><h2 class="eyebrow" id="sectors-404">Sectors</h2></div>
-  <ul class="link-grid link-grid--n5 " style="--cols: 5"><li><a class="link-card link-card--icon" href="/turisme-rural/"><span class="link-card__icon"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M5 22.5L24 8l19 14.5"/><path d="M9.5 19.5V40h29V19.5"/><path d="M31.5 13.7V8.5h4.5v8.6"/><path class="acc" d="M20 40v-7.5a4 4 0 0 1 8 0V40z"/><rect x="13.5" y="24" width="5" height="5"/><rect x="29.5" y="24" width="5" height="5"/></svg></span><span class="link-card__title">Turisme rural <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span class="link-card__text">Cases rurals, masies i petits hotels.</span></a></li><li><a class="link-card link-card--icon" href="/productors/"><span class="link-card__icon"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M15.5 5.5h4v7.5c2.8 1.6 4 4 4 7v20.5a1.5 1.5 0 0 1-1.5 1.5h-9a1.5 1.5 0 0 1-1.5-1.5V20c0-3 1.2-5.4 4-7z"/><rect class="acc" x="11.5" y="25" width="12" height="8"/><rect x="27" y="22" width="15" height="20" rx="2.5"/><rect x="28" y="17.5" width="13" height="4.5" rx="1"/><path d="M30.5 30h8"/></svg></span><span class="link-card__title">Productors i cellers <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span class="link-card__text">Cellers, formatgeries, obradors i finques.</span></a></li><li><a class="link-card link-card--icon" href="/cooperatives/"><span class="link-card__icon"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="13" cy="17" r="4"/><circle cx="35" cy="17" r="4"/><circle class="acc" cx="24" cy="14.5" r="4.8"/><path d="M5 36v-2.5A7.5 7.5 0 0 1 12.5 26H14a7.5 7.5 0 0 1 4.6 1.6"/><path d="M43 36v-2.5A7.5 7.5 0 0 0 35.5 26H34a7.5 7.5 0 0 0-4.6 1.6"/><path d="M14.5 40v-3.5a9.5 9.5 0 0 1 19 0V40"/></svg></span><span class="link-card__title">Cooperatives <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span class="link-card__text">Cooperatives agràries i agrupacions de productors.</span></a></li><li><a class="link-card link-card--icon" href="/restaurants/"><span class="link-card__icon"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="25" r="11.5"/><circle class="acc" cx="24" cy="25" r="5.5"/><path d="M6 9v8.5a3 3 0 0 0 3 3V41M9 9v8M12 9v8.5a3 3 0 0 1-3 3"/><path d="M42 9c-3 2.5-4.5 7-4.5 12H42v20"/></svg></span><span class="link-card__title">Restaurants <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span class="link-card__text">Cuina de territori i de km 0.</span></a></li><li><a class="link-card link-card--icon" href="/comerc-proximitat/"><span class="link-card__icon"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M6.5 18.5L10 10h28l3.5 8.5z"/><path d="M16.5 10l-1.2 8.5M24 10v8.5M31.5 10l1.2 8.5"/><path d="M6.5 18.5a4.375 4.375 0 0 0 8.75 0a4.375 4.375 0 0 0 8.75 0a4.375 4.375 0 0 0 8.75 0a4.375 4.375 0 0 0 8.75 0"/><path d="M9 23v17h30V23"/><rect class="acc" x="13" y="27" width="10" height="7.5"/><path d="M28 40V28h7v12"/></svg></span><span class="link-card__title">Comerç de proximitat <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span class="link-card__text">Botigues de producte local i obradors.</span></a></li></ul>
+  <div class="sectors-bento"><ul class="sectors-bento__top"><li data-reveal><a class="sector-card sector-card--photo" href="/turisme-rural/"><span class="sector-card__media"><img class="fill" src="/assets/img/el-permanyer-esmorzar-pedra.jpg" srcset="/assets/img/el-permanyer-esmorzar-pedra-sm.jpg 800w, /assets/img/el-permanyer-esmorzar-pedra.jpg 1200w" sizes="(max-width: 760px) 94vw, 540px" alt="Taula d’esmorzar al sol davant el mur de pedra d’una casa rural" width="1200" height="1800" loading="lazy" decoding="async"></span><span class="sector-card__body"><span class="sector-card__head"><span class="sector-card__n">01</span><span class="sector-card__icon"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M5 22.5L24 8l19 14.5"/><path d="M9.5 19.5V40h29V19.5"/><path d="M31.5 13.7V8.5h4.5v8.6"/><path class="acc" d="M20 40v-7.5a4 4 0 0 1 8 0V40z"/><rect x="13.5" y="24" width="5" height="5"/><rect x="29.5" y="24" width="5" height="5"/></svg></span></span><span class="sector-card__title">Turisme rural</span><span class="sector-card__text">Cases rurals, masies i petits hotels que volen ensenyar com es viu l’estada i reforçar la reserva directa.</span><span class="sector-card__list"><span>Fotografia horitzontal (Booking i web) i vertical</span><span>Reels d’un dia a la casa amb llum natural</span><span>Perfil d’Instagram ordenat i fitxa de Google</span></span><span class="sector-card__more">Veure el sector <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></a></li><li data-reveal><a class="sector-card sector-card--photo" href="/productors/"><span class="sector-card__media"><img class="fill" src="/assets/img/panera-arrelat-vi-herba.jpg" srcset="/assets/img/panera-arrelat-vi-herba-sm.jpg 800w, /assets/img/panera-arrelat-vi-herba.jpg 1200w" sizes="(max-width: 760px) 94vw, 540px" alt="Ampolla de vi Ça Liula sobre vímet trenat entre l’herba al sol" width="1200" height="1800" loading="lazy" decoding="async"></span><span class="sector-card__body"><span class="sector-card__head"><span class="sector-card__n">02</span><span class="sector-card__icon"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M15.5 5.5h4v7.5c2.8 1.6 4 4 4 7v20.5a1.5 1.5 0 0 1-1.5 1.5h-9a1.5 1.5 0 0 1-1.5-1.5V20c0-3 1.2-5.4 4-7z"/><rect class="acc" x="11.5" y="25" width="12" height="8"/><rect x="27" y="22" width="15" height="20" rx="2.5"/><rect x="28" y="17.5" width="13" height="4.5" rx="1"/><path d="M30.5 30h8"/></svg></span></span><span class="sector-card__title">Productors i cellers</span><span class="sector-card__text">Cellers, formatgeries, obradors i finques que volen mostrar d’on surt el que elaboren i qui hi ha darrere.</span><span class="sector-card__list"><span>Fotografia d’envàs, finca i elaboració</span><span>Campanyes de temporada i lots de venda</span><span>Web de catàleg i venda directa</span></span><span class="sector-card__more">Veure el sector <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></a></li></ul><ul class="sectors-bento__bottom"><li data-reveal><a class="sector-card" href="/restaurants/"><span class="sector-card__body"><span class="sector-card__head"><span class="sector-card__n">03</span><span class="sector-card__icon"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="25" r="11.5"/><circle class="acc" cx="24" cy="25" r="5.5"/><path d="M6 9v8.5a3 3 0 0 0 3 3V41M9 9v8M12 9v8.5a3 3 0 0 1-3 3"/><path d="M42 9c-3 2.5-4.5 7-4.5 12H42v20"/></svg></span></span><span class="sector-card__title">Restaurants</span><span class="sector-card__text">Cuina de territori, km 0 i cases de menjar que volen ensenyar el plat i la sala sense aturar el servei.</span><span class="sector-card__list"><span>Plats, sala i equip amb llum de dia</span><span>Fitxa de Google Maps i ressenyes al dia</span><span>Web ràpida amb carta en text i reserves</span></span><span class="sector-card__more">Veure el sector <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></a></li><li data-reveal><a class="sector-card" href="/cooperatives/"><span class="sector-card__body"><span class="sector-card__head"><span class="sector-card__n">04</span><span class="sector-card__icon"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="13" cy="17" r="4"/><circle cx="35" cy="17" r="4"/><circle class="acc" cx="24" cy="14.5" r="4.8"/><path d="M5 36v-2.5A7.5 7.5 0 0 1 12.5 26H14a7.5 7.5 0 0 1 4.6 1.6"/><path d="M43 36v-2.5A7.5 7.5 0 0 0 35.5 26H34a7.5 7.5 0 0 0-4.6 1.6"/><path d="M14.5 40v-3.5a9.5 9.5 0 0 1 19 0V40"/></svg></span></span><span class="sector-card__title">Cooperatives</span><span class="sector-card__text">Cooperatives agràries, DOP i agrupacions que donen una mateixa veu a moltes famílies i finques.</span><span class="sector-card__list"><span>Banc d’imatges de socis, finques i collites</span><span>Vídeo documental i peces per a xarxes</span><span>Web institucional i agrobotiga</span></span><span class="sector-card__more">Veure el sector <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></a></li><li data-reveal><a class="sector-card" href="/comerc-proximitat/"><span class="sector-card__body"><span class="sector-card__head"><span class="sector-card__n">05</span><span class="sector-card__icon"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M6.5 18.5L10 10h28l3.5 8.5z"/><path d="M16.5 10l-1.2 8.5M24 10v8.5M31.5 10l1.2 8.5"/><path d="M6.5 18.5a4.375 4.375 0 0 0 8.75 0a4.375 4.375 0 0 0 8.75 0a4.375 4.375 0 0 0 8.75 0a4.375 4.375 0 0 0 8.75 0"/><path d="M9 23v17h30V23"/><rect class="acc" x="13" y="27" width="10" height="7.5"/><path d="M28 40V28h7v12"/></svg></span></span><span class="sector-card__title">Comerç de proximitat</span><span class="sector-card__text">Botigues de producte local, fleques, queviures i obradors amb tracte propi darrere del taulell.</span><span class="sector-card__list"><span>Fotografia d’aparador, producte i equip</span><span>Horaris i fotos actuals a Google Maps</span><span>Lots, encàrrecs i campanya de Nadal</span></span><span class="sector-card__more">Veure el sector <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></span></a></li></ul></div>
 </section>
 
 </main>
 <footer class="site-footer">
-  <div class="footer__grid">
-    <a class="big-cta" href="/contacte/" aria-label="Parlem?"><span aria-hidden="true">P</span><span aria-hidden="true">a</span><span aria-hidden="true">r</span><span aria-hidden="true">l</span><span aria-hidden="true">e</span><span aria-hidden="true">m</span><span class="q" aria-hidden="true">?</span></a>
-    <div class="footer__contact">
-      <p class="footer__lead">Si el teu projecte comparteix aquesta mirada, ens agradarà conèixer-ne la història.</p>
-      <div class="email">
-        <span class="email__addr" data-email>hola@lordiguer.cat</span>
-        <button class="copy" type="button" data-copy>Copia</button>
+  <div class="site-footer__inner">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <p class="footer__mark">L’Ordiguer <span>Estudi</span></p>
+        <p class="footer__where">Terrassa i Bagà · Catalunya</p>
+        <p class="footer__lead">Si el teu projecte comparteix aquesta mirada, ens agradarà conèixer-ne la història.</p>
       </div>
-      
-      <p class="footer__small"><a href="https://www.instagram.com/estudiordiguer/" rel="noopener">Instagram · @estudiordiguer</a></p><p class="footer__small"><a href="https://www.instagram.com/lordiguer/" rel="noopener">Comunitat · @lordiguer</a></p>
+      <div class="footer__contact">
+        <div class="email">
+          <span class="email__addr" data-email>hola@lordiguer.cat</span>
+          <button class="copy" type="button" data-copy>Copia</button>
+        </div>
+        
+        <div class="footer__socials"><p class="footer__small"><a href="https://www.instagram.com/estudiordiguer/" rel="noopener">Estudi · @estudiordiguer</a></p><p class="footer__small"><a href="https://www.instagram.com/lordiguer/" rel="noopener">Comunitat · @lordiguer</a></p></div>
+      </div>
+    </div>
+    <nav class="footer__cols" aria-label="Peu de pàgina">
+      <div><p class="footer__h">Sectors</p><ul><li><a href="/turisme-rural/">Turisme rural</a></li><li><a href="/productors/">Productors i cellers</a></li><li><a href="/cooperatives/">Cooperatives</a></li><li><a href="/restaurants/">Restaurants</a></li><li><a href="/comerc-proximitat/">Comerç de proximitat</a></li></ul></div><div><p class="footer__h">Serveis</p><ul><li><a href="/fotografia/">Fotografia</a></li><li><a href="/video/">Vídeo</a></li><li><a href="/xarxes-socials/">Xarxes socials</a></li><li><a href="/disseny-web/">Disseny web</a></li><li><a href="/campanya-de-nadal/">Campanya de Nadal</a></li></ul></div><div><p class="footer__h">L’Ordiguer</p><ul><li><a href="/portfolio/">Portfolio</a></li><li><a href="/comunitat/">Comunitat</a></li><li><a href="/diari/">Guies</a></li><li><a href="/on-treballem/">On treballem</a></li><li><a href="/qui-som/">Qui som</a></li><li><a href="/contacte/">Contacte</a></li><li><a href="/configura/">Configura el projecte</a></li></ul></div>
+    </nav>
+    <div class="footer__bar">
+      <span>© 2026 L’Ordiguer Estudi</span>
+      <a href="/privacitat/">Avís legal i privacitat</a>
+      <span>Fet amb cura al territori català.</span>
     </div>
   </div>
-  <nav class="footer__cols" aria-label="Peu de pàgina">
-    <div><p class="footer__h">Sectors</p><ul><li><a href="/turisme-rural/">Turisme rural</a></li><li><a href="/productors/">Productors i cellers</a></li><li><a href="/cooperatives/">Cooperatives</a></li><li><a href="/restaurants/">Restaurants</a></li><li><a href="/comerc-proximitat/">Comerç de proximitat</a></li></ul></div><div><p class="footer__h">Serveis</p><ul><li><a href="/fotografia/">Fotografia</a></li><li><a href="/video/">Vídeo</a></li><li><a href="/xarxes-socials/">Xarxes socials</a></li><li><a href="/disseny-web/">Disseny web</a></li><li><a href="/campanya-de-nadal/">Campanya de Nadal</a></li></ul></div><div><p class="footer__h">L’Ordiguer</p><ul><li><a href="/portfolio/">Portfolio</a></li><li><a href="/comunitat/">Comunitat</a></li><li><a href="/diari/">Diari</a></li><li><a href="/on-treballem/">On treballem</a></li><li><a href="/qui-som/">Qui som</a></li><li><a href="/contacte/">Contacte</a></li><li><a href="/configura/">Configura el projecte</a></li></ul></div>
-  </nav>
-  <div class="footer__bar">
-    <span>© 2026 L’Ordiguer Estudi</span>
-    <a href="/privacitat/">Avís legal i privacitat</a>
-    <span>Fet amb cura al territori català.</span>
-  </div>
-  <div class="wordmark" aria-hidden="true"><span class="marca-gran">L’Ordiguer</span></div>
 </footer>
 
-<div class="cursor-view" id="cursor-veure" aria-hidden="true">Veure</div>
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/lenis.min.js" defer></script>
-<script src="/assets/js/site.js?v=1e163fa6" defer></script>
+<script src="/assets/js/site.js?v=2803328e" defer></script>
 </body>
 </html>

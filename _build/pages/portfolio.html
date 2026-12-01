@@ -4,102 +4,195 @@
   "path": "/portfolio/",
   "nav": "portfolio",
   "page_type": "CollectionPage",
-  "title": "Portfolio · Casos i galeria | L’Ordiguer Estudi",
+  "title": "Portfolio · Casos d’estudi i arxiu fotogràfic | L’Ordiguer Estudi",
   "og_title": "Projectes que han quedat bé perquè eren bons de base",
-  "description": "Casos de fotografia, vídeo i xarxes de L’Ordiguer Estudi per a negocis del territori català, explicats des de dins: què vam veure, com ho vam fer i per què.",
+  "description": "Casos de fotografia, vídeo i xarxes de L’Ordiguer Estudi per a negocis del territori català, explicats des de dins, i selecció fotogràfica per temes.",
   "crumbs": [["Portfolio", null]],
-  "priority": 0.7
+  "priority": 0.8
 }
 -->
 <section class="page-hero">
   <div class="page-hero__text">
-    <p class="eyebrow" data-intro>Portfolio</p>
-    <h1 class="page-title" data-split>Projectes que han quedat bé perquè eren bons de <em>base</em>.</h1>
-  </div>
-  <div class="page-hero__side">
-    <p data-intro>La feina que fem, explicada des de dins: què vam trobar, com ho vam mirar i què en va sortir.</p>
+    <p class="eyebrow">Portfolio</p>
+    <h1 class="page-title">Projectes que han quedat bé perquè eren bons de <em>base</em>.</h1>
+    <p class="page-hero__lead">Separem el portfolio en dues parts: els casos d’encàrrec explicats pas a pas (amb el punt de partida, les decisions i el pressupost equivalent) i l’arxiu fotogràfic ordenat per temes.</p>
   </div>
 </section>
 
-<section class="section section--tight" aria-labelledby="casos">
-  <div class="section-head">
-    <h2 class="eyebrow" id="casos">Casos</h2>
-    <p class="section-head__note">Cada cas, amb el punt de partida, les tries i què costaria.</p>
+<section class="section section--ink" aria-labelledby="casos">
+  <div class="sec-head">
+    <p class="sec-head__idx"><span class="sec-head__n">01</span><span class="sec-head__label">Casos d’estudi</span></p>
+    <div class="sec-head__main">
+      <div class="sec-head__copy">
+        <h2 class="h2" id="casos">Encàrrecs explicats per dins.</h2>
+      </div>
+    </div>
   </div>
-  <div class="case-cards">
-    <article class="case-card" data-reveal>
-      <a class="case-card__media" href="/portfolio/el-permanyer/" tabindex="-1" aria-hidden="true"><x-img slot="el-permanyer-hero" ratio="4/3" alt="La masia d’El Permanyer amb els prats al davant" label="La casa rural El Permanyer"></x-img></a>
-      <div class="case-card__body">
-        <p class="case__meta">Turisme rural · Fotografia, vídeo i perfil</p>
-        <h3 class="case-card__title"><a href="/portfolio/el-permanyer/">El Permanyer</a></h3>
-        <p>Cases rurals d’una família de pagès al Lluçanès. Dos dies a la casa i el perfil d’Instagram refet perquè l’entengui qui hi entra per primer cop.</p>
-        <p class="case-card__tier">Equival a <strong>Complet</strong>, des de {{preu:complet}}</p>
-        <a class="text-link" href="/portfolio/el-permanyer/">Veure el cas {{arrow}}</a>
+
+  <div class="cases-stack">
+    <article class="studio-case" data-reveal>
+      <div class="case-bar">
+        <div class="case-bar__item"><span class="case-bar__k">Cas 01</span><span class="case-bar__v">El Permanyer</span></div>
+        <div class="case-bar__item"><span class="case-bar__k">Sector i comarca</span><span class="case-bar__v">Turisme rural · Lluçanès</span></div>
+        <div class="case-bar__item"><span class="case-bar__k">Disciplines</span><span class="case-bar__v">Fotografia, vídeo i perfil</span></div>
+        <div class="case-bar__item"><span class="case-bar__k">Punt de partida</span><span class="case-bar__v case-bar__v--acc">Complet · des de {{preu:complet}}</span></div>
+      </div>
+      <div class="studio-case__grid">
+        <div class="spread spread--9-4">
+          <figure class="frame">
+            <a class="frame__media" style="aspect-ratio: 3/2" href="/portfolio/el-permanyer/" tabindex="-1" aria-hidden="true">
+              <x-img slot="el-permanyer-masia" ratio="3/2" alt="La masia d’El Permanyer a Sant Bartomeu del Grau" label="La masia d’El Permanyer" eager></x-img>
+            </a>
+          </figure>
+          <figure class="frame">
+            <a class="frame__media" style="aspect-ratio: 2/3" href="/portfolio/el-permanyer/" tabindex="-1" aria-hidden="true">
+              <x-img slot="el-permanyer-piscina-llibre" ratio="2/3" alt="Barret de palla i llibre a la piscina d’El Permanyer" label="Piscina d’El Permanyer" eager></x-img>
+            </a>
+          </figure>
+        </div>
+        <div class="studio-case__body">
+          <h3 class="studio-case__title"><a href="/portfolio/el-permanyer/">El Permanyer</a></h3>
+          <p class="studio-case__desc">Cases rurals d’una família de pagès a Sant Bartomeu del Grau. Dos dies sencers seguint la llum de la casa i el perfil d’Instagram refet amb tres publicacions fixades, destacats informatius i històries de reserves.</p>
+          <ul class="case-tags">
+            <li>Dos dies a la casa</li>
+            <li>Web, Booking i Instagram</li>
+            <li>3 carrusels fixos</li>
+            <li>Fitxa de Google Maps</li>
+          </ul>
+          <div class="studio-case__foot">
+            <a class="text-link" href="/portfolio/el-permanyer/">Obrir el cas d’El Permanyer {{arrow}}</a>
+          </div>
+        </div>
       </div>
     </article>
-    <article class="case-card" data-reveal>
-      <a class="case-card__media" href="/portfolio/panera-de-nadal-arrelat/" tabindex="-1" aria-hidden="true"><x-img slot="panera-arrelat-hero" ratio="4/3" alt="La panera de Nadal d’Arrela’t amb producte local" label="La panera de Nadal d’Arrela’t"></x-img></a>
-      <div class="case-card__body">
-        <p class="case__meta">Producte local · Fotografia</p>
-        <h3 class="case-card__title"><a href="/portfolio/panera-de-nadal-arrelat/">La panera de Nadal d’Arrela’t</a></h3>
-        <p>Fotografia de producte local i una composició de Nadal amb llum natural, per vendre els lots de proximitat del desembre del 2025.</p>
-        <p class="case-card__tier">Equival a <strong>Per començar</strong>, des de {{preu:per-comencar}}</p>
-        <a class="text-link" href="/portfolio/panera-de-nadal-arrelat/">Veure el cas {{arrow}}</a>
+
+    <article class="studio-case studio-case--rev" data-reveal>
+      <div class="case-bar">
+        <div class="case-bar__item"><span class="case-bar__k">Cas 02</span><span class="case-bar__v">La panera d’Arrela’t</span></div>
+        <div class="case-bar__item"><span class="case-bar__k">Sector</span><span class="case-bar__v">Productors locals · Nadal</span></div>
+        <div class="case-bar__item"><span class="case-bar__k">Disciplina</span><span class="case-bar__v">Fotografia de producte al camp</span></div>
+        <div class="case-bar__item"><span class="case-bar__k">Punt de partida</span><span class="case-bar__v case-bar__v--acc">Per començar · des de {{preu:per-comencar}}</span></div>
+      </div>
+      <div class="studio-case__grid">
+        <div class="studio-case__body">
+          <h3 class="studio-case__title"><a href="/portfolio/panera-de-nadal-arrelat/">La panera de Nadal d’Arrela’t</a></h3>
+          <p class="studio-case__desc">Fotografia de producte local fora de l’estudi, a les mans i en ple prat, per presentar els cinc elaboradors del lot i vendre les paneres a Instagram abans de Nadal.</p>
+          <ul class="case-tags">
+            <li>Ça Liula i Mas Terricabras</li>
+            <li>El Xocolater de Taradell i Sant Cacau</li>
+            <li>Red Passion</li>
+          </ul>
+          <div class="studio-case__foot">
+            <a class="text-link" href="/portfolio/panera-de-nadal-arrelat/">Obrir el cas d’Arrela’t {{arrow}}</a>
+          </div>
+        </div>
+        <div class="spread spread--4-9">
+          <figure class="frame">
+            <a class="frame__media" style="aspect-ratio: 2/3" href="/portfolio/panera-de-nadal-arrelat/" tabindex="-1" aria-hidden="true">
+              <x-img slot="panera-arrelat-cistell-mans" ratio="2/3" alt="Mans sostenint la panera de Nadal d’Arrela’t al prat" label="La panera d’Arrela’t"></x-img>
+            </a>
+          </figure>
+          <figure class="frame">
+            <a class="frame__media" style="aspect-ratio: 3/2" href="/portfolio/panera-de-nadal-arrelat/" tabindex="-1" aria-hidden="true">
+              <x-img slot="panera-arrelat-prat-vaques" ratio="3/2" alt="Ramat de vaques pasturant al prat el dia de la sessió d’Arrela’t" label="El prat d’Arrela’t"></x-img>
+            </a>
+          </figure>
+        </div>
       </div>
     </article>
   </div>
 </section>
 
-<section class="section needs-media" aria-labelledby="galeria">
-  <div class="section-head">
-    <h2 class="eyebrow" id="galeria">Galeria per temes</h2>
-    <p class="section-head__note">Fotos de diferents projectes, per temes.</p>
-  </div>
-  <div class="gallery">
-    <div class="gallery__group">
-      <h3 class="gallery__label">Cases<small>Allotjaments, per fora i per dins</small></h3>
-      <div class="gallery__grid">
-        <figure class="frame frame--wide"><div class="frame__media"><x-img slot="galeria-cases-1" ratio="3/2" alt="Una casa rural vista des dels camps" label="Cases · exterior"></x-img></div></figure>
-        <figure class="frame"><div class="frame__media"><x-img slot="galeria-cases-2" ratio="4/5" alt="Una habitació amb llum natural" label="Cases · habitació"></x-img></div></figure>
-        <figure class="frame"><div class="frame__media"><x-img slot="galeria-cases-3" ratio="4/5" alt="Un detall d’interior d’una casa rural" label="Cases · detall"></x-img></div></figure>
-      </div>
-    </div>
-    <div class="gallery__group">
-      <h3 class="gallery__label">Taula<small>Esmorzars, dinars i plats</small></h3>
-      <div class="gallery__grid">
-        <figure class="frame"><div class="frame__media"><x-img slot="galeria-taula-1" ratio="4/5" alt="Una taula parada amb producte de temporada" label="Taula · taula parada"></x-img></div></figure>
-        <figure class="frame"><div class="frame__media"><x-img slot="galeria-taula-2" ratio="4/5" alt="Un esmorzar amb producte de la zona" label="Taula · esmorzar"></x-img></div></figure>
-        <figure class="frame"><div class="frame__media"><x-img slot="galeria-taula-3" ratio="4/5" alt="Un plat de cuina de territori" label="Taula · plat"></x-img></div></figure>
-      </div>
-    </div>
-    <div class="gallery__group">
-      <h3 class="gallery__label">Producte<small>Lots, envasos i detalls</small></h3>
-      <div class="gallery__grid">
-        <figure class="frame frame--wide"><div class="frame__media"><x-img slot="galeria-producte-1" ratio="3/2" alt="Un lot de producte local amb llum natural" label="Producte · lot"></x-img></div></figure>
-        <figure class="frame"><div class="frame__media"><x-img slot="galeria-producte-2" ratio="4/5" alt="Un producte local de prop" label="Producte · detall"></x-img></div></figure>
-      </div>
-    </div>
-    <div class="gallery__group">
-      <h3 class="gallery__label">Entorn<small>Prats, camins i paisatge</small></h3>
-      <div class="gallery__grid">
-        <figure class="frame"><div class="frame__media"><x-img slot="galeria-entorn-1" ratio="4/5" alt="Prats i bosc al voltant d’una masia" label="Entorn · prats"></x-img></div></figure>
-        <figure class="frame frame--wide"><div class="frame__media"><x-img slot="galeria-entorn-2" ratio="3/2" alt="Una vall al capvespre" label="Entorn · la vall"></x-img></div></figure>
-      </div>
-    </div>
-    <div class="gallery__group">
-      <h3 class="gallery__label">Persones<small>Qui fa el negoci</small></h3>
-      <div class="gallery__grid">
-        <figure class="frame"><div class="frame__media"><x-img slot="galeria-persones-1" ratio="4/5" alt="Retrat d’una persona que porta un negoci rural" label="Persones · retrat"></x-img></div></figure>
-        <figure class="frame"><div class="frame__media"><x-img slot="galeria-persones-2" ratio="4/5" alt="Mans treballant el producte" label="Persones · mans"></x-img></div></figure>
-        <figure class="frame"><div class="frame__media"><x-img slot="galeria-persones-3" ratio="4/5" alt="Una persona atenent clients" label="Persones · atenció"></x-img></div></figure>
+<section class="section" aria-labelledby="seleccio" data-archive>
+  <div class="sec-head">
+    <p class="sec-head__idx"><span class="sec-head__n">02</span><span class="sec-head__label">Arxiu fotogràfic</span></p>
+    <div class="sec-head__main">
+      <div class="sec-head__copy">
+        <h2 class="h2" id="seleccio">Espais, taula, producte i entorn.</h2>
+        <p class="sec-head__lead">Cada imatge es mostra sense retallar, en la seva proporció original horitzontal o vertical.</p>
       </div>
     </div>
   </div>
+
+  <div class="filters-bar">
+    <p class="eyebrow">Filtra per àmbit visual</p>
+    <div class="filters" role="group" aria-label="Filtra les fotografies per tema">
+      <button class="filter" type="button" data-filter="*" aria-pressed="true">Tot <span class="filter__n">15</span></button>
+      <button class="filter" type="button" data-filter="espais" aria-pressed="false">Allotjaments i espais <span class="filter__n">5</span></button>
+      <button class="filter" type="button" data-filter="taula" aria-pressed="false">Taula i gastronomia <span class="filter__n">4</span></button>
+      <button class="filter" type="button" data-filter="producte" aria-pressed="false">Producte i obrador <span class="filter__n">4</span></button>
+      <button class="filter" type="button" data-filter="entorn" aria-pressed="false">Exterior i entorn <span class="filter__n">2</span></button>
+    </div>
+  </div>
+
+  <div class="archive-grid">
+    <figure class="archive-card" data-tags="espais">
+      <div class="archive-card__mat"><x-img slot="el-permanyer-sala-arcs" ratio="3/2" alt="Sala d’estar i menjador amb bigues de fusta i finestres d’arc obertes al jardí" label="Sala d’estar"></x-img></div>
+      <figcaption><span class="caption">01 · Sala amb vistes al jardí</span><span class="caption-meta">Espais</span></figcaption>
+    </figure>
+    <figure class="archive-card" data-tags="taula">
+      <div class="archive-card__mat"><x-img slot="el-permanyer-esmorzar-quadres" ratio="2/3" alt="Esmorzar amb pa torrat, suc i fuet sobre estovalles de quadres" label="Esmorzar"></x-img></div>
+      <figcaption><span class="caption">02 · Primera llum a taula</span><span class="caption-meta">Taula</span></figcaption>
+    </figure>
+    <figure class="archive-card" data-tags="producte">
+      <div class="archive-card__mat"><x-img slot="panera-arrelat-vi-herba" ratio="2/3" alt="Ampolla de vi Ça Liula sobre vímet entre l’herba verda" label="Vi Ça Liula"></x-img></div>
+      <figcaption><span class="caption">03 · Ça Liula · Damisel·la negre jove</span><span class="caption-meta">Producte</span></figcaption>
+    </figure>
+    <figure class="archive-card" data-tags="espais">
+      <div class="archive-card__mat"><x-img slot="el-permanyer-habitacio-pedra" ratio="3/2" alt="Habitació amb volta catalana i paret de pedra a El Permanyer" label="Habitació de pedra"></x-img></div>
+      <figcaption><span class="caption">04 · Volta catalana i paret de pedra</span><span class="caption-meta">Espais</span></figcaption>
+    </figure>
+    <figure class="archive-card" data-tags="taula">
+      <div class="archive-card__mat"><x-img slot="el-permanyer-taula-porxo" ratio="3/2" alt="Taula parada sota el porxo d’El Permanyer amb vi i jardí al fons" label="Taula al porxo"></x-img></div>
+      <figcaption><span class="caption">05 · Dinar sota el porxo</span><span class="caption-meta">Taula</span></figcaption>
+    </figure>
+    <figure class="archive-card" data-tags="producte">
+      <div class="archive-card__mat"><x-img slot="panera-arrelat-torro" ratio="2/3" alt="Torró artesà sostingut a la mà davant del prat" label="Torró artesà"></x-img></div>
+      <figcaption><span class="caption">06 · El Xocolater de Taradell i Sant Cacau</span><span class="caption-meta">Producte</span></figcaption>
+    </figure>
+    <figure class="archive-card" data-tags="espais">
+      <div class="archive-card__mat"><x-img slot="el-permanyer-habitacio-llum" ratio="2/3" alt="Raig de sol sobre un llit blanc amb capçal de fusta" label="Detall d’habitació"></x-img></div>
+      <figcaption><span class="caption">07 · L’hora exacta del matí</span><span class="caption-meta">Espais</span></figcaption>
+    </figure>
+    <figure class="archive-card" data-tags="entorn">
+      <div class="archive-card__mat"><x-img slot="el-permanyer-piscina-lectura" ratio="3/2" alt="Hoste llegint a la vora de la piscina d’El Permanyer" label="Piscina al migdia"></x-img></div>
+      <figcaption><span class="caption">08 · Migdia d’estiu a l’exterior</span><span class="caption-meta">Entorn</span></figcaption>
+    </figure>
+    <figure class="archive-card" data-tags="taula">
+      <div class="archive-card__mat"><x-img slot="el-permanyer-fusta-embotits" ratio="2/3" alt="Fusta d’embotits i formatge amb copes de vi negre" label="Embotits i vi"></x-img></div>
+      <figcaption><span class="caption">09 · Embotits i formatge a l’ombra</span><span class="caption-meta">Taula</span></figcaption>
+    </figure>
+    <figure class="archive-card" data-tags="producte">
+      <div class="archive-card__mat"><x-img slot="panera-arrelat-blat-escairat" ratio="2/3" alt="Pot de blat forment escairat cuit de Mas Terricabras sostingut a la mà" label="Mas Terricabras"></x-img></div>
+      <figcaption><span class="caption">10 · Mas Terricabras · Blat escairat</span><span class="caption-meta">Producte</span></figcaption>
+    </figure>
+    <figure class="archive-card" data-tags="espais">
+      <div class="archive-card__mat"><x-img slot="el-permanyer-cuina" ratio="3/2" alt="Cuina equipada amb maó vist, llinda de fusta antiga i llum natural" label="Cuina rústica"></x-img></div>
+      <figcaption><span class="caption">11 · Maó vist i llinda de fusta</span><span class="caption-meta">Espais</span></figcaption>
+    </figure>
+    <figure class="archive-card" data-tags="entorn">
+      <div class="archive-card__mat"><x-img slot="el-permanyer-porxo-vall" ratio="3/2" alt="Porxo d’arcada, barbacoa d’obra i els boscos de la vall al fons" label="Porxo i vall"></x-img></div>
+      <figcaption><span class="caption">12 · L’arcada oberta a la vall</span><span class="caption-meta">Entorn</span></figcaption>
+    </figure>
+    <figure class="archive-card" data-tags="taula">
+      <div class="archive-card__mat"><x-img slot="el-permanyer-esmorzar-pedra" ratio="2/3" alt="Taula exterior per a dos davant el mur de pedra de la masia" label="Esmorzar davant la pedra"></x-img></div>
+      <figcaption><span class="caption">13 · Esmorzar al peu de la façana</span><span class="caption-meta">Taula</span></figcaption>
+    </figure>
+    <figure class="archive-card" data-tags="producte">
+      <div class="archive-card__mat"><x-img slot="panera-arrelat-melmelada" ratio="2/3" alt="Pot de melmelada artesana de gerds Red Passion a la mà" label="Red Passion"></x-img></div>
+      <figcaption><span class="caption">14 · Red Passion · Melmelada de gerds</span><span class="caption-meta">Producte</span></figcaption>
+    </figure>
+    <figure class="archive-card" data-tags="espais">
+      <div class="archive-card__mat"><x-img slot="el-permanyer-menjador-volta" ratio="2/3" alt="Menjador interior amb volta catalana i taula llarga" label="Menjador amb volta"></x-img></div>
+      <figcaption><span class="caption">15 · Menjador sota la volta</span><span class="caption-meta">Espais</span></figcaption>
+    </figure>
+  </div>
+  <p class="filters__empty" hidden>No hi ha fotografies d’aquest tema.</p>
 </section>
 
 <section class="closing" aria-labelledby="tancament">
   <p class="eyebrow">El proper projecte</p>
-  <h2 class="closing__title" id="tancament">I si el següent fos el <em>teu</em>?</h2>
-  <p class="lead">Busquem projectes amb ànima: allotjaments, productors, cooperatives, restaurants i botigues que tenen alguna cosa a explicar.</p>
-  <a class="btn" href="/contacte/">Parlem {{arrow}}</a>
+  <h2 class="closing__title" id="tancament">I si el següent fos el teu?</h2>
+  <p class="lead">Treballem amb allotjaments, productors, cooperatives, restaurants i comerços de tot Catalunya que volen ensenyar la feina ben feta.</p>
+  <a class="btn" href="/contacte/">Demana una trucada de 20 minuts {{arrow}}</a>
 </section>

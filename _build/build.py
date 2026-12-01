@@ -67,7 +67,7 @@ PREUS = {
 NAV = [
     ("serveis", "Serveis", "/serveis/"),
     ("portfolio", "Portfolio", "/portfolio/"),
-    ("diari", "Diari", "/diari/"),
+    ("diari", "Guies", "/diari/"),
     ("qui-som", "Qui som", "/qui-som/"),
 ]
 
@@ -287,16 +287,20 @@ def parse_attrs(raw):
 
 def find_media(slot):
     img = None
+    sm = None
     for ext in ("webp", "jpg", "jpeg", "png"):
         p = ROOT / "assets" / "img" / f"{slot}.{ext}"
         if p.exists():
             img = f"/assets/img/{slot}.{ext}"
+            psm = ROOT / "assets" / "img" / f"{slot}-sm.{ext}"
+            if psm.exists():
+                sm = f"/assets/img/{slot}-sm.{ext}"
             break
     video = None
     p = ROOT / "assets" / "video" / f"{slot}.mp4"
     if p.exists():
         video = f"/assets/video/{slot}.mp4"
-    return img, video
+    return img, sm, video
 
 
 def render_slot(attrs, page_path):
@@ -306,7 +310,7 @@ def render_slot(attrs, page_path):
     label = attrs.get("label", alt)
     eager = "eager" in attrs
     wants_video = "video" in attrs
-    img, video = find_media(slot)
+    img, sm, video = find_media(slot)
 
     info = SLOTS.setdefault(slot, {"ratio": ratio, "label": label, "pages": set(),
                                    "video": wants_video})
@@ -323,10 +327,12 @@ def render_slot(attrs, page_path):
             w, h = (float(x) for x in ratio.split("/"))
         except ValueError:
             w, h = 4.0, 5.0
-        width = 2000
+        width = 1600 if w >= h else 1200
         height = round(width * h / w)
         loading = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy"'
-        return (f'<img class="fill" src="{img}" alt="{esc(alt)}" width="{width}" height="{height}" '
+        sizes = attrs.get("sizes") or ("(max-width: 760px) 94vw, 1088px" if w > h else "(max-width: 760px) 94vw, 540px")
+        srcset = f' srcset="{sm} 800w, {img} {width}w" sizes="{sizes}"' if sm else ""
+        return (f'<img class="fill" src="{img}"{srcset} alt="{esc(alt)}" width="{width}" height="{height}" '
                 f'{loading} decoding="async">')
     info.setdefault("status", "pendent")
     variant = int(hashlib.md5(slot.encode()).hexdigest(), 16) % 4
@@ -342,7 +348,7 @@ def expand_slots(body, page_path):
 
 # Contenidors d’una foto: si la foto és pendent, s’amaga tot el contenidor (amb el peu de foto).
 PENDING_BOX = re.compile(r'<(?:figure|div|a)\b[^>]*?\bclass="(?:[^"]*\s)?'
-                         r'(?:hero-media|frame|person__media|feature__media|post-card__cover|case-card__media)(?=[\s"])')
+                         r'(?:hero-media|plate|frame|person__media|feature__media|post-card__cover|case-card__media|sector-card__media|archive-card)(?=[\s"])')
 
 
 def hide_pending(body, page_path):
@@ -361,6 +367,194 @@ def hide_pending(body, page_path):
 
 
 # ---------------------------------------------------------------- shared blocks
+
+SECTORS_BENTO = {
+    "ca": {
+        "more": "Veure el sector",
+        "top": [
+            {
+                "n": "01",
+                "title": "Turisme rural",
+                "href": "/turisme-rural/",
+                "icon": "turisme-rural",
+                "slot": "el-permanyer-esmorzar-pedra",
+                "alt": "Taula d’esmorzar al sol davant el mur de pedra d’una casa rural",
+                "text": "Cases rurals, masies i petits hotels que volen ensenyar com es viu l’estada i reforçar la reserva directa.",
+                "items": [
+                    "Fotografia horitzontal (Booking i web) i vertical",
+                    "Reels d’un dia a la casa amb llum natural",
+                    "Perfil d’Instagram ordenat i fitxa de Google",
+                ],
+            },
+            {
+                "n": "02",
+                "title": "Productors i cellers",
+                "href": "/productors/",
+                "icon": "productors",
+                "slot": "panera-arrelat-vi-herba",
+                "alt": "Ampolla de vi Ça Liula sobre vímet trenat entre l’herba al sol",
+                "text": "Cellers, formatgeries, obradors i finques que volen mostrar d’on surt el que elaboren i qui hi ha darrere.",
+                "items": [
+                    "Fotografia d’envàs, finca i elaboració",
+                    "Campanyes de temporada i lots de venda",
+                    "Web de catàleg i venda directa",
+                ],
+            },
+        ],
+        "bottom": [
+            {
+                "n": "03",
+                "title": "Restaurants",
+                "href": "/restaurants/",
+                "icon": "restaurants",
+                "text": "Cuina de territori, km 0 i cases de menjar que volen ensenyar el plat i la sala sense aturar el servei.",
+                "items": [
+                    "Plats, sala i equip amb llum de dia",
+                    "Fitxa de Google Maps i ressenyes al dia",
+                    "Web ràpida amb carta en text i reserves",
+                ],
+            },
+            {
+                "n": "04",
+                "title": "Cooperatives",
+                "href": "/cooperatives/",
+                "icon": "cooperatives",
+                "text": "Cooperatives agràries, DOP i agrupacions que donen una mateixa veu a moltes famílies i finques.",
+                "items": [
+                    "Banc d’imatges de socis, finques i collites",
+                    "Vídeo documental i peces per a xarxes",
+                    "Web institucional i agrobotiga",
+                ],
+            },
+            {
+                "n": "05",
+                "title": "Comerç de proximitat",
+                "href": "/comerc-proximitat/",
+                "icon": "comerc-proximitat",
+                "text": "Botigues de producte local, fleques, queviures i obradors amb tracte propi darrere del taulell.",
+                "items": [
+                    "Fotografia d’aparador, producte i equip",
+                    "Horaris i fotos actuals a Google Maps",
+                    "Lots, encàrrecs i campanya de Nadal",
+                ],
+            },
+        ],
+    },
+    "es": {
+        "more": "Ver el sector",
+        "top": [
+            {
+                "n": "01",
+                "title": "Turismo rural",
+                "href": "/es/turismo-rural/",
+                "icon": "turisme-rural",
+                "slot": "el-permanyer-esmorzar-pedra",
+                "alt": "Mesa de desayuno al sol frente al muro de piedra de una casa rural",
+                "text": "Casas rurales, masías y pequeños hoteles que quieren enseñar cómo se vive la estancia y reforzar la reserva directa.",
+                "items": [
+                    "Fotografía horizontal (Booking y web) y vertical",
+                    "Reels de un día en la casa con luz natural",
+                    "Perfil de Instagram ordenado y ficha de Google",
+                ],
+            },
+            {
+                "n": "02",
+                "title": "Productores y bodegas",
+                "href": "/es/productores/",
+                "icon": "productors",
+                "slot": "panera-arrelat-vi-herba",
+                "alt": "Botella de vino Ça Liula sobre mimbre trenzado entre la hierba al sol",
+                "text": "Bodegas, queserías, obradores y fincas que quieren mostrar de dónde sale lo que elaboran y quién está detrás.",
+                "items": [
+                    "Fotografía de envase, finca y elaboración",
+                    "Campañas de temporada y lotes de venta",
+                    "Web de catálogo y venta directa",
+                ],
+            },
+        ],
+        "bottom": [
+            {
+                "n": "03",
+                "title": "Restaurantes",
+                "href": "/es/restaurantes/",
+                "icon": "restaurants",
+                "text": "Cocina de territorio, km 0 y casas de comidas que quieren enseñar el plato y la sala sin parar el servicio.",
+                "items": [
+                    "Platos, sala y equipo con luz de día",
+                    "Ficha de Google Maps y reseñas al día",
+                    "Web rápida con carta en texto y reservas",
+                ],
+            },
+            {
+                "n": "04",
+                "title": "Cooperativas",
+                "href": "/es/cooperativas/",
+                "icon": "cooperatives",
+                "text": "Cooperativas agrarias, DOP y agrupaciones que dan una misma voz a muchas familias y fincas.",
+                "items": [
+                    "Banco de imágenes de socios, fincas y cosechas",
+                    "Vídeo documental y piezas para redes",
+                    "Web institucional y agrotienda",
+                ],
+            },
+            {
+                "n": "05",
+                "title": "Comercio de proximidad",
+                "href": "/es/comercio-de-proximidad/",
+                "icon": "comerc-proximitat",
+                "text": "Tiendas de producto local, panaderías, ultramarinos y obradores con trato propio detrás del mostrador.",
+                "items": [
+                    "Fotografía de escaparate, producto y equipo",
+                    "Horarios y fotos actuales en Google Maps",
+                    "Lotes, encargos y campaña de Navidad",
+                ],
+            },
+        ],
+    },
+}
+
+
+def sectors_bento(lang="ca"):
+    data = SECTORS_BENTO["es" if lang == "es" else "ca"]
+    more = data["more"]
+
+    def items_list(items):
+        return '<span class="sector-card__list">' + "".join(f"<span>{esc(x)}</span>" for x in items) + "</span>"
+
+    top_html = []
+    for s in data["top"]:
+        top_html.append(
+            f'<li data-reveal><a class="sector-card sector-card--photo" href="{s["href"]}">'
+            f'<span class="sector-card__media"><x-img slot="{s["slot"]}" ratio="2/3" alt="{esc(s["alt"])}" label="{esc(s["title"])}"></x-img></span>'
+            f'<span class="sector-card__body">'
+            f'<span class="sector-card__head"><span class="sector-card__n">{s["n"]}</span><span class="sector-card__icon">{icon(s["icon"])}</span></span>'
+            f'<span class="sector-card__title">{esc(s["title"])}</span>'
+            f'<span class="sector-card__text">{esc(s["text"])}</span>'
+            f'{items_list(s["items"])}'
+            f'<span class="sector-card__more">{esc(more)} {ARROW}</span>'
+            f'</span></a></li>'
+        )
+
+    bot_html = []
+    for s in data["bottom"]:
+        bot_html.append(
+            f'<li data-reveal><a class="sector-card" href="{s["href"]}">'
+            f'<span class="sector-card__body">'
+            f'<span class="sector-card__head"><span class="sector-card__n">{s["n"]}</span><span class="sector-card__icon">{icon(s["icon"])}</span></span>'
+            f'<span class="sector-card__title">{esc(s["title"])}</span>'
+            f'<span class="sector-card__text">{esc(s["text"])}</span>'
+            f'{items_list(s["items"])}'
+            f'<span class="sector-card__more">{esc(more)} {ARROW}</span>'
+            f'</span></a></li>'
+        )
+
+    return (
+        '<div class="sectors-bento">'
+        '<ul class="sectors-bento__top">' + "".join(top_html) + "</ul>"
+        '<ul class="sectors-bento__bottom">' + "".join(bot_html) + "</ul>"
+        "</div>"
+    )
+
 
 def link_cards(items, current=None, extra_class="", places=False):
     cards = []
@@ -392,35 +586,22 @@ def reading_minutes(body):
 
 
 TOPICS = {
-    "turisme-rural": "Turisme rural",
+    "turisme-rural": "Cases rurals",
     "restaurants": "Restaurants",
-    "productors": "Productors",
+    "productors": "Productors i cellers",
     "comerc": "Comerç",
     "fotografia": "Fotografia",
-    "xarxes": "Xarxes",
-    "web": "Web",
+    "xarxes": "Instagram i xarxes",
+    "web": "Web i Google",
     "nadal": "Nadal",
 }
 
-
-def cover_url(a):
-    """Portada il·lustrada de l’article, si n’hi ha (assets/covers/<id>.jpg)."""
-    p = ROOT / "assets" / "covers" / f"{a['id']}.jpg"
-    return f"/assets/covers/{a['id']}.jpg" if p.exists() else None
-
-
-def cover_html(a, eager=False, cls="fill"):
-    url = cover_url(a)
-    if url:
-        loading = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy"'
-        alt = a.get("cover_alt")
-        if not alt:
-            print(f"Avís: la portada de {a['id']} no té text alternatiu (cover_alt a les metadades).")
-            alt = ""
-        return (f'<img class="{cls}" src="{url}" alt="{esc(alt)}" width="1600" height="1000" {loading} decoding="async">')
-    extra = " eager" if eager else ""
-    return (f'<x-img slot="{a["image"]}" ratio="16/10" alt="{esc(a["image_alt"])}" '
-            f'label="{esc(a["image_alt"])}"{extra}></x-img>')
+HOME_GUIDE_IDS = [
+    "fitxa-de-google-del-teu-negoci",
+    "perfil-instagram-casa-rural-tres-posts-fixos",
+    "que-ha-de-tenir-web-restaurant",
+    "fotografiar-lots-de-nadal",
+]
 
 
 def topics_html(a):
@@ -430,70 +611,92 @@ def topics_html(a):
     return '<p class="topics">' + "".join(f"<span>{esc(n)}</span>" for n in names) + "</p>"
 
 
-def post_meta(a):
-    return (f'<p class="post-meta"><span class="post-meta__cat">{esc(a["category"])}</span>'
-            f'<span>{a["minutes"]} min de lectura</span></p>')
+SECTOR_TOPICS = {"turisme-rural", "restaurants", "productors", "comerc"}
 
 
-def post_card(a, heading="h3"):
+def primary_topic(a):
+    tags = a.get("tags", [])
+    sec = next((t for t in tags if t in SECTOR_TOPICS), None)
+    key = sec or next((t for t in tags if t in TOPICS), None)
+    if not key:
+        return "Guia", "terra"
+    tone = "sage" if key in SECTOR_TOPICS else "terra"
+    return TOPICS[key], tone
+
+
+def guide_card(a, num=None, heading="h3"):
     tags = " ".join(a.get("tags", []))
-    return (f'<article class="post-card" data-tags="{tags}"><a class="post-card__link" href="{a["path"]}">'
-            f'<div class="post-card__cover">{cover_html(a)}</div>'
-            f'<div class="post-card__body">{post_meta(a)}'
-            f'<{heading} class="post-card__title">{esc(a["title"])}</{heading}>'
-            f'<p class="post-card__excerpt">{esc(a["description"])}</p>'
-            f'{topics_html(a)}</div></a></article>')
+    label, tone = primary_topic(a)
+    num_html = f'<span class="guide-card__n">Guia {num:02d}</span>' if num is not None else f'<span class="guide-card__n">{esc(a.get("category", "Guia"))}</span>'
+    secondary = [TOPICS[t] for t in a.get("tags", []) if t in TOPICS and TOPICS[t] != label][:2]
+    extra_tags = "".join(f'<span class="guide-card__subtag">{esc(x)}</span>' for x in secondary)
+    return (
+        f'<article class="guide-card guide-card--{tone}" data-tags="{tags}">'
+        f'<a class="guide-card__link" href="{a["path"]}">'
+        f'<div class="guide-card__meta">{num_html}'
+        f'<span class="guide-card__tag guide-card__tag--{tone}">{esc(label)}</span>'
+        f'{extra_tags}'
+        f'<span class="guide-card__time">{a["minutes"]} min</span></div>'
+        f'<{heading} class="guide-card__title">{esc(a["title"])}</{heading}>'
+        f'<p class="guide-card__excerpt">{esc(a["description"])}</p>'
+        f'<span class="guide-card__more">Llegir la guia {ARROW}</span>'
+        f'</a></article>'
+    )
 
 
-def post_grid(articles, cols=3):
-    return (f'<div class="post-grid post-grid--{cols}">' + "".join(post_card(a) for a in articles) + "</div>")
+def guide_grid(articles, cols=2, numbered=False):
+    cards = [guide_card(a, num=(i + 1 if numbered else None)) for i, a in enumerate(articles)]
+    return f'<div class="guide-grid guide-grid--{cols}">' + "".join(cards) + "</div>"
 
 
-def featured_article(articles):
-    return next((a for a in articles if a.get("featured")), articles[0])
+def diari_home(articles, limit=4):
+    by_id = {a["id"]: a for a in articles}
+    chosen = [by_id[gid] for gid in HOME_GUIDE_IDS if gid in by_id]
+    for a in articles:
+        if len(chosen) >= limit:
+            break
+        if a not in chosen:
+            chosen.append(a)
+    rows = []
+    for i, a in enumerate(chosen[:limit], start=1):
+        label, tone = primary_topic(a)
+        rows.append(
+            f'<li><a class="guide-row" href="{a["path"]}">'
+            f'<span class="guide-row__n">{i:02d}</span>'
+            f'<span class="guide-row__tag guide-card__tag--{tone}">{esc(label)}</span>'
+            f'<span class="guide-row__main">'
+            f'<strong class="guide-row__title">{esc(a["title"])}</strong>'
+            f'<span class="guide-row__desc">{esc(a["description"])}</span>'
+            f'</span>'
+            f'<span class="guide-row__end"><span class="guide-row__time">{a["minutes"]} min</span>'
+            f'<span class="svc__arrow" aria-hidden="true">{ARROW}</span></span>'
+            f'</a></li>'
+        )
+    return '<ol class="guide-index">' + "".join(rows) + "</ol>"
 
 
 def diari_index(articles):
-    top = featured_article(articles)
-    rest = [a for a in articles if a is not top]
-    counts = {k: sum(1 for a in rest if k in a.get("tags", [])) for k in TOPICS}
+    counts = {k: sum(1 for a in articles if k in a.get("tags", [])) for k in TOPICS}
     chips = ['<button class="filter" type="button" data-filter="*" aria-pressed="true">Tot '
-             f'<span class="filter__n">{len(rest)}</span></button>']
+             f'<span class="filter__n">{len(articles)}</span></button>']
     for key, label in TOPICS.items():
         if counts[key]:
             chips.append(f'<button class="filter" type="button" data-filter="{key}" aria-pressed="false">'
                          f'{esc(label)} <span class="filter__n">{counts[key]}</span></button>')
-    feature = (f'<article class="post-feature">'
-               f'<a class="post-feature__cover" href="{top["path"]}" tabindex="-1" aria-hidden="true">{cover_html(top, eager=True)}</a>'
-               f'<div class="post-feature__body">{post_meta(top)}'
-               f'<h2 class="post-feature__title"><a href="{top["path"]}">{esc(top["title"])}</a></h2>'
-               f'<p class="post-feature__excerpt">{esc(top["description"])}</p>{topics_html(top)}'
-               f'<a class="text-link" href="{top["path"]}">Llegir la guia {ARROW}</a></div></article>')
-    return f"""{feature}
-<div class="filters-bar">
-  <h2 class="eyebrow" id="tots-els-articles">Tots els articles</h2>
-  <div class="filters" role="group" aria-label="Filtra els articles per tema">{''.join(chips)}</div>
+    return f"""<div class="filters-bar">
+  <h2 class="eyebrow" id="tots-els-articles">Filtra per tipus de negoci o tema</h2>
+  <div class="filters" role="group" aria-label="Filtra les guies per negoci o tema">{''.join(chips)}</div>
 </div>
-{post_grid(rest)}
-<p class="filters__empty" hidden>No hi ha cap article d’aquest tema.</p>"""
+{guide_grid(articles, cols=2, numbered=True)}
+<p class="filters__empty" hidden>No hi ha cap guia d’aquest tema.</p>"""
 
 
-def article_cards(articles, limit, with_community):
-    cards = [post_card(a) for a in articles[:limit]]
-    if with_community:
-        cards.append(
-            '<article class="post-card"><a class="post-card__link" href="/comunitat/">'
-            '<div class="post-card__cover"><x-img slot="comunitat-portada" ratio="16/10" '
-            'alt="Un mercat de pagès a primera hora" label="Un mercat de pagès a primera hora"></x-img></div>'
-            '<div class="post-card__body"><p class="post-meta"><span class="post-meta__cat">L’Ordiguer Comunitat</span></p>'
-            '<h3 class="post-card__title">Mercats, festes, oficis i paisatges, des de dins</h3>'
-            f'<p class="post-card__excerpt">El nostre canal editorial sobre el territori. Segueix-nos a Instagram, @{SITE["instagram_comunitat"]}.</p>'
-            '</div></a></article>')
-    return f'<div class="post-grid post-grid--{len(cards)}">' + "".join(cards) + "</div>"
+def article_cards(articles, limit):
+    return diari_home(articles, limit)
 
 
 def article_rows(articles):
-    return post_grid(articles)
+    return guide_grid(articles, cols=3, numbered=False)
 
 
 def ig_url(handle):
@@ -576,7 +779,12 @@ def expand_parts(body, ctx):
         attrs = parse_attrs(m.group(1))
         name = attrs["name"]
         if name == "sectors":
-            return link_cards(SECTORS_ES if lang == "es" else SECTORS, ctx.get("path"))
+            sector_paths = {href for _, href, _ in SECTORS + SECTORS_ES}
+            if ctx.get("path") in sector_paths:
+                return link_cards(SECTORS_ES if lang == "es" else SECTORS, ctx.get("path"))
+            return sectors_bento(lang)
+        if name == "sectors-bento":
+            return sectors_bento(lang)
         if name == "services":
             return link_cards(SERVICES, ctx.get("path"))
         if name == "cases":
@@ -591,8 +799,8 @@ def expand_parts(body, ctx):
             return f'<a class="text-link" href="{url}" rel="noopener">{label} {ARROW}</a>'
         if name == "titular":
             return holder_sentence()
-        if name == "diari-cards":
-            return article_cards(ctx["articles"], int(attrs.get("limit", 2)), "community" in attrs)
+        if name == "diari-cards" or name == "diari-home":
+            return article_cards(ctx["articles"], int(attrs.get("limit", 4)))
         if name == "diari-index":
             return diari_index(ctx["articles"])
         if name == "diari-list":
@@ -653,21 +861,23 @@ def header_html(meta):
     mobile = "".join(f'<a href="{href}">{label}</a>' for _, label, href in nav)
     sub = "Estudi"
     return f"""<header class="site-header" id="capcalera">
-  <a class="logo" href="{t['home']}" aria-label="{t['logo_label']}">
-    <span class="logo__name">L’Ordiguer</span>
-    <span class="logo__bar" aria-hidden="true"></span>
-    <span class="logo__sub">{sub}</span>
-  </a>
-  <nav class="nav" aria-label="{t['nav_label']}">
-    {''.join(links)}
-  </nav>
-  <div class="site-header__end">
-    {lang_link(meta)}
-    <a class="cta-link" href="{t['contact']}"{cta_cur}>{t['cta']}</a>
-    <button class="menu-btn" id="obre-menu" type="button" aria-expanded="false" aria-controls="menu-mobil">
-      {t['menu']}
-      <span class="menu-btn__lines" aria-hidden="true"><span></span><span></span></span>
-    </button>
+  <div class="site-header__inner">
+    <a class="logo" href="{t['home']}" aria-label="{t['logo_label']}">
+      <span class="logo__name">L’Ordiguer</span>
+      <span class="logo__bar" aria-hidden="true"></span>
+      <span class="logo__sub">{sub}</span>
+    </a>
+    <nav class="nav" aria-label="{t['nav_label']}">
+      {''.join(links)}
+    </nav>
+    <div class="site-header__end">
+      {lang_link(meta)}
+      <a class="cta-link" href="{t['contact']}"{cta_cur}>{t['cta']}</a>
+      <button class="menu-btn" id="obre-menu" type="button" aria-expanded="false" aria-controls="menu-mobil">
+        {t['menu']}
+        <span class="menu-btn__lines" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
   </div>
 </header>
 <div class="menu" id="menu-mobil" hidden>
@@ -691,7 +901,7 @@ def header_html(meta):
 def footer_instagram():
     links = []
     if SITE["instagram_estudi"]:
-        links.append(ig_link(SITE["instagram_estudi"], "Instagram"))
+        links.append(ig_link(SITE["instagram_estudi"], "Estudi"))
     links.append(ig_link(SITE["instagram_comunitat"], "Comunitat"))
     return "".join(f'<p class="footer__small">{l}</p>' for l in links)
 
@@ -703,39 +913,44 @@ def footer_html(lang="ca"):
         lis = "".join(f'<li><a href="{href}">{esc(label)}</a></li>' for label, href, _ in items)
         return f'<div><p class="footer__h">{title}</p><ul>{lis}</ul></div>'
     if lang == "es":
+        where = "Terrassa y Bagà · Cataluña"
         cols = (col("Sectores", SECTORS_ES)
                 + col("Casos", CASES_ES)
                 + col("L’Ordiguer", [("Servicios", "/es/servicios/", ""), ("Contacto", "/es/contacto/", ""),
                                      ("Web en catalán", "/", "")]))
     else:
+        where = "Terrassa i Bagà · Catalunya"
         studio = [("Portfolio", "/portfolio/", ""), ("Comunitat", "/comunitat/", ""),
-                  ("Diari", "/diari/", ""), ("On treballem", "/on-treballem/", ""),
+                  ("Guies", "/diari/", ""), ("On treballem", "/on-treballem/", ""),
                   ("Qui som", "/qui-som/", ""), ("Contacte", "/contacte/", ""),
                   ("Configura el projecte", "/configura/", "")]
         cols = col('Sectors', SECTORS) + col('Serveis', SERVICES + SEASONAL) + col('L’Ordiguer', studio)
-    letters = "".join(f'<span aria-hidden="true">{c}</span>' for c in t["big"])
     return f"""<footer class="site-footer">
-  <div class="footer__grid">
-    <a class="big-cta" href="{t['contact']}" aria-label="{t['big_label']}">{letters}<span class="q" aria-hidden="true">?</span></a>
-    <div class="footer__contact">
-      <p class="footer__lead">{t['footer_lead']}</p>
-      <div class="email">
-        <span class="email__addr" data-email>{SITE['email']}</span>
-        <button class="copy" type="button" data-copy>{t['copy']}</button>
+  <div class="site-footer__inner">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <p class="footer__mark">L’Ordiguer <span>Estudi</span></p>
+        <p class="footer__where">{where}</p>
+        <p class="footer__lead">{t['footer_lead']}</p>
       </div>
-      {phone_block(lang, "footer__small footer__phone")}
-      {footer_instagram()}
+      <div class="footer__contact">
+        <div class="email">
+          <span class="email__addr" data-email>{SITE['email']}</span>
+          <button class="copy" type="button" data-copy>{t['copy']}</button>
+        </div>
+        {phone_block(lang, "footer__small footer__phone")}
+        <div class="footer__socials">{footer_instagram()}</div>
+      </div>
+    </div>
+    <nav class="footer__cols" aria-label="{t['footer_label']}">
+      {cols}
+    </nav>
+    <div class="footer__bar">
+      <span>© {TODAY.year} L’Ordiguer Estudi</span>
+      <a href="/privacitat/">{t['legal']}</a>
+      <span>{t['made']}</span>
     </div>
   </div>
-  <nav class="footer__cols" aria-label="{t['footer_label']}">
-    {cols}
-  </nav>
-  <div class="footer__bar">
-    <span>© {TODAY.year} L’Ordiguer Estudi</span>
-    <a href="/privacitat/">{t['legal']}</a>
-    <span>{t['made']}</span>
-  </div>
-  <div class="wordmark" aria-hidden="true"><span class="marca-gran">L’Ordiguer</span></div>
 </footer>"""
 
 
@@ -867,6 +1082,8 @@ def structured_data(meta, url, body):
         graph.append(entry)
 
     if meta.get("kind") == "article":
+        rp = meta.get("real_photo")
+        art_img = f"/assets/img/{rp['slot']}.jpg" if rp and (ROOT / "assets" / "img" / f"{rp['slot']}.jpg").exists() else og_image(meta)
         graph.append({
             "@type": "BlogPosting",
             "@id": url + "#article",
@@ -880,7 +1097,7 @@ def structured_data(meta, url, body):
             "mainEntityOfPage": {"@id": url + "#pagina"},
             "author": {"@id": org_id},
             "publisher": {"@id": org_id},
-            "image": SITE["base"] + (cover_url(meta) or og_image(meta)),
+            "image": SITE["base"] + art_img,
         })
 
     faqs = faq_entities(body)
@@ -974,7 +1191,6 @@ def layout(meta, body):
 </main>
 {footer_html(lang)}
 {wa_fixed(meta)}
-<div class="cursor-view" id="cursor-veure" aria-hidden="true">{t['view']}</div>
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/lenis.min.js" defer></script>
@@ -1017,37 +1233,54 @@ def article_body(meta, body, articles):
     more = ""
     rel = related(meta, articles)
     if rel:
-        more = f"""<section class="section" aria-labelledby="mes-diari">
+        more = f"""<section class="section section--linen" aria-labelledby="mes-diari">
   <div class="section-head">
-    <h2 class="eyebrow" id="mes-diari">Per seguir llegint</h2>
-    <a class="text-link" href="/diari/">Tot el Diari {ARROW}</a>
+    <h2 class="eyebrow" id="mes-diari">Altres guies per al teu negoci</h2>
+    <a class="text-link" href="/diari/">Totes les guies {ARROW}</a>
   </div>
-  {post_grid(rel)}
+  {guide_grid(rel, cols=3)}
 </section>"""
     toc_html = ""
     if len(toc) > 2:
         items = "".join(f'<li><a href="#{slug}">{esc(text)}</a></li>' for slug, text in toc)
-        toc_html = (f'<nav class="toc" aria-label="En aquest article"><p class="toc__h">En aquest article</p>'
+        toc_html = (f'<nav class="toc" aria-label="En aquesta guia"><p class="toc__h">En aquesta guia</p>'
                     f'<ol>{items}</ol></nav>')
+    photo_html = ""
+    rp = meta.get("real_photo")
+    if rp:
+        ratio = rp.get("ratio", "3/2")
+        cap = esc(rp.get("caption", ""))
+        cmeta = esc(rp.get("meta", "Cas real"))
+        photo_html = (
+            f'\n  <figure class="plate article-photo">'
+            f'<div class="plate__media" style="aspect-ratio: {ratio}">'
+            f'<x-img slot="{rp["slot"]}" ratio="{ratio}" alt="{esc(rp["alt"])}" label="{esc(rp["alt"])}" eager></x-img>'
+            f'</div>'
+            f'<figcaption><span class="caption">{cap}</span><span class="caption-meta">{cmeta}</span></figcaption>'
+            f'</figure>'
+        )
+    closing = f"""<section class="closing" aria-labelledby="tancament-guia">
+  <p class="eyebrow">L’Ordiguer Estudi</p>
+  <h2 class="closing__title" id="tancament-guia">Prefereixes que ho fem nosaltres per al teu negoci?</h2>
+  <p class="lead">En una trucada de 20 minuts revisem el teu cas i et diem per on començaríem i què costaria.</p>
+  <a class="btn" href="/contacte/">Demana la trucada {ARROW}</a>
+</section>"""
     return f"""<article class="article">
   <header class="article-head">
-    {post_meta(meta).replace('<p class="post-meta">', '<p class="post-meta" data-intro>')}
-    <h1 class="article-title" data-split>{meta['title']}</h1>
+    <p class="post-meta" data-intro><span class="post-meta__cat">{esc(meta['category'])}</span><span>{meta['minutes']} min de lectura</span><span>{format_date(meta['date'])}</span></p>
+    <h1 class="article-title">{meta['title']}</h1>
     <p class="article-lead" data-intro>{meta['description']}</p>
     {topics_html(meta)}
-  </header>
-  <figure class="article-cover">{cover_html(meta, eager=True)}</figure>
+  </header>{photo_html}
   <div class="article-body">
-    <aside class="article-aside">
-      <p class="article-date">Publicat el {format_date(meta['date'])}</p>
-      {toc_html}
-    </aside>
+    {toc_html}
     <div class="prose">
 {body}
     </div>
   </div>
 </article>
-{more}"""
+{more}
+{closing}"""
 
 
 def redirect_stub(target):
@@ -1137,14 +1370,12 @@ def svc_row(name, desc, href=None):
 
 def faq_block(items):
     rows = "".join(
-        f'\n        <details class="faq__item">\n          <summary>{q}</summary>\n'
-        f'          <div class="faq__answer">{a}</div>\n        </details>' for q, a in items)
+        f'\n      <details class="faq__item">\n        <summary>{q}</summary>\n'
+        f'        <div class="faq__answer">{a}</div>\n      </details>' for q, a in items)
     return f"""<section class="section" aria-labelledby="preguntes">
-  <div class="split">
-    <h2 class="eyebrow split__label" id="preguntes">Preguntes freqüents</h2>
-    <div class="split__body">
-      <div class="faq">{rows}
-      </div>
+  <div class="narrow">
+    <h2 class="eyebrow section-label" id="preguntes">Preguntes freqüents</h2>
+    <div class="faq">{rows}
     </div>
   </div>
 </section>"""
@@ -1153,12 +1384,10 @@ def faq_block(items):
 def towns_block(c, label="Pobles on treballem"):
     towns = "".join(f"<li>{esc(t)}</li>" for t in c["towns"])
     return f"""<section class="section section--tight" aria-labelledby="pobles">
-  <div class="split">
-    <h2 class="eyebrow split__label" id="pobles">{label}</h2>
-    <div class="split__body">
-      <ul class="moments moments--places">{towns}</ul>
-      <p class="split__intro">I a la resta {c['de']}{esc(c['name'])}.</p>
-    </div>
+  <div class="narrow">
+    <h2 class="eyebrow section-label" id="pobles">{label}</h2>
+    <ul class="moments moments--places">{towns}</ul>
+    <p class="lead">{esc(f"I a la resta {c['de']}{c['name']}.")}</p>
   </div>
 </section>"""
 
@@ -1166,8 +1395,9 @@ def towns_block(c, label="Pobles on treballem"):
 def closing_block(c):
     return f"""<section class="closing" aria-labelledby="tancament">
   <p class="eyebrow">{esc(c['name'])}</p>
-  <h2 class="closing__title" id="tancament">Tens un projecte {c['a']}<em>{esc(c['name'])}</em>?</h2>
-  <a class="btn" href="/contacte/">Parlem {ARROW}</a>
+  <h2 class="closing__title" id="tancament">Tens un projecte {c['a']}{esc(c['name'])}?</h2>
+  <p class="lead">Comencem per una trucada de 20 minuts per conèixer el negoci i dir-te com ho plantejaríem.</p>
+  <a class="btn" href="/contacte/">Demana la trucada {ARROW}</a>
 </section>"""
 
 
@@ -1224,20 +1454,41 @@ def comarca_page(c, by_slug, local):
             f"Sí. Treballem {a_place(towns[0])}, {esc(join_ca(towns[1:]))}, i ens desplacem a qualsevol punt de la comarca."]]
     faq += c["faq"]
 
+    local_case = ""
+    if slug == "llucanes":
+        local_case = f"""<section class="section section--ink" aria-labelledby="cas-local">
+  <div class="section-head">
+    <h2 class="eyebrow" id="cas-local">Feina al Lluçanès</h2>
+    <a class="text-link" href="/portfolio/">Tot el portfolio {ARROW}</a>
+  </div>
+  <article class="story-case">
+    <div class="spread spread--9-4">
+      <figure class="frame"><a class="frame__media" style="aspect-ratio: 3/2" href="/portfolio/el-permanyer/" tabindex="-1" aria-hidden="true"><x-img slot="el-permanyer-masia" ratio="3/2" alt="La masia de pedra d’El Permanyer a Sant Bartomeu del Grau"></x-img></a></figure>
+      <figure class="frame"><a class="frame__media" style="aspect-ratio: 2/3" href="/portfolio/el-permanyer/" tabindex="-1" aria-hidden="true"><x-img slot="el-permanyer-esmorzar-suc" ratio="2/3" alt="Esmorzar al sol a la casa rural El Permanyer"></x-img></a></figure>
+    </div>
+    <div class="story-case__body">
+      <p class="case__meta">Sant Bartomeu del Grau · Turisme rural</p>
+      <h3 class="story-case__title"><a href="/portfolio/el-permanyer/">El Permanyer</a></h3>
+      <p>Dos dies a la casa per fotografiar i gravar com s’hi està del matí al vespre, i refer el perfil d’Instagram amb tres publicacions fixades i històries de reserves.</p>
+      <a class="text-link" href="/portfolio/el-permanyer/">Veure el cas {ARROW}</a>
+    </div>
+  </article>
+</section>"""
+
     body = f"""<section class="page-hero">
   <div class="page-hero__text">
     <p class="eyebrow" data-intro>{esc(name)} · {esc(c['capital'])}</p>
-    <h1 class="page-title" data-split>Fotografia, vídeo i xarxes {c['a']}<em>{esc(name)}</em>.</h1>
-  </div>
-  <div class="page-hero__side">
-    <p data-intro>{esc(c['lead'])}</p>
+    <h1 class="page-title">{esc(f"Fotografia, vídeo i xarxes {c['a']}")}<em>{esc(name)}</em>.</h1>
+    <p class="page-hero__lead" data-intro>{esc(c['lead'])}</p>
     <a class="btn" href="/contacte/" data-intro>Parlem del teu projecte {ARROW}</a>
   </div>
 </section>
 
-<section class="section manifest" aria-labelledby="territori">
-  <h2 class="eyebrow manifest__label" id="territori">El territori</h2>
-  <p class="manifest__text manifest__text--sm" data-ink>{c['territory']}</p>
+<section class="section section--tight" aria-labelledby="territori">
+  <div class="narrow">
+    <h2 class="eyebrow section-label" id="territori">El territori</h2>
+    <p class="editorial-lead">{c['territory']}</p>
+  </div>
 </section>
 
 <section class="section section--tight" aria-label="La comarca">
@@ -1248,7 +1499,9 @@ def comarca_page(c, by_slug, local):
   </dl>
 </section>
 
-<section class="section section--tight" aria-labelledby="que-fem">
+{local_case}
+
+<section class="section section--sand" aria-labelledby="que-fem">
   <div class="section-head">
     <h2 class="eyebrow" id="que-fem">Què fem {c['a']}{esc(name)}</h2>
     <p class="section-head__note">{esc(c['character'])}.</p>
@@ -1258,7 +1511,7 @@ def comarca_page(c, by_slug, local):
 
 {towns_block(c)}
 
-<section class="section section--tight" aria-labelledby="per-a-qui">
+<section class="section section--linen" aria-labelledby="per-a-qui">
   <div class="section-head">
     <h2 class="eyebrow" id="per-a-qui">Per a qui</h2>
     <a class="text-link" href="/serveis/">Tots els serveis {ARROW}</a>
@@ -1310,20 +1563,20 @@ def local_service_page(c, key, texts, services, by_slug):
     body = f"""<section class="page-hero">
   <div class="page-hero__text">
     <p class="eyebrow" data-intro>{esc(svc['name'])} · {esc(name)}</p>
-    <h1 class="page-title" data-split>{texts['h1']}</h1>
-  </div>
-  <div class="page-hero__side">
-    <p data-intro>{esc(texts['lead'])}</p>
+    <h1 class="page-title">{texts['h1']}</h1>
+    <p class="page-hero__lead" data-intro>{esc(texts['lead'])}</p>
     <a class="btn" href="/contacte/" data-intro>Demana pressupost {ARROW}</a>
   </div>
 </section>
 
-<section class="section manifest" aria-labelledby="context">
-  <h2 class="eyebrow manifest__label" id="context">{esc(name)}</h2>
-  <p class="manifest__text manifest__text--sm" data-ink>{texts['statement']}</p>
+<section class="section section--tight" aria-labelledby="context">
+  <div class="narrow">
+    <h2 class="eyebrow section-label" id="context">{esc(name)}</h2>
+    <p class="editorial-lead">{texts['statement']}</p>
+  </div>
 </section>
 
-<section class="section section--tight" aria-labelledby="que-inclou">
+<section class="section section--sand" aria-labelledby="que-inclou">
   <div class="section-head">
     <h2 class="eyebrow" id="que-inclou">Què inclou</h2>
     <a class="text-link" href="{svc['general']}">Més sobre {esc(svc['name'].lower())} {ARROW}</a>
@@ -1335,7 +1588,7 @@ def local_service_page(c, key, texts, services, by_slug):
 
 {faq_block(faq)}
 
-<section class="section section--tight" aria-labelledby="altres-serveis">
+<section class="section section--linen" aria-labelledby="altres-serveis">
   <div class="section-head">
     <h2 class="eyebrow" id="altres-serveis">Altres serveis {c['a']}{esc(name)}</h2>
     <a class="text-link" href="{HUB}{slug}/">{esc(name)}, tots els serveis {ARROW}</a>
@@ -1373,10 +1626,8 @@ def hub_page(comarques):
     body = f"""<section class="page-hero">
   <div class="page-hero__text">
     <p class="eyebrow" data-intro>Comarca a comarca</p>
-    <h1 class="page-title" data-split>On <em>treballem</em>.</h1>
-  </div>
-  <div class="page-hero__side">
-    <p data-intro>Treballem a tota Catalunya. Aquestes són les comarques que tenim més a prop. Cada comarca té el seu paisatge, el seu producte i el seu ritme.</p>
+    <h1 class="page-title">On <em>treballem</em>.</h1>
+    <p class="page-hero__lead" data-intro>Treballem a tota Catalunya. Aquestes són les comarques que tenim més a prop: cada una amb el seu paisatge, el seu producte i el seu ritme.</p>
   </div>
 </section>
 
@@ -1388,7 +1639,7 @@ def hub_page(comarques):
   <ul class="place-list">{bcn}</ul>
 </section>
 
-<section class="section section--tight" aria-labelledby="comarques-veines">
+<section class="section section--sand" aria-labelledby="comarques-veines">
   <div class="section-head">
     <h2 class="eyebrow" id="comarques-veines">Comarques veïnes</h2>
     <p class="section-head__note">{n_near} comarques</p>
@@ -1398,7 +1649,7 @@ def hub_page(comarques):
 
 <section class="closing" aria-labelledby="tancament">
   <p class="eyebrow">A tota Catalunya</p>
-  <h2 class="closing__title" id="tancament">La teva comarca no <em>hi és</em>?</h2>
+  <h2 class="closing__title" id="tancament">La teva comarca no hi surt?</h2>
   <p class="lead">Ens desplacem a qualsevol punt de Catalunya. Explica’ns el projecte.</p>
   <a class="btn" href="/contacte/">Parlem {ARROW}</a>
 </section>"""
@@ -1481,7 +1732,7 @@ def build():
 
     for meta, body in articles:
         meta.setdefault("nav", "diari")
-        meta.setdefault("crumbs", [["Diari", "/diari/"], [meta["title"], None]])
+        meta.setdefault("crumbs", [["Guies", "/diari/"], [meta["title"], None]])
         ctx = {"path": meta["path"], "articles": article_index}
         inner = add_icons(expand_parts(body, ctx))
         html_body = add_icons(article_body(meta, inner, article_index))

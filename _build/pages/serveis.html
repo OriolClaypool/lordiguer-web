@@ -3,35 +3,133 @@
   "id": "serveis",
   "path": "/serveis/",
   "nav": "serveis",
-  "title": "Serveis de fotografia, vídeo, xarxes i web | L’Ordiguer Estudi",
+  "title": "Serveis i preus de fotografia, vídeo, xarxes i web | L’Ordiguer Estudi",
   "og_title": "Fotografia, vídeo, xarxes i web amb una sola mirada",
-  "description": "Fotografia, vídeo, gestió de xarxes socials i disseny web per a negocis del territori català. Per a turisme rural, productors, cooperatives, restaurants i comerç.",
+  "description": "Fotografia, vídeo, gestió de xarxes socials, fitxa de Google i disseny web per a negocis del territori català, amb tres punts de partida i preus clars.",
   "crumbs": [["Serveis", null]],
   "priority": 0.9
 }
 -->
 <section class="page-hero">
   <div class="page-hero__text">
-    <p class="eyebrow" data-intro>Serveis</p>
-    <h1 class="page-title" data-split>Fotografia, vídeo, xarxes i web amb una sola <em>mirada</em>.</h1>
-  </div>
-  <div class="page-hero__side">
-    <p data-intro>Quatre disciplines que fem servir juntes o per separat, segons el que necessiti el teu projecte. Sempre amb llum natural, en català i sense pressa.</p>
-    <a class="btn" href="/contacte/" data-intro>Parlem del teu projecte {{arrow}}</a>
+    <p class="eyebrow">Serveis i preus</p>
+    <h1 class="page-title">Fotografia, vídeo, xarxes i web amb una sola <em>mirada</em>.</h1>
+    <p class="page-hero__lead">Quatre disciplines que treballem juntes o per separat segons el moment del teu negoci. Sempre amb llum natural, en català i amb pressupost tancat d’entrada.</p>
+    <a class="btn" href="/contacte/">Parlem del teu projecte {{arrow}}</a>
   </div>
 </section>
 
-<section class="section section--tight" aria-labelledby="disciplines">
-  <div class="section-head">
-    <h2 class="eyebrow" id="disciplines">Disciplines</h2>
-    <p class="section-head__note">Eines creatives per a negocis que volen ser recordats.</p>
+<section class="section section--flush section--tight" aria-label="Mostra visual">
+  <div class="spread spread--9-4">
+    <figure class="frame">
+      <div class="frame__media" style="aspect-ratio: 3/2">
+        <x-img slot="el-permanyer-sala-arcs" ratio="3/2" alt="Sala d’estar amb bigues de fusta i finestres obertes al jardí a El Permanyer" label="Fotografia d’espais" eager></x-img>
+      </div>
+      <figcaption><span class="caption">Fotografia d’espais i estades</span><span class="caption-meta">Allotjaments i sala</span></figcaption>
+    </figure>
+    <figure class="frame">
+      <div class="frame__media" style="aspect-ratio: 2/3">
+        <x-img slot="panera-arrelat-vi-mans" ratio="2/3" alt="Mans sostenint l’ampolla de vi Ça Liula amb vaques pasturant al fons" label="Fotografia de producte" eager></x-img>
+      </div>
+      <figcaption><span class="caption">Producte i ofici</span><span class="caption-meta">Proximitat</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section section--sand" id="preus" aria-labelledby="preus-titol">
+  <div class="sec-head">
+    <p class="sec-head__idx"><span class="sec-head__n">01</span><span class="sec-head__label">Tarifes</span></p>
+    <div class="sec-head__main">
+      <div class="sec-head__copy">
+        <h2 class="h2" id="preus-titol">Tres punts de partida, i cada un inclou l’anterior.</h2>
+        <p class="sec-head__lead">Pots començar pel primer graó o anar directament al perfil complet. La resta d’opcions s’hi afegeixen amb pressupost tancat després de parlar-ne.</p>
+      </div>
+    </div>
+  </div>
+
+  <ul class="offers">
+    <li class="offer" data-reveal>
+      <p class="offer__tag">Per començar</p>
+      <h3 class="offer__name">Fotos i fitxa de Google</h3>
+      <p class="offer__price"><small>Des de</small> {{preu:per-comencar}}</p>
+      <x-obertura><p class="offer__note">Preu d’obertura. Després, {{preu-normal:per-comencar}}.</p></x-obertura>
+      <p class="offer__desc">Fotografies noves i la fitxa de Google posada al dia perquè qui et busca et trobi i et triï, fins i tot si no fas servir Instagram.</p>
+      <span class="svc-card__list">
+        <span>Mitja jornada de fotografia</span>
+        <span>25–30 fotografies editades per a la web, la carta, les reserves i les xarxes</span>
+        <span>Fitxa de Google: categories, descripció, serveis i fotos noves</span>
+      </span>
+      <a class="text-link offer__more" href="/contacte/">Parlem-ne {{arrow}}</a>
+    </li>
+
+    <li class="offer offer--featured" data-reveal>
+      <div class="offer__top"><p class="offer__tag">Foto, vídeo i perfil</p><span class="tier__badge">Més escollit</span></div>
+      <h3 class="offer__name">Un dia al teu negoci</h3>
+      <p class="offer__price"><small>Des de</small> {{preu:foto-video}}</p>
+      <x-obertura><p class="offer__note">Preu d’obertura. Després, {{preu-normal:foto-video}}.</p></x-obertura>
+      <p class="offer__desc">Una sessió conjunta de fotografia i vídeo, i la capçalera d’Instagram posada a punt. Pensat per a negocis que capten clients a les xarxes.</p>
+      <span class="svc-card__list">
+        <span>Tot el que inclou «Per començar»</span>
+        <span>Sessió amb tots dos (fotografia i vídeo)</span>
+        <span>4 reels verticals, útils també per a TikTok i la web</span>
+        <span>Instagram: foto de perfil, bio i destacats</span>
+      </span>
+      <a class="text-link offer__more" href="/contacte/">Parlem-ne {{arrow}}</a>
+    </li>
+
+    <li class="offer" data-reveal>
+      <p class="offer__tag">Complet</p>
+      <h3 class="offer__name">El perfil complet</h3>
+      <p class="offer__price"><small>Des de</small> {{preu:complet}}</p>
+      <x-obertura><p class="offer__note">Preu d’obertura. Després, {{preu-normal:complet}}.</p></x-obertura>
+      <p class="offer__desc">Un perfil que explica tot el negoci a qui hi aterra per primer cop. És exactament el treball fet a El Permanyer.</p>
+      <span class="svc-card__list">
+        <span>Tot el que inclou «Foto, vídeo i perfil»</span>
+        <span>Tres publicacions fixades, amb text i disseny</span>
+        <span>Històries de reserves amb enllaç directe</span>
+        <span>El perfil sencer, llest per publicar</span>
+      </span>
+      <a class="text-link offer__more" href="/portfolio/el-permanyer/">Veure el cas d’El Permanyer {{arrow}}</a>
+    </li>
+
+    <li class="offer offer--plain offer--wide" data-reveal>
+      <div class="offer__head">
+        <p class="offer__tag">A mida</p>
+        <h3 class="offer__name">Extres i continuïtat</h3>
+        <p class="offer__desc">Es poden afegir a qualsevol dels tres graons o contractar-se per separat.</p>
+      </div>
+      <span class="svc-card__list">
+        <span>Xarxes cada mes, des de {{preu:xarxes}}/mes</span>
+        <span>Vídeo de presentació (60–90 s), des de {{preu:video}}</span>
+        <span>Disseny web: web nova, retocs o SEO local</span>
+        <span>Posada en marxa de TikTok</span>
+      </span>
+      <a class="text-link offer__more" href="/contacte/">Explica’ns què necessites {{arrow}}</a>
+    </li>
+  </ul>
+
+  <div class="values values--3 offers__terms">
+    <x-obertura><div class="value"><h3>Tarifa d’obertura</h3><p>Els cinc primers projectes tenen un {{descompte}} menys fins al {{obertura-fins}}, extres inclosos. A canvi et demanem unes paraules, una ressenya a Google i permís per ensenyar la feina.</p></div></x-obertura>
+    <div class="value"><h3>Desplaçament</h3><p>Inclòs fins a 30&nbsp;km de Terrassa o de Bagà. A partir d’aquí, 0,40&nbsp;€ per quilòmetre.</p></div>
+    <div class="value"><h3>Pagament</h3><p>La meitat en reservar la data i la resta en el lliurament. Preus sense IVA.</p></div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="disciplines">
+  <div class="sec-head">
+    <p class="sec-head__idx"><span class="sec-head__n">02</span><span class="sec-head__label">Disciplines</span></p>
+    <div class="sec-head__main">
+      <div class="sec-head__copy">
+        <h2 class="h2" id="disciplines">Cada servei al detall.</h2>
+      </div>
+    </div>
   </div>
   <ul class="svc-list">
     <li class="svc">
       <span class="svc__rule" aria-hidden="true"></span>
       <a class="svc__link" href="/fotografia/">
         <span class="svc__name">Fotografia</span>
-        <span class="svc__desc">Espais, producte, retrat i reportatge. Treballem amb llum natural i paciència.</span>
+        <span class="svc__desc">Espais, producte, gastronomia, retrat i reportatge amb llum natural.</span>
         <span class="svc__arrow" aria-hidden="true">{{arrow}}</span>
       </a>
     </li>
@@ -39,7 +137,7 @@
       <span class="svc__rule" aria-hidden="true"></span>
       <a class="svc__link" href="/video/">
         <span class="svc__name">Vídeo</span>
-        <span class="svc__desc">Marca, reportatge i peces curtes per a xarxes. Fet per explicar, no per impressionar.</span>
+        <span class="svc__desc">Peces curtes per a xarxes i vídeos de presentació per a la web, fets per explicar.</span>
         <span class="svc__arrow" aria-hidden="true">{{arrow}}</span>
       </a>
     </li>
@@ -47,69 +145,19 @@
       <span class="svc__rule" aria-hidden="true"></span>
       <a class="svc__link" href="/xarxes-socials/">
         <span class="svc__name">Xarxes socials</span>
-        <span class="svc__desc">Estratègia, contingut i publicació amb criteri editorial. Per a qui no té temps, però sí té gust.</span>
+        <span class="svc__desc">Estratègia, contingut propi i publicació constant amb criteri editorial.</span>
         <span class="svc__arrow" aria-hidden="true">{{arrow}}</span>
       </a>
     </li>
     <li class="svc">
       <span class="svc__rule" aria-hidden="true"></span>
       <a class="svc__link" href="/disseny-web/">
-        <span class="svc__name">Web</span>
-        <span class="svc__desc">Webs a mida, ràpides i preparades perquè Google les entengui.</span>
+        <span class="svc__name">Disseny web</span>
+        <span class="svc__desc">Webs a mida, ràpides i preparades per a Google, les reserves o la venda directa.</span>
         <span class="svc__arrow" aria-hidden="true">{{arrow}}</span>
       </a>
     </li>
   </ul>
-</section>
-
-<section class="section section--tight" id="preus" aria-labelledby="preus-titol">
-  <div class="section-head">
-    <h2 class="eyebrow" id="preus-titol">Preus</h2>
-    <p class="section-head__note">Tres punts de partida, i cada un inclou l’anterior. La resta, parlant-ne.</p>
-  </div>
-  <ul class="offers">
-    <li class="offer" data-reveal>
-      <p class="offer__tag">Per començar</p>
-      <h3 class="offer__name">Fotos i fitxa de Google</h3>
-      <p class="offer__price"><small>Des de</small> {{preu:per-comencar}}</p>
-      <x-obertura><p class="offer__note">Preu d’obertura. Després, {{preu-normal:per-comencar}}.</p></x-obertura>
-      <p class="offer__desc">Fotos noves i la fitxa de Google posada a punt, perquè qui et busca et trobi i et triï. Serveix a qualsevol negoci, també si no fas servir Instagram.</p>
-      <span class="svc-card__list"><span>Mitja jornada de fotografia</span><span>25–30 fotografies editades, per a la web, la carta o les reserves i les xarxes</span><span>Fitxa de Google: categories, descripció, serveis i fotos noves</span></span>
-      <a class="text-link offer__more" href="/contacte/">Parlem-ne {{arrow}}</a>
-    </li>
-    <li class="offer" data-reveal>
-      <p class="offer__tag">Foto, vídeo i perfil</p>
-      <h3 class="offer__name">Un dia al teu negoci</h3>
-      <p class="offer__price"><small>Des de</small> {{preu:foto-video}}</p>
-      <x-obertura><p class="offer__note">Preu d’obertura. Després, {{preu-normal:foto-video}}.</p></x-obertura>
-      <p class="offer__desc">Una sessió amb fotografia i vídeo, i l’Instagram al dia. Convé als negocis que troben clients a les xarxes.</p>
-      <span class="svc-card__list"><span>Tot el que inclou «Per començar»</span><span>La sessió, amb tots dos</span><span>4 reels, que també serveixen per a TikTok i la web</span><span>Instagram: foto de perfil, bio i destacats</span></span>
-      <a class="text-link offer__more" href="/contacte/">Parlem-ne {{arrow}}</a>
-    </li>
-    <li class="offer" data-reveal>
-      <p class="offer__tag">Complet</p>
-      <h3 class="offer__name">El perfil complet</h3>
-      <p class="offer__price"><small>Des de</small> {{preu:complet}}</p>
-      <x-obertura><p class="offer__note">Preu d’obertura. Després, {{preu-normal:complet}}.</p></x-obertura>
-      <p class="offer__desc">Un perfil que explica el negoci a qui hi entra per primer cop. Convé a qui ven estades o experiències des d’Instagram. És el que hem fet a El Permanyer.</p>
-      <span class="svc-card__list"><span>Tot el que inclou «Foto, vídeo i perfil»</span><span>Tres publicacions fixades, amb text i disseny</span><span>Històries de reserves, amb enllaç</span><span>El perfil sencer, a punt per publicar</span></span>
-      <a class="text-link offer__more" href="/portfolio/el-permanyer/">Veure el cas d’El Permanyer {{arrow}}</a>
-    </li>
-    <li class="offer offer--plain offer--wide" data-reveal>
-      <div class="offer__head">
-        <p class="offer__tag">A part</p>
-        <h3 class="offer__name">Extres</h3>
-        <p class="offer__desc">S’afegeixen a qualsevol dels tres, amb pressupost a part.</p>
-      </div>
-      <span class="svc-card__list"><span>Xarxes cada mes, des de {{preu:xarxes}}</span><span>Vídeo de presentació, des de {{preu:video}}</span><span>Web: retocs, web nova o SEO local</span><span>Perfil de TikTok</span></span>
-      <a class="text-link offer__more" href="/contacte/">Explica’ns què necessites {{arrow}}</a>
-    </li>
-  </ul>
-  <div class="values values--3 offers__terms">
-    <x-obertura><div class="value"><h3>Tarifa d’obertura</h3><p>Els cinc primers projectes tenen un {{descompte}} menys, fins al {{obertura-fins}}, extres inclosos. A canvi, et demanem unes paraules, una ressenya a Google i permís per ensenyar la feina.</p></div></x-obertura>
-    <div class="value"><h3>Desplaçament</h3><p>Inclòs fins a 30&nbsp;km de Terrassa o de Bagà. Més enllà, 0,40&nbsp;€ per quilòmetre.</p></div>
-    <div class="value"><h3>Pagament</h3><p>La meitat en reservar la data i la resta en el lliurament. Preus sense IVA.</p></div>
-  </div>
 </section>
 
 <x-part name="for-whom"></x-part>
@@ -118,7 +166,7 @@
 
 <section class="closing" aria-labelledby="tancament">
   <p class="eyebrow">El proper pas</p>
-  <h2 class="closing__title" id="tancament">Explica’ns el teu <em>projecte</em>.</h2>
-  <p class="lead">Treballem amb pocs clients a la vegada per poder fer-ho bé. Abans de pressupostar res, ens agrada entendre el projecte i veure si encaixem.</p>
-  <a class="btn" href="/contacte/">Escriu-nos {{arrow}}</a>
+  <h2 class="closing__title" id="tancament">Explica’ns el teu projecte.</h2>
+  <p class="lead">Treballem amb pocs clients a la vegada per poder fer-ho bé. En una trucada de 20 minuts veiem què necessites i t’orientem sense compromís.</p>
+  <a class="btn" href="/contacte/">Demana la trucada {{arrow}}</a>
 </section>

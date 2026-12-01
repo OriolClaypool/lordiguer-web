@@ -24,7 +24,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/libre-caslon-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=814af796">
+<link rel="stylesheet" href="/assets/css/site.css?v=a850b646">
 <script>(function(d){if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('js-anim');setTimeout(function(){d.classList.remove('js-anim')},2500)}})(document.documentElement)</script>
 <script type="application/ld+json">
 {
@@ -174,21 +174,23 @@
 <a class="skip" href="#contingut">Salta al contingut</a>
 <div class="progress" aria-hidden="true"><span id="progres"></span></div>
 <header class="site-header" id="capcalera">
-  <a class="logo" href="/" aria-label="L’Ordiguer Estudi, inici">
-    <span class="logo__name">L’Ordiguer</span>
-    <span class="logo__bar" aria-hidden="true"></span>
-    <span class="logo__sub">Estudi</span>
-  </a>
-  <nav class="nav" aria-label="Principal">
-    <a href="/serveis/">Serveis</a><a href="/portfolio/">Portfolio</a><a href="/diari/">Diari</a><a href="/qui-som/">Qui som</a>
-  </nav>
-  <div class="site-header__end">
-    
-    <a class="cta-link" href="/contacte/" aria-current="page">Parlem</a>
-    <button class="menu-btn" id="obre-menu" type="button" aria-expanded="false" aria-controls="menu-mobil">
-      Menú
-      <span class="menu-btn__lines" aria-hidden="true"><span></span><span></span></span>
-    </button>
+  <div class="site-header__inner">
+    <a class="logo" href="/" aria-label="L’Ordiguer Estudi, inici">
+      <span class="logo__name">L’Ordiguer</span>
+      <span class="logo__bar" aria-hidden="true"></span>
+      <span class="logo__sub">Estudi</span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="/serveis/">Serveis</a><a href="/portfolio/">Portfolio</a><a href="/diari/">Guies</a><a href="/qui-som/">Qui som</a>
+    </nav>
+    <div class="site-header__end">
+      
+      <a class="cta-link" href="/contacte/" aria-current="page">Parlem</a>
+      <button class="menu-btn" id="obre-menu" type="button" aria-expanded="false" aria-controls="menu-mobil">
+        Menú
+        <span class="menu-btn__lines" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
   </div>
 </header>
 <div class="menu" id="menu-mobil" hidden>
@@ -202,7 +204,7 @@
   </div>
   <nav class="menu__links" aria-label="Menú mòbil">
     <a href="/">Inici</a>
-    <a href="/serveis/">Serveis</a><a href="/portfolio/">Portfolio</a><a href="/diari/">Diari</a><a href="/qui-som/">Qui som</a>
+    <a href="/serveis/">Serveis</a><a href="/portfolio/">Portfolio</a><a href="/diari/">Guies</a><a href="/qui-som/">Qui som</a>
     <a class="is-cta" href="/contacte/">Parlem</a>
   </nav>
   
@@ -211,11 +213,9 @@
 <nav class="crumbs" aria-label="Ruta"><ol><li><a href="/">Inici</a></li><li><a href="/contacte/">Contacte</a></li><li aria-current="page">Configura el teu projecte</li></ol></nav>
 <section class="page-hero">
   <div class="page-hero__text">
-    <p class="eyebrow" data-intro>Configurador</p>
-    <h1 class="page-title" data-split>Configura el teu <em>projecte</em>.</h1>
-  </div>
-  <div class="page-hero__side">
-    <p data-intro>Sis preguntes ràpides. Amb les respostes et preparem una proposta tancada, sense compromís. Responem en menys de 48 hores.</p>
+    <p class="eyebrow">Configurador</p>
+    <h1 class="page-title">Configura el teu <em>projecte</em>.</h1>
+    <p class="page-hero__lead">Sis preguntes ràpides. Amb les respostes et preparem una proposta tancada en menys de 48 hores, sense compromís.</p>
   </div>
 </section>
 
@@ -427,33 +427,36 @@
 
 </main>
 <footer class="site-footer">
-  <div class="footer__grid">
-    <a class="big-cta" href="/contacte/" aria-label="Parlem?"><span aria-hidden="true">P</span><span aria-hidden="true">a</span><span aria-hidden="true">r</span><span aria-hidden="true">l</span><span aria-hidden="true">e</span><span aria-hidden="true">m</span><span class="q" aria-hidden="true">?</span></a>
-    <div class="footer__contact">
-      <p class="footer__lead">Si el teu projecte comparteix aquesta mirada, ens agradarà conèixer-ne la història.</p>
-      <div class="email">
-        <span class="email__addr" data-email>hola@lordiguer.cat</span>
-        <button class="copy" type="button" data-copy>Copia</button>
+  <div class="site-footer__inner">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <p class="footer__mark">L’Ordiguer <span>Estudi</span></p>
+        <p class="footer__where">Terrassa i Bagà · Catalunya</p>
+        <p class="footer__lead">Si el teu projecte comparteix aquesta mirada, ens agradarà conèixer-ne la història.</p>
       </div>
-      
-      <p class="footer__small"><a href="https://www.instagram.com/estudiordiguer/" rel="noopener">Instagram · @estudiordiguer</a></p><p class="footer__small"><a href="https://www.instagram.com/lordiguer/" rel="noopener">Comunitat · @lordiguer</a></p>
+      <div class="footer__contact">
+        <div class="email">
+          <span class="email__addr" data-email>hola@lordiguer.cat</span>
+          <button class="copy" type="button" data-copy>Copia</button>
+        </div>
+        
+        <div class="footer__socials"><p class="footer__small"><a href="https://www.instagram.com/estudiordiguer/" rel="noopener">Estudi · @estudiordiguer</a></p><p class="footer__small"><a href="https://www.instagram.com/lordiguer/" rel="noopener">Comunitat · @lordiguer</a></p></div>
+      </div>
+    </div>
+    <nav class="footer__cols" aria-label="Peu de pàgina">
+      <div><p class="footer__h">Sectors</p><ul><li><a href="/turisme-rural/">Turisme rural</a></li><li><a href="/productors/">Productors i cellers</a></li><li><a href="/cooperatives/">Cooperatives</a></li><li><a href="/restaurants/">Restaurants</a></li><li><a href="/comerc-proximitat/">Comerç de proximitat</a></li></ul></div><div><p class="footer__h">Serveis</p><ul><li><a href="/fotografia/">Fotografia</a></li><li><a href="/video/">Vídeo</a></li><li><a href="/xarxes-socials/">Xarxes socials</a></li><li><a href="/disseny-web/">Disseny web</a></li><li><a href="/campanya-de-nadal/">Campanya de Nadal</a></li></ul></div><div><p class="footer__h">L’Ordiguer</p><ul><li><a href="/portfolio/">Portfolio</a></li><li><a href="/comunitat/">Comunitat</a></li><li><a href="/diari/">Guies</a></li><li><a href="/on-treballem/">On treballem</a></li><li><a href="/qui-som/">Qui som</a></li><li><a href="/contacte/">Contacte</a></li><li><a href="/configura/">Configura el projecte</a></li></ul></div>
+    </nav>
+    <div class="footer__bar">
+      <span>© 2026 L’Ordiguer Estudi</span>
+      <a href="/privacitat/">Avís legal i privacitat</a>
+      <span>Fet amb cura al territori català.</span>
     </div>
   </div>
-  <nav class="footer__cols" aria-label="Peu de pàgina">
-    <div><p class="footer__h">Sectors</p><ul><li><a href="/turisme-rural/">Turisme rural</a></li><li><a href="/productors/">Productors i cellers</a></li><li><a href="/cooperatives/">Cooperatives</a></li><li><a href="/restaurants/">Restaurants</a></li><li><a href="/comerc-proximitat/">Comerç de proximitat</a></li></ul></div><div><p class="footer__h">Serveis</p><ul><li><a href="/fotografia/">Fotografia</a></li><li><a href="/video/">Vídeo</a></li><li><a href="/xarxes-socials/">Xarxes socials</a></li><li><a href="/disseny-web/">Disseny web</a></li><li><a href="/campanya-de-nadal/">Campanya de Nadal</a></li></ul></div><div><p class="footer__h">L’Ordiguer</p><ul><li><a href="/portfolio/">Portfolio</a></li><li><a href="/comunitat/">Comunitat</a></li><li><a href="/diari/">Diari</a></li><li><a href="/on-treballem/">On treballem</a></li><li><a href="/qui-som/">Qui som</a></li><li><a href="/contacte/">Contacte</a></li><li><a href="/configura/">Configura el projecte</a></li></ul></div>
-  </nav>
-  <div class="footer__bar">
-    <span>© 2026 L’Ordiguer Estudi</span>
-    <a href="/privacitat/">Avís legal i privacitat</a>
-    <span>Fet amb cura al territori català.</span>
-  </div>
-  <div class="wordmark" aria-hidden="true"><span class="marca-gran">L’Ordiguer</span></div>
 </footer>
 
-<div class="cursor-view" id="cursor-veure" aria-hidden="true">Veure</div>
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/lenis.min.js" defer></script>
-<script src="/assets/js/site.js?v=1e163fa6" defer></script>
+<script src="/assets/js/site.js?v=2803328e" defer></script>
 </body>
 </html>

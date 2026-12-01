@@ -16,89 +16,101 @@
 -->
 <section class="page-hero">
   <div class="page-hero__text">
-    <p class="eyebrow" data-intro>Fotografia</p>
-    <h1 class="page-title" data-split>Fotografia d’espais, producte i gastronomia amb llum <em>natural</em>.</h1>
-  </div>
-  <div class="page-hero__side">
-    <p data-intro>Fotografiem espais, productes, persones i moments. Treballem amb llum natural i paciència. No forcem res: esperem el moment en què l’escena ja és la imatge.</p>
-    <a class="btn" href="/contacte/" data-intro>Demana pressupost {{arrow}}</a>
+    <p class="eyebrow">Fotografia</p>
+    <h1 class="page-title">Fotografia d’espais, producte i gastronomia amb llum <em>natural</em>.</h1>
+    <p class="page-hero__lead">Treballem amb llum natural i paciència. No forcem l’escena: mirem per on entra el sol a cada hora i esperem el moment en què l’espai o el producte ja s’expliquen sols.</p>
+    <a class="btn" href="/contacte/">Demana pressupost {{arrow}}</a>
   </div>
 </section>
 
-<figure class="hero-media hero-media--short">
-  <div class="hero-media__frame">
-    <div class="hero-media__img"><x-img slot="fotografia-hero" ratio="16/9" alt="Un interior amb llum natural de finestra" label="Un interior amb llum natural de finestra" eager></x-img></div>
-  </div>
-  <figcaption><span class="caption">Fig. 01 — La imatge que ho explica tot</span><span class="caption-meta">Fotografia</span></figcaption>
-</figure>
+<section class="section section--flush section--tight" aria-label="Mostra fotogràfica">
+  <div class="photo-stream">
+    <figure class="plate">
+      <div class="plate__media">
+        <x-img slot="el-permanyer-sala-arcs" ratio="3/2" alt="Sala d’estar i menjador amb bigues de fusta i finestres d’arc amb llum natural" label="Interior amb llum natural" eager></x-img>
+      </div>
+      <figcaption><span class="caption">Espais amplis i lluminosos, pensats per a la web i les plataformes</span><span class="caption-meta">Interiors</span></figcaption>
+    </figure>
 
-<section class="section manifest" aria-labelledby="per-a-que">
-  <h2 class="eyebrow manifest__label" id="per-a-que">Per a què</h2>
-  <p class="manifest__text manifest__text--sm" data-ink>Per a webs, xarxes, catàlegs, premsa i comunicació. <em>Imatges que expliquen el teu projecte</em> sense necessitat de paraules.</p>
+    <div class="diptych">
+      <figure class="frame">
+        <div class="frame__media">
+          <x-img slot="el-permanyer-esmorzar-quadres" ratio="2/3" alt="Esmorzar amb pa torrat, suc i fuet sobre estovalles de quadres" label="Gastronomia i taula"></x-img>
+        </div>
+        <figcaption><span class="caption">Gastronomia i taula amb ombres de matí</span><span class="caption-meta">Vertical</span></figcaption>
+      </figure>
+      <figure class="frame">
+        <div class="frame__media">
+          <x-img slot="panera-arrelat-vi-herba" ratio="2/3" alt="Ampolla de vi Ça Liula sobre vímet trenat entre l’herba al sol" label="Producte local"></x-img>
+        </div>
+        <figcaption><span class="caption">Producte en el seu entorn, sense flaix</span><span class="caption-meta">Producte</span></figcaption>
+      </figure>
+    </div>
+  </div>
 </section>
 
-<section class="section section--tight" aria-labelledby="que-inclou">
+<section class="section section--linen" aria-labelledby="que-inclou">
   <div class="section-head">
     <h2 class="eyebrow" id="que-inclou">Què fotografiem</h2>
-    <p class="section-head__note">Rebràs una selecció editada, en alta resolució i en tots els formats que necessitis.</p>
+    <p class="section-head__note">Selecció editada en alta resolució i adaptada a cada canal.</p>
   </div>
-  <ul class="svc-list svc-list--sm svc-list--static">
-    <li class="svc"><span class="svc__rule" aria-hidden="true"></span><div class="svc__link"><span class="svc__name">Espais i interiors</span><span class="svc__desc">Allotjaments, restaurants, botigues i cellers, amb la llum de cada hora.</span></div></li>
-    <li class="svc"><span class="svc__rule" aria-hidden="true"></span><div class="svc__link"><span class="svc__name">Producte i gastronomia</span><span class="svc__desc">En context o sobre fons net, per a la web, el catàleg i la botiga en línia.</span></div></li>
-    <li class="svc"><span class="svc__rule" aria-hidden="true"></span><div class="svc__link"><span class="svc__name">Retrat i equip</span><span class="svc__desc">Les persones que hi ha darrere del projecte, treballant o en calma.</span></div></li>
-    <li class="svc"><span class="svc__rule" aria-hidden="true"></span><div class="svc__link"><span class="svc__name">Reportatge</span><span class="svc__desc">Moments reals d’una jornada: l’esmorzar, la feina, la visita.</span></div></li>
-    <li class="svc"><span class="svc__rule" aria-hidden="true"></span><div class="svc__link"><span class="svc__name">Temporada i paisatge</span><span class="svc__desc">L’entorn que et fa diferent, a cada estació.</span></div></li>
+  <ul class="svc-list svc-list--static">
+    <li class="svc"><span class="svc__rule" aria-hidden="true"></span><div class="svc__link"><span class="svc__name">Espais i interiors</span><span class="svc__desc">Allotjaments, restaurants, botigues i cellers, seguint la llum de cada franja del dia.</span></div></li>
+    <li class="svc"><span class="svc__rule" aria-hidden="true"></span><div class="svc__link"><span class="svc__name">Producte i gastronomia</span><span class="svc__desc">En context o sobre fons net, per a la web, el catàleg, les xarxes i la botiga en línia.</span></div></li>
+    <li class="svc"><span class="svc__rule" aria-hidden="true"></span><div class="svc__link"><span class="svc__name">Retrat i equip</span><span class="svc__desc">Les persones que hi ha darrere del negoci, treballant o en calma.</span></div></li>
+    <li class="svc"><span class="svc__rule" aria-hidden="true"></span><div class="svc__link"><span class="svc__name">Reportatge i paisatge</span><span class="svc__desc">Moments reals d’una jornada i l’entorn que envolta el projecte a cada estació.</span></div></li>
   </ul>
 </section>
 
 <section class="section section--tight" aria-labelledby="formats">
-  <div class="split">
-    <h2 class="eyebrow split__label" id="formats">En tots els formats</h2>
-    <div class="split__body">
-      <p class="split__intro">Cada sessió es pensa per a on es veuran les fotos. Rebràs la selecció en els formats que necessitis, a punt per publicar.</p>
-<figure class="fig">
-  <div class="fig__body">
-    <div class="fig-formats">
-      <div class="fmt"><div class="fmt__box fmt__box--acc" style="--r: 4 / 5">4:5</div><p class="fmt__label"><strong>Instagram</strong>Publicació vertical.</p></div>
-      <div class="fmt"><div class="fmt__box" style="--r: 9 / 16">9:16</div><p class="fmt__label"><strong>Històries i Reels</strong>Pantalla completa.</p></div>
-      <div class="fmt"><div class="fmt__box" style="--r: 16 / 9">16:9</div><p class="fmt__label"><strong>Web i plataformes</strong>Horitzontal.</p></div>
-      <div class="fmt"><div class="fmt__box" style="--r: 1 / 1">1:1</div><p class="fmt__label"><strong>Botiga en línia</strong>Producte en quadrat.</p></div>
-    </div>
-  </div>
-  <figcaption class="fig__cap"><span class="fig__n">Fig. 1</span>Els formats més habituals, dibuixats a escala.</figcaption>
-</figure>
-    </div>
+  <div class="narrow">
+    <h2 class="eyebrow section-label" id="formats">En tots els formats</h2>
+    <p class="lead">Cada sessió es pensa per a on es veuran les imatges. Rebràs la selecció en els formats que necessitis, a punt per publicar.</p>
+    <figure class="fig">
+      <div class="fig__body">
+        <div class="fig-formats">
+          <div class="fmt"><div class="fmt__box fmt__box--acc" style="--r: 4 / 5">4:5</div><p class="fmt__label"><strong>Instagram</strong>Publicació vertical.</p></div>
+          <div class="fmt"><div class="fmt__box" style="--r: 9 / 16">9:16</div><p class="fmt__label"><strong>Històries i Reels</strong>Pantalla completa.</p></div>
+          <div class="fmt"><div class="fmt__box" style="--r: 3 / 2">3:2</div><p class="fmt__label"><strong>Web i reserves</strong>Horitzontal.</p></div>
+          <div class="fmt"><div class="fmt__box" style="--r: 1 / 1">1:1</div><p class="fmt__label"><strong>Botiga en línia</strong>Producte en quadrat.</p></div>
+        </div>
+      </div>
+      <figcaption class="fig__cap">Els formats més habituals, dibuixats a escala.</figcaption>
+    </figure>
   </div>
 </section>
-
-<x-part name="for-whom"></x-part>
 
 <x-part name="steps"></x-part>
 
 <section class="section" aria-labelledby="preguntes">
-  <div class="split">
-    <h2 class="eyebrow split__label" id="preguntes">Preguntes freqüents</h2>
-    <div class="split__body">
-      <div class="faq">
-        <details class="faq__item">
-          <summary>Quantes fotografies rebré?</summary>
-          <div class="faq__answer">Depèn de la sessió. Te’n concretem el nombre al pressupost, abans de començar.</div>
-        </details>
-        <details class="faq__item">
-          <summary>On puc fer servir les fotografies?</summary>
-          <div class="faq__answer">Les fotografies són per a la comunicació del teu negoci. Al pressupost t’especifiquem els usos perquè no hi hagi dubtes.</div>
-        </details>
-        <details class="faq__item">
-          <summary>Treballeu amb llum artificial?</summary>
-          <div class="faq__answer">Sempre que podem, amb llum natural. És part de la nostra manera de fer: ensenya el lloc tal com és.</div>
-        </details>
-        <details class="faq__item">
-          <summary>Quant costa una sessió?</summary>
-          <div class="faq__answer">Des de {{preu:per-comencar}}: mitja jornada, 25–30 fotografies editades i la fitxa de Google posada a punt. Si hi afegim vídeo, des de {{preu:foto-video}}. Ho tens tot a <a href="/serveis/#preus">Preus</a>, i després de parlar-ne et fem un pressupost tancat.</div>
-        </details>
-      </div>
+  <div class="narrow">
+    <h2 class="eyebrow section-label" id="preguntes">Preguntes freqüents</h2>
+    <div class="faq">
+      <details class="faq__item">
+        <summary>Quantes fotografies rebré?</summary>
+        <div class="faq__answer">Al primer punt de partida entreguem entre 25 i 30 fotografies editades de mitja jornada. En sessions d’un dia o de dos dies en concretem el nombre al pressupost abans de començar.</div>
+      </details>
+      <details class="faq__item">
+        <summary>On puc fer servir les fotografies?</summary>
+        <div class="faq__answer">A tota la comunicació del teu negoci (web, Booking, fitxa de Google, xarxes, premsa i catàlegs), amb llicència d’ús no exclusiva i sense límit de temps.</div>
+      </details>
+      <details class="faq__item">
+        <summary>Treballeu amb llum artificial?</summary>
+        <div class="faq__answer">Sempre que podem, amb llum natural: ensenya cada espai i cada producte tal com són.</div>
+      </details>
+      <details class="faq__item">
+        <summary>Quant costa una sessió?</summary>
+        <div class="faq__answer">Des de {{preu:per-comencar}}: mitja jornada, 25–30 fotografies editades i la fitxa de Google posada al dia. Si hi afegim vídeo, des de {{preu:foto-video}}. Ho tens tot a <a href="/serveis/#preus">Preus</a>.</div>
+      </details>
     </div>
   </div>
 </section>
 
 <x-part name="other-services"></x-part>
+
+<section class="closing" aria-labelledby="tancament">
+  <p class="eyebrow">Fotografia</p>
+  <h2 class="closing__title" id="tancament">Parlem de la teva sessió vint minuts.</h2>
+  <p class="lead">Ens expliques quin espai o quin producte vols fotografiar i et passem una proposta tancada en 3 dies feiners.</p>
+  <a class="btn" href="/contacte/">Demana la trucada {{arrow}}</a>
+</section>
