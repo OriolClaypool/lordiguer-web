@@ -34,9 +34,9 @@ SITE = {
     "whatsapp": True,  # el número té WhatsApp Business
     # Titular de la web per a l’avís legal (/privacitat/): nom i cognoms, NIF i domicili.
     # Mentre en falti algun, la frase surt sense aquestes dades i el generador ho avisa.
-    "titular": "",
-    "nif": "",
-    "domicili": "",
+    "titular": "Oriol Cazorla Argenté",
+    "nif": "77749931H",
+    "domicili": "Av. Reina Elisenda, 5, 08695 Bagà",
     # Fundadors, per a les dades estructurades (JSON-LD).
     "fundadors": [("Oriol", "Vídeo, xarxes i web"), ("Paula", "Fotografia")],
     # Comptes d’Instagram, sense @. El de l’Estudi surt al peu, a Contacte i a les dades per a Google;
@@ -765,7 +765,8 @@ def holder_sentence():
     """Primera frase de l’avís legal, amb les dades fiscals de SITE quan hi són totes."""
     t, n, d = SITE.get("titular"), SITE.get("nif"), SITE.get("domicili")
     if t and n and d:
-        return f"Aquesta web, lordiguer.cat, és de {esc(t)}, amb NIF {esc(n)} i domicili a {esc(d)}."
+        de = "d’" if t[:1].lower() in "aeiouàèéíïòóúüh" else "de "
+        return f"Aquesta web, lordiguer.cat, és {de}{esc(t)}, amb NIF {esc(n)} i domicili a {esc(d)}."
     missing = [k for k, v in (("titular", t), ("NIF", n), ("domicili", d)) if not v]
     print(f"Avís: a l’avís legal hi falten dades del titular ({', '.join(missing)}); omple-les a SITE.")
     return ("Aquesta web, lordiguer.cat, és de L’Ordiguer Estudi."
