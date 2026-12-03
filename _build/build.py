@@ -633,7 +633,7 @@ def guide_index(articles, numbered=False):
         rows.append(
             f'<li data-tags="{" ".join(a.get("tags", []))}"><a class="guide-row" href="{a["path"]}">'
             f'{num}'
-            f'<span class="guide-row__tag guide-card__tag guide-card__tag--{tone}">{esc(label)}</span>'
+            f'<span class="guide-row__tag guide-row__tag--{tone}">{esc(label)}</span>'
             f'<span class="guide-row__main">'
             f'<strong class="guide-row__title">{esc(a["title"])}</strong>'
             f'<span class="guide-row__desc">{esc(a["description"])}</span>'
