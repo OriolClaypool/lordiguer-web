@@ -362,7 +362,7 @@ html:not(.is-local) .ba:not(:has(.frame:not(.is-pending))) { display: none !impo
 .crumbs a { text-decoration: none; }
 .crumbs a:hover { text-decoration: underline; }
 
-/* ---------- Portada d'estudi: obertura asimètrica + mosaic 6-3-3 ---------- */
+/* ---------- Portada d'estudi: obertura asimètrica + díptic 9-4 ---------- */
 .hero-studio {
   padding-block: clamp(40px, 5.4vw, 76px) clamp(52px, 6.5vw, 88px);
   display: flex;
@@ -407,14 +407,14 @@ html:not(.is-local) .ba:not(:has(.frame:not(.is-pending))) { display: none !impo
   align-items: center;
   gap: 14px 24px;
 }
-.hero-mosaic {
+.hero-duo {
   display: grid;
-  grid-template-columns: minmax(0, 6fr) minmax(0, 3fr) minmax(0, 3fr);
+  grid-template-columns: minmax(0, 9fr) minmax(0, 4fr);
   gap: clamp(12px, 1.6vw, 20px);
   align-items: start;
 }
-.hero-mosaic > .frame:first-child .frame__media { aspect-ratio: 3 / 2; }
-.hero-mosaic > .frame:not(:first-child) .frame__media { aspect-ratio: 3 / 4; }
+.hero-duo > .frame:first-child .frame__media { aspect-ratio: 3 / 2; }
+.hero-duo > .frame:last-child .frame__media { aspect-ratio: 2 / 3; }
 
 /* Compatibilitat amb hero-editorial */
 .hero-editorial {
@@ -483,7 +483,6 @@ a.frame__media:hover .fill, a.plate__media:hover .fill { transform: scale(1.025)
 .frame--mat {
   padding: clamp(14px, 2vw, 24px);
   background: var(--linen);
-  border: 1px solid var(--rule-strong);
   gap: 14px;
 }
 
@@ -735,6 +734,28 @@ a.frame__media:hover .fill, a.plate__media:hover .fill { transform: scale(1.025)
 }
 .studio-case__foot { padding-top: 6px; }
 
+/* Casos curts de la portada: una foto, una línia de context i els lliurables en text */
+@media (min-width: 901px) {
+  .studio-case--short.studio-case--rev .studio-case__grid { grid-template-columns: minmax(0, 7.5fr) minmax(0, 4.5fr); }
+  .studio-case--short.studio-case--rev .studio-case__body { padding-right: clamp(0px, 4vw, 56px); }
+}
+.section--ink .case__meta { color: var(--ink-terra); }
+.case-list {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 4px;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.case-list li:not(:last-child)::after { content: "·"; margin-inline: 0.6em; color: var(--terra-ink); }
+.section--ink .case-list { color: var(--ink-muted); }
+.section--ink .case-list li:not(:last-child)::after { color: var(--ink-terra); }
+.studio-case__from { font-size: 0.92rem; line-height: 1.5; color: var(--graphite); }
+.studio-case__from a { color: inherit; font-weight: 600; text-underline-offset: 3px; }
+.section--ink .studio-case__from { color: var(--ink-muted); }
+.section--ink .studio-case__from a { color: var(--paper); }
+
 /* Casos compactes per a pàgines de sector i comarca */
 .story-case { display: flex; flex-direction: column; gap: clamp(22px, 2.8vw, 32px); }
 .story-case + .story-case { padding-top: clamp(48px, 6.5vw, 88px); border-top: 1px solid var(--rule); }
@@ -891,6 +912,19 @@ a.frame__media:hover .fill, a.plate__media:hover .fill { transform: scale(1.025)
 .sector-card:hover .sector-card__title, .sector-card:hover .sector-card__more { color: var(--terra-ink); }
 .sector-card:hover .sector-card__more svg { transform: translateX(5px); }
 .sector-card:hover .sector-card__media .fill { transform: scale(1.04); }
+
+/* Els tres sectors de sota, en columnes obertes amb filet superior */
+.sectors-bento__bottom { column-gap: clamp(24px, 3vw, 40px); }
+.sectors-bento__bottom .sector-card,
+.section--sand .sectors-bento__bottom .sector-card,
+.section--linen .sectors-bento__bottom .sector-card {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--rule-strong);
+}
+.sectors-bento__bottom .sector-card__body { padding: 22px 0 0; }
+.sectors-bento__bottom .sector-card:hover,
+.sectors-bento__bottom .sector-card:focus-visible { border-top-color: var(--ink); }
 
 /* Targetes emmarcades per a "Altres sectors", "Altres serveis" i comarques */
 .link-grid {
@@ -1087,10 +1121,9 @@ a.frame__media:hover .fill, a.plate__media:hover .fill { transform: scale(1.025)
 .duo-strip {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
-  padding: 16px 18px;
-  background: var(--linen);
-  border: 1px solid var(--rule-strong);
+  gap: 14px 28px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
 }
 .duo-item { display: flex; flex-direction: column; gap: 2px; }
 .duo-item strong { font-family: var(--display); font-weight: 400; font-size: 1.3rem; line-height: 1.1; }
@@ -1888,8 +1921,6 @@ main:has(> .closing:last-child) + .site-footer {
     grid-template-columns: 1fr;
   }
   .hero-studio__side { padding-left: 0; border-left: 0; padding-top: 16px; border-top: 1px solid var(--rule-strong); }
-  .hero-mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .hero-mosaic > .frame:first-child { grid-column: 1 / -1; }
   .offers, .tiers, .steps-cards, .values--3, .facts, .guide-grid, .guide-grid--3 {
     grid-template-columns: 1fr;
   }
@@ -1937,6 +1968,8 @@ main:has(> .closing:last-child) + .site-footer {
 }
 
 @media (max-width: 680px) {
+  .hero-duo { grid-template-columns: 1fr; gap: 22px; }
+  .hero-duo > .frame:last-child { width: 62%; justify-self: end; }
   .sector-card--photo { grid-template-columns: 1fr; }
   .sector-card__media { aspect-ratio: 4 / 3; }
   .triptych { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }

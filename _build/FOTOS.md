@@ -17,7 +17,7 @@ a la web publicada no surt.
 | `el-permanyer-dinar-video` (accepta vídeo) | 9/16 | Clip · el dinar | /portfolio/el-permanyer/ | pendent |
 | `el-permanyer-esmorzar-pedra` | 2/3 | Turisme rural | /, /404.html, /es/, /es/portfolio/el-permanyer/, /es/servicios/, /portfolio/, /portfolio/el-permanyer/, /serveis/ | foto |
 | `el-permanyer-esmorzar-quadres` | 2/3 | Taula d’esmorzar | /es/portfolio/el-permanyer/, /fotografia/, /portfolio/, /portfolio/el-permanyer/ | foto |
-| `el-permanyer-esmorzar-suc` | 2/3 | Esmorzar al sol | /, /es/, /es/portfolio/el-permanyer/, /es/turismo-rural/, /on-treballem/llucanes/, /portfolio/el-permanyer/, /turisme-rural/ | foto |
+| `el-permanyer-esmorzar-suc` | 2/3 | Esmorzar al sol | /es/portfolio/el-permanyer/, /es/turismo-rural/, /on-treballem/llucanes/, /portfolio/el-permanyer/, /turisme-rural/ | foto |
 | `el-permanyer-esmorzar-video` (accepta vídeo) | 9/16 | Clip · l’esmorzar | /portfolio/el-permanyer/ | pendent |
 | `el-permanyer-fusta-embotits` | 2/3 | Producte de la zona a taula | /es/portfolio/el-permanyer/, /es/restaurantes/, /portfolio/, /portfolio/el-permanyer/, /restaurants/ | foto |
 | `el-permanyer-habitacio-blava` | 2/3 | Habitació amb capçal pintat | /es/portfolio/el-permanyer/, /portfolio/el-permanyer/ | foto |
@@ -26,7 +26,7 @@ a la web publicada no surt.
 | `el-permanyer-masia` | 3/2 | La masia d’El Permanyer | /, /diari/perfil-instagram-casa-rural-tres-posts-fixos/, /es/, /es/portfolio/el-permanyer/, /es/turismo-rural/, /on-treballem/llucanes/, /portfolio/, /portfolio/el-permanyer/, /turisme-rural/ | foto |
 | `el-permanyer-menjador-volta` | 2/3 | Menjador amb volta catalana | /es/portfolio/el-permanyer/, /portfolio/, /portfolio/el-permanyer/ | foto |
 | `el-permanyer-piscina-lectura` | 3/2 | Lectura a la piscina | /diari/calendari-xarxes-casa-rural/, /es/portfolio/el-permanyer/, /portfolio/, /portfolio/el-permanyer/ | foto |
-| `el-permanyer-piscina-llibre` | 2/3 | Detall a la piscina | /, /es/, /es/portfolio/el-permanyer/, /es/turismo-rural/, /portfolio/, /portfolio/el-permanyer/, /turisme-rural/ | foto |
+| `el-permanyer-piscina-llibre` | 2/3 | Detall a la piscina | /es/portfolio/el-permanyer/, /es/turismo-rural/, /portfolio/, /portfolio/el-permanyer/, /turisme-rural/ | foto |
 | `el-permanyer-piscina-migdia` | 2/3 | Descans a la piscina | /es/portfolio/el-permanyer/, /portfolio/el-permanyer/ | foto |
 | `el-permanyer-piscina-video` (accepta vídeo) | 9/16 | Clip · la piscina | /portfolio/el-permanyer/ | pendent |
 | `el-permanyer-porxo-vall` | 3/2 | Porxo, barbacoa i vall | /diari/web-propia-o-booking-reserva-directa/, /es/portfolio/el-permanyer/, /portfolio/, /portfolio/el-permanyer/ | foto |
@@ -35,7 +35,7 @@ a la web publicada no surt.
 | `el-permanyer-taula-porxo` | 3/2 | Taula parada sota el porxo | /, /diari/fotos-restaurant-amb-el-mobil/, /es/, /es/portfolio/el-permanyer/, /portfolio/, /portfolio/el-permanyer/ | foto |
 | `equip-oriol` | 4/5 | Retrat de l’Oriol | /qui-som/ | pendent |
 | `equip-paula` | 4/5 | Retrat de la Paula | /qui-som/ | pendent |
-| `panera-arrelat-blat-escairat` | 2/3 | Producte de proximitat | /, /comerc-proximitat/, /diari/fotografiar-lots-de-nadal/, /es/, /es/comercio-de-proximidad/, /es/portfolio/cesta-de-navidad-arrelat/, /es/productores/, /portfolio/, /portfolio/panera-de-nadal-arrelat/, /productors/ | foto |
+| `panera-arrelat-blat-escairat` | 2/3 | Producte de proximitat | /comerc-proximitat/, /diari/fotografiar-lots-de-nadal/, /es/comercio-de-proximidad/, /es/portfolio/cesta-de-navidad-arrelat/, /es/productores/, /portfolio/, /portfolio/panera-de-nadal-arrelat/, /productors/ | foto |
 | `panera-arrelat-cistell-mans` | 2/3 | La panera de Nadal d’Arrela’t | /, /campanya-de-nadal/, /comerc-proximitat/, /diari/fotografiar-lots-de-nadal/, /es/, /es/comercio-de-proximidad/, /es/portfolio/cesta-de-navidad-arrelat/, /es/productores/, /portfolio/, /portfolio/panera-de-nadal-arrelat/, /productors/ | foto |
 | `panera-arrelat-melmelada` | 2/3 | Melmelada de gerds Red Passion | /es/portfolio/cesta-de-navidad-arrelat/, /portfolio/, /portfolio/panera-de-nadal-arrelat/ | foto |
 | `panera-arrelat-prat-vaques` | 3/2 | El prat el dia de la sessió | /diari/que-explicar-producte-local-xarxes/, /es/portfolio/cesta-de-navidad-arrelat/, /es/productores/, /portfolio/, /portfolio/panera-de-nadal-arrelat/, /productors/ | foto |
