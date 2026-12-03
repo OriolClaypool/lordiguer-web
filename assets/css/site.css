@@ -735,7 +735,7 @@ a.frame__media:hover .fill, a.plate__media:hover .fill { transform: scale(1.025)
 .studio-case__foot { padding-top: 6px; }
 
 /* Casos curts de la portada: una foto, una línia de context i els lliurables en text */
-@media (min-width: 901px) {
+@media (min-width: 1021px) {
   .studio-case--short.studio-case--rev .studio-case__grid { grid-template-columns: minmax(0, 7.5fr) minmax(0, 4.5fr); }
   .studio-case--short.studio-case--rev .studio-case__body { padding-right: clamp(0px, 4vw, 56px); }
 }
@@ -1346,6 +1346,25 @@ a.frame__media:hover .fill, a.plate__media:hover .fill { transform: scale(1.025)
   background: var(--linen);
   border-block: 1px solid var(--rule-strong);
 }
+/* Obertura dels casos: títol i resum, foto vertical al costat i dades a sota */
+.case-open {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  grid-template-rows: 1fr auto;
+  grid-template-areas: "text media" "facts media";
+  column-gap: clamp(28px, 5vw, 72px);
+  row-gap: 28px;
+}
+.case-open__text { grid-area: text; align-self: start; }
+.case-open__media { grid-area: media; }
+.case-facts--open {
+  grid-area: facts;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 0;
+  padding: 22px 0 0;
+  background: none;
+  border-bottom: 0;
+}
 .case-facts div { display: flex; flex-direction: column; gap: 4px; }
 .case-facts dt { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--graphite); }
 .case-facts dd { font-size: 0.98rem; line-height: 1.45; color: var(--ink); font-weight: 600; }
@@ -1911,6 +1930,9 @@ main:has(> .closing:last-child) + .site-footer {
   .sectors-bento__top { grid-template-columns: 1fr; }
   .sectors-bento__bottom { grid-template-columns: 1fr; }
   .studio-case__grid, .studio-case--rev .studio-case__grid { grid-template-columns: 1fr; }
+  .studio-case--rev .studio-case__grid > :not(.studio-case__body) { order: -1; }
+  .case-open { grid-template-columns: 1fr; grid-template-rows: auto; grid-template-areas: "text" "media" "facts"; row-gap: 24px; }
+  .case-open__media, .studio-case--short.studio-case--rev .studio-case__grid > .frame { width: min(100%, 520px); }
   .archive-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 

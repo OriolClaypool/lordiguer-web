@@ -11,16 +11,19 @@
   "priority": 0.6
 }
 -->
-<section class="page-hero">
-  <div class="page-hero__text">
+<section class="page-hero case-open">
+  <div class="page-hero__text case-open__text">
     <p class="eyebrow">Caso · Turismo rural</p>
     <h1 class="page-title">El <em>Permanyer</em></h1>
     <p class="page-hero__lead">Dos días en una masía del Lluçanès para fotografiar y grabar cómo se vive de la mañana a la noche, y rehacer el perfil de Instagram para que quien entra por primera vez entienda los espacios y cómo reservar.</p>
   </div>
-</section>
-
-<section class="section section--flush section--tight" aria-label="Ficha y apertura">
-  <dl class="case-facts">
+  <figure class="frame case-open__media">
+    <div class="frame__media" style="aspect-ratio: 2/3">
+      <x-img slot="el-permanyer-esmorzar-suc" ratio="2/3" alt="Mano cogiendo un vaso de zumo de naranja en el desayuno exterior con la masía detrás" label="El desayuno fuera, con la casa de piedra detrás" eager sizes="(max-width: 1020px) 94vw, 480px"></x-img>
+    </div>
+    <figcaption><span class="caption">El desayuno fuera, con la casa de piedra detrás</span><span class="caption-meta">Mañana</span></figcaption>
+  </figure>
+  <dl class="case-facts case-facts--open">
     <div>
       <dt>Cliente</dt>
       <dd>El Permanyer<small>Sant Bartomeu del Grau, Lluçanès · <a href="https://www.elpermanyer.com/" rel="noopener">elpermanyer.com</a> · <a href="https://www.instagram.com/elpermanyer/" rel="noopener">@elpermanyer</a></small></dd>
@@ -38,8 +41,10 @@
       <dd>Escalón <a href="/es/servicios/#precios">Completo</a><small>Desde {{preu:complet}}</small></dd>
     </div>
   </dl>
+</section>
 
-  <figure class="plate" style="margin-top: clamp(28px, 4vw, 48px)">
+<section class="section section--flush section--tight" aria-label="La masía">
+  <figure class="plate">
     <div class="plate__media">
       <x-img slot="el-permanyer-masia" ratio="3/2" alt="La fachada de piedra de la masía de El Permanyer con la era y dos tumbonas al sol" label="La masia d’El Permanyer" eager></x-img>
     </div>
@@ -66,8 +71,8 @@
   <div class="photo-stream">
     <div class="diptych">
       <figure class="frame">
-        <div class="frame__media"><x-img slot="el-permanyer-esmorzar-suc" ratio="2/3" alt="Mano cogiendo un vaso de zumo de naranja en el desayuno exterior con la masía detrás" label="Esmorzar al sol"></x-img></div>
-        <figcaption><span class="caption">El desayuno fuera, con la casa de piedra detrás</span><span class="caption-meta">Mañana</span></figcaption>
+        <div class="frame__media"><x-img slot="el-permanyer-esmorzar-pedra" ratio="2/3" alt="Mesa exterior para dos frente al muro de piedra de la masía" label="Taula davant la pedra"></x-img></div>
+        <figcaption><span class="caption">Rincones tranquilos al pie de la fachada</span><span class="caption-meta">Mañana</span></figcaption>
       </figure>
       <figure class="frame">
         <div class="frame__media"><x-img slot="el-permanyer-esmorzar-quadres" ratio="2/3" alt="Pan tostado, zumo, café y fuet sobre mantel de cuadros con sombras de mañana" label="Taula d’esmorzar"></x-img></div>
@@ -94,17 +99,6 @@
       <figure class="frame">
         <div class="frame__media" style="aspect-ratio: 2/3"><x-img slot="el-permanyer-fusta-embotits" ratio="2/3" alt="Tabla de embutidos y queso con copas de vino tinto" label="Producte de la zona a taula"></x-img></div>
         <figcaption><span class="caption">Embutidos, queso y vino a la sombra</span><span class="caption-meta">Sobremesa</span></figcaption>
-      </figure>
-    </div>
-
-    <div class="diptych">
-      <figure class="frame">
-        <div class="frame__media"><x-img slot="el-permanyer-esmorzar-pedra" ratio="2/3" alt="Mesa exterior para dos frente al muro de piedra de la masía" label="Taula davant la pedra"></x-img></div>
-        <figcaption><span class="caption">Rincones tranquilos al pie de la fachada</span><span class="caption-meta">Exterior</span></figcaption>
-      </figure>
-      <figure class="frame">
-        <div class="frame__media"><x-img slot="el-permanyer-piscina-migdia" ratio="2/3" alt="Huésped sentado al borde de la piscina mirando el jardín y la casa" label="Descans a la piscina"></x-img></div>
-        <figcaption><span class="caption">La casa siempre presente desde la zona de baño</span><span class="caption-meta">Jardín</span></figcaption>
       </figure>
     </div>
   </div>

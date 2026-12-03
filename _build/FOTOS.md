@@ -17,7 +17,7 @@ a la web publicada no surt.
 | `el-permanyer-dinar-video` (accepta vídeo) | 9/16 | Clip · el dinar | /portfolio/el-permanyer/ | pendent |
 | `el-permanyer-esmorzar-pedra` | 2/3 | Turisme rural | /, /404.html, /es/, /es/portfolio/el-permanyer/, /es/servicios/, /portfolio/, /portfolio/el-permanyer/, /serveis/ | foto |
 | `el-permanyer-esmorzar-quadres` | 2/3 | Taula d’esmorzar | /es/portfolio/el-permanyer/, /fotografia/, /portfolio/, /portfolio/el-permanyer/ | foto |
-| `el-permanyer-esmorzar-suc` | 2/3 | Esmorzar al sol | /es/portfolio/el-permanyer/, /es/turismo-rural/, /on-treballem/llucanes/, /portfolio/el-permanyer/, /turisme-rural/ | foto |
+| `el-permanyer-esmorzar-suc` | 2/3 | L’esmorzar a fora, amb la casa de pedra al fons | /es/portfolio/el-permanyer/, /es/turismo-rural/, /on-treballem/llucanes/, /portfolio/el-permanyer/, /turisme-rural/ | foto |
 | `el-permanyer-esmorzar-video` (accepta vídeo) | 9/16 | Clip · l’esmorzar | /portfolio/el-permanyer/ | pendent |
 | `el-permanyer-fusta-embotits` | 2/3 | Producte de la zona a taula | /es/portfolio/el-permanyer/, /es/restaurantes/, /portfolio/, /portfolio/el-permanyer/, /restaurants/ | foto |
 | `el-permanyer-habitacio-blava` | 2/3 | Habitació amb capçal pintat | /es/portfolio/el-permanyer/, /portfolio/el-permanyer/ | foto |
@@ -27,7 +27,6 @@ a la web publicada no surt.
 | `el-permanyer-menjador-volta` | 2/3 | Menjador amb volta catalana | /es/portfolio/el-permanyer/, /portfolio/, /portfolio/el-permanyer/ | foto |
 | `el-permanyer-piscina-lectura` | 3/2 | Lectura a la piscina | /diari/calendari-xarxes-casa-rural/, /es/portfolio/el-permanyer/, /portfolio/, /portfolio/el-permanyer/ | foto |
 | `el-permanyer-piscina-llibre` | 2/3 | Detall a la piscina | /es/portfolio/el-permanyer/, /es/turismo-rural/, /portfolio/, /portfolio/el-permanyer/, /turisme-rural/ | foto |
-| `el-permanyer-piscina-migdia` | 2/3 | Descans a la piscina | /es/portfolio/el-permanyer/, /portfolio/el-permanyer/ | foto |
 | `el-permanyer-piscina-video` (accepta vídeo) | 9/16 | Clip · la piscina | /portfolio/el-permanyer/ | pendent |
 | `el-permanyer-porxo-vall` | 3/2 | Porxo, barbacoa i vall | /diari/web-propia-o-booking-reserva-directa/, /es/portfolio/el-permanyer/, /portfolio/, /portfolio/el-permanyer/ | foto |
 | `el-permanyer-sala-arcs` | 3/2 | Sala d’estar i menjador | /diari/preparar-casa-rural-sessio-fotos/, /es/portfolio/el-permanyer/, /es/servicios/, /fotografia/, /portfolio/, /portfolio/el-permanyer/, /serveis/ | foto |

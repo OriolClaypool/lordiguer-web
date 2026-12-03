@@ -28,7 +28,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/libre-caslon-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=ec066da7">
+<link rel="stylesheet" href="/assets/css/site.css?v=bd37bd3e">
 <script>(function(d){if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('js-anim');setTimeout(function(){d.classList.remove('js-anim')},2500)}})(document.documentElement)</script>
 <script type="application/ld+json">
 {
@@ -209,16 +209,19 @@
 </div>
 <main id="contingut">
 <nav class="crumbs" aria-label="Ruta"><ol><li><a href="/es/">Inicio</a></li><li aria-current="page">La cesta de Navidad de Arrela’t</li></ol></nav>
-<section class="page-hero">
-  <div class="page-hero__text">
+<section class="page-hero case-open">
+  <div class="page-hero__text case-open__text">
     <p class="eyebrow">Caso · Producto local</p>
     <h1 class="page-title">La cesta de Navidad de <em>Arrela’t</em></h1>
     <p class="page-hero__lead">Sacar el producto del estudio y llevarlo al prado: la cesta de mimbre entera y cada productor fotografiados en las manos, con luz natural de invierno y el rebaño pastando detrás.</p>
   </div>
-</section>
-
-<section class="section section--flush section--tight" aria-label="Ficha y apertura">
-  <dl class="case-facts">
+  <figure class="frame case-open__media">
+    <div class="frame__media" style="aspect-ratio: 2/3">
+      <img class="fill" src="/assets/img/panera-arrelat-cistell-mans.jpg" srcset="/assets/img/panera-arrelat-cistell-mans-sm.jpg 800w, /assets/img/panera-arrelat-cistell-mans.jpg 1200w" sizes="(max-width: 1020px) 94vw, 480px" alt="Manos sosteniendo la cesta de Navidad de Arrela’t con todos los productos en el prado y vacas al fondo" width="1200" height="1800" loading="eager" fetchpriority="high" decoding="async">
+    </div>
+    <figcaption><span class="caption">El lote completo, presentado en las manos</span><span class="caption-meta">Conjunto</span></figcaption>
+  </figure>
+  <dl class="case-facts case-facts--open">
     <div>
       <dt>Proyecto</dt>
       <dd>Arrela’t<small>Sector primario catalán · <a href="https://arrelat.cat/" rel="noopener">arrelat.cat</a> · <a href="https://www.instagram.com/arrela_t_/" rel="noopener">@arrela_t_</a></small></dd>
@@ -236,21 +239,15 @@
       <dd>Escalón <a href="/es/servicios/#precios">Para empezar</a><small>Desde 390 €</small></dd>
     </div>
   </dl>
+</section>
 
-  <div class="spread spread--4-9" style="margin-top: clamp(28px, 4vw, 48px)">
-    <figure class="frame">
-      <div class="frame__media" style="aspect-ratio: 2/3">
-        <img class="fill" src="/assets/img/panera-arrelat-cistell-mans.jpg" srcset="/assets/img/panera-arrelat-cistell-mans-sm.jpg 800w, /assets/img/panera-arrelat-cistell-mans.jpg 1200w" sizes="(max-width: 760px) 94vw, 540px" alt="Manos sosteniendo la cesta de Navidad de Arrela’t con todos los productos en el prado y vacas al fondo" width="1200" height="1800" loading="eager" fetchpriority="high" decoding="async">
-      </div>
-      <figcaption><span class="caption">El lote completo, presentado en las manos</span><span class="caption-meta">Conjunto</span></figcaption>
-    </figure>
-    <figure class="frame">
-      <div class="frame__media" style="aspect-ratio: 3/2">
-        <img class="fill" src="/assets/img/panera-arrelat-prat-vaques.jpg" srcset="/assets/img/panera-arrelat-prat-vaques-sm.jpg 800w, /assets/img/panera-arrelat-prat-vaques.jpg 1600w" sizes="(max-width: 760px) 94vw, 1088px" alt="Rebaño de vacas pardas pastando en el prado verde el día de la sesión de la cesta" width="1600" height="1067" loading="eager" fetchpriority="high" decoding="async">
-      </div>
-      <figcaption><span class="caption">El prado donde se hizo toda la sesión, una mañana de invierno</span><span class="caption-meta">Territorio</span></figcaption>
-    </figure>
-  </div>
+<section class="section section--flush section--tight" aria-label="El prado">
+  <figure class="plate">
+    <div class="plate__media">
+      <img class="fill" src="/assets/img/panera-arrelat-prat-vaques.jpg" srcset="/assets/img/panera-arrelat-prat-vaques-sm.jpg 800w, /assets/img/panera-arrelat-prat-vaques.jpg 1600w" sizes="(max-width: 760px) 94vw, 1088px" alt="Rebaño de vacas pardas pastando en el prado verde el día de la sesión de la cesta" width="1600" height="1067" loading="lazy" decoding="async">
+    </div>
+    <figcaption><span class="caption">El prado donde se hizo toda la sesión, una mañana de invierno</span><span class="caption-meta">Territorio</span></figcaption>
+  </figure>
 </section>
 
 <section class="section section--linen" aria-labelledby="punt-de-partida">

@@ -11,16 +11,19 @@
   "priority": 0.6
 }
 -->
-<section class="page-hero">
-  <div class="page-hero__text">
+<section class="page-hero case-open">
+  <div class="page-hero__text case-open__text">
     <p class="eyebrow">Caso · Producto local</p>
     <h1 class="page-title">La cesta de Navidad de <em>Arrela’t</em></h1>
     <p class="page-hero__lead">Sacar el producto del estudio y llevarlo al prado: la cesta de mimbre entera y cada productor fotografiados en las manos, con luz natural de invierno y el rebaño pastando detrás.</p>
   </div>
-</section>
-
-<section class="section section--flush section--tight" aria-label="Ficha y apertura">
-  <dl class="case-facts">
+  <figure class="frame case-open__media">
+    <div class="frame__media" style="aspect-ratio: 2/3">
+      <x-img slot="panera-arrelat-cistell-mans" ratio="2/3" alt="Manos sosteniendo la cesta de Navidad de Arrela’t con todos los productos en el prado y vacas al fondo" label="El lote completo, presentado en las manos" eager sizes="(max-width: 1020px) 94vw, 480px"></x-img>
+    </div>
+    <figcaption><span class="caption">El lote completo, presentado en las manos</span><span class="caption-meta">Conjunto</span></figcaption>
+  </figure>
+  <dl class="case-facts case-facts--open">
     <div>
       <dt>Proyecto</dt>
       <dd>Arrela’t<small>Sector primario catalán · <a href="https://arrelat.cat/" rel="noopener">arrelat.cat</a> · <a href="https://www.instagram.com/arrela_t_/" rel="noopener">@arrela_t_</a></small></dd>
@@ -38,21 +41,15 @@
       <dd>Escalón <a href="/es/servicios/#precios">Para empezar</a><small>Desde {{preu:per-comencar}}</small></dd>
     </div>
   </dl>
+</section>
 
-  <div class="spread spread--4-9" style="margin-top: clamp(28px, 4vw, 48px)">
-    <figure class="frame">
-      <div class="frame__media" style="aspect-ratio: 2/3">
-        <x-img slot="panera-arrelat-cistell-mans" ratio="2/3" alt="Manos sosteniendo la cesta de Navidad de Arrela’t con todos los productos en el prado y vacas al fondo" label="La panera d’Arrela’t sencera" eager></x-img>
-      </div>
-      <figcaption><span class="caption">El lote completo, presentado en las manos</span><span class="caption-meta">Conjunto</span></figcaption>
-    </figure>
-    <figure class="frame">
-      <div class="frame__media" style="aspect-ratio: 3/2">
-        <x-img slot="panera-arrelat-prat-vaques" ratio="3/2" alt="Rebaño de vacas pardas pastando en el prado verde el día de la sesión de la cesta" label="El prat el dia de la sessió" eager></x-img>
-      </div>
-      <figcaption><span class="caption">El prado donde se hizo toda la sesión, una mañana de invierno</span><span class="caption-meta">Territorio</span></figcaption>
-    </figure>
-  </div>
+<section class="section section--flush section--tight" aria-label="El prado">
+  <figure class="plate">
+    <div class="plate__media">
+      <x-img slot="panera-arrelat-prat-vaques" ratio="3/2" alt="Rebaño de vacas pardas pastando en el prado verde el día de la sesión de la cesta" label="El prat el dia de la sessió"></x-img>
+    </div>
+    <figcaption><span class="caption">El prado donde se hizo toda la sesión, una mañana de invierno</span><span class="caption-meta">Territorio</span></figcaption>
+  </figure>
 </section>
 
 <section class="section section--linen" aria-labelledby="punt-de-partida">

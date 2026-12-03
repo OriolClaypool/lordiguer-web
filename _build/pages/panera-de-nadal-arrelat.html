@@ -10,16 +10,19 @@
   "priority": 0.8
 }
 -->
-<section class="page-hero">
-  <div class="page-hero__text">
+<section class="page-hero case-open">
+  <div class="page-hero__text case-open__text">
     <p class="eyebrow">Cas · Producte local</p>
     <h1 class="page-title">La panera de Nadal d’<em>Arrela’t</em></h1>
     <p class="page-hero__lead">Treure el producte de l’estudi i portar-lo al prat: el cistell de vímet sencer i cada elaborador fotografiats a les mans, amb llum natural d’hivern i el ramat pasturant al darrere.</p>
   </div>
-</section>
-
-<section class="section section--flush section--tight" aria-label="Fitxa i obertura">
-  <dl class="case-facts">
+  <figure class="frame case-open__media">
+    <div class="frame__media" style="aspect-ratio: 2/3">
+      <x-img slot="panera-arrelat-cistell-mans" ratio="2/3" alt="Mans sostenint la panera de Nadal d’Arrela’t amb tots els productes al prat i vaques al fons" label="El lot complet, presentat a les mans" eager sizes="(max-width: 1020px) 94vw, 480px"></x-img>
+    </div>
+    <figcaption><span class="caption">El lot complet, presentat a les mans</span><span class="caption-meta">Conjunt</span></figcaption>
+  </figure>
+  <dl class="case-facts case-facts--open">
     <div>
       <dt>Projecte</dt>
       <dd>Arrela’t<small>Sector primari català · <a href="https://arrelat.cat/" rel="noopener">arrelat.cat</a> · <a href="https://www.instagram.com/arrela_t_/" rel="noopener">@arrela_t_</a></small></dd>
@@ -37,21 +40,15 @@
       <dd>Graó <a href="/serveis/#preus">Per començar</a><small>Des de {{preu:per-comencar}}</small></dd>
     </div>
   </dl>
+</section>
 
-  <div class="spread spread--4-9" style="margin-top: clamp(28px, 4vw, 48px)">
-    <figure class="frame">
-      <div class="frame__media" style="aspect-ratio: 2/3">
-        <x-img slot="panera-arrelat-cistell-mans" ratio="2/3" alt="Mans sostenint la panera de Nadal d’Arrela’t amb tots els productes al prat i vaques al fons" label="La panera d’Arrela’t sencera" eager></x-img>
-      </div>
-      <figcaption><span class="caption">El lot complet, presentat a les mans</span><span class="caption-meta">Conjunt</span></figcaption>
-    </figure>
-    <figure class="frame">
-      <div class="frame__media" style="aspect-ratio: 3/2">
-        <x-img slot="panera-arrelat-prat-vaques" ratio="3/2" alt="Ramat de vaques brunes pasturant al prat verd el dia de la sessió de la panera" label="El prat el dia de la sessió" eager></x-img>
-      </div>
-      <figcaption><span class="caption">El prat on es va fer tota la sessió, un matí d’hivern</span><span class="caption-meta">Territori</span></figcaption>
-    </figure>
-  </div>
+<section class="section section--flush section--tight" aria-label="El prat">
+  <figure class="plate">
+    <div class="plate__media">
+      <x-img slot="panera-arrelat-prat-vaques" ratio="3/2" alt="Ramat de vaques brunes pasturant al prat verd el dia de la sessió de la panera" label="El prat el dia de la sessió"></x-img>
+    </div>
+    <figcaption><span class="caption">El prat on es va fer tota la sessió, un matí d’hivern</span><span class="caption-meta">Territori</span></figcaption>
+  </figure>
 </section>
 
 <section class="section section--linen" aria-labelledby="punt-de-partida">

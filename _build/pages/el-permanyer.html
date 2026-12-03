@@ -10,16 +10,19 @@
   "priority": 0.8
 }
 -->
-<section class="page-hero">
-  <div class="page-hero__text">
+<section class="page-hero case-open">
+  <div class="page-hero__text case-open__text">
     <p class="eyebrow">Cas · Turisme rural</p>
     <h1 class="page-title">El <em>Permanyer</em></h1>
     <p class="page-hero__lead">Dos dies en una masia del Lluçanès per fotografiar i gravar com s’hi viu del matí al vespre, i refer el perfil d’Instagram perquè qui hi entra per primer cop entengui els espais i com reservar.</p>
   </div>
-</section>
-
-<section class="section section--flush section--tight" aria-label="Fitxa i obertura">
-  <dl class="case-facts">
+  <figure class="frame case-open__media">
+    <div class="frame__media" style="aspect-ratio: 2/3">
+      <x-img slot="el-permanyer-esmorzar-suc" ratio="2/3" alt="Mà agafant un got de suc de taronja a l’esmorzar exterior amb la masia al fons" label="L’esmorzar a fora, amb la casa de pedra al fons" eager sizes="(max-width: 1020px) 94vw, 480px"></x-img>
+    </div>
+    <figcaption><span class="caption">L’esmorzar a fora, amb la casa de pedra al fons</span><span class="caption-meta">Matí</span></figcaption>
+  </figure>
+  <dl class="case-facts case-facts--open">
     <div>
       <dt>Client</dt>
       <dd>El Permanyer<small>Sant Bartomeu del Grau, Lluçanès · <a href="https://www.elpermanyer.com/" rel="noopener">elpermanyer.com</a> · <a href="https://www.instagram.com/elpermanyer/" rel="noopener">@elpermanyer</a></small></dd>
@@ -37,8 +40,10 @@
       <dd>Graó <a href="/serveis/#preus">Complet</a><small>Des de {{preu:complet}}</small></dd>
     </div>
   </dl>
+</section>
 
-  <figure class="plate" style="margin-top: clamp(28px, 4vw, 48px)">
+<section class="section section--flush section--tight" aria-label="La masia">
+  <figure class="plate">
     <div class="plate__media">
       <x-img slot="el-permanyer-masia" ratio="3/2" alt="La façana de pedra de la masia d’El Permanyer amb l’era i dues gandules al sol" label="La masia d’El Permanyer" eager></x-img>
     </div>
@@ -65,8 +70,8 @@
   <div class="photo-stream">
     <div class="diptych">
       <figure class="frame">
-        <div class="frame__media"><x-img slot="el-permanyer-esmorzar-suc" ratio="2/3" alt="Mà agafant un got de suc de taronja a l’esmorzar exterior amb la masia al fons" label="Esmorzar al sol"></x-img></div>
-        <figcaption><span class="caption">L’esmorzar a fora, amb la casa de pedra al fons</span><span class="caption-meta">Matí</span></figcaption>
+        <div class="frame__media"><x-img slot="el-permanyer-esmorzar-pedra" ratio="2/3" alt="Taula exterior per a dos davant el mur de pedra de la masia" label="Taula davant la pedra"></x-img></div>
+        <figcaption><span class="caption">Racons tranquils al peu de la façana</span><span class="caption-meta">Matí</span></figcaption>
       </figure>
       <figure class="frame">
         <div class="frame__media"><x-img slot="el-permanyer-esmorzar-quadres" ratio="2/3" alt="Pa torrat, suc, cafè i fuet sobre estovalles de quadres amb ombres de matí" label="Taula d’esmorzar"></x-img></div>
@@ -93,17 +98,6 @@
       <figure class="frame">
         <div class="frame__media" style="aspect-ratio: 2/3"><x-img slot="el-permanyer-fusta-embotits" ratio="2/3" alt="Fusta d’embotits i formatge amb copes de vi negre" label="Producte de la zona a taula"></x-img></div>
         <figcaption><span class="caption">Embotits, formatge i vi a l’ombra</span><span class="caption-meta">Sobretaula</span></figcaption>
-      </figure>
-    </div>
-
-    <div class="diptych">
-      <figure class="frame">
-        <div class="frame__media"><x-img slot="el-permanyer-esmorzar-pedra" ratio="2/3" alt="Taula exterior per a dos davant el mur de pedra de la masia" label="Taula davant la pedra"></x-img></div>
-        <figcaption><span class="caption">Racons tranquils al peu de la façana</span><span class="caption-meta">Exterior</span></figcaption>
-      </figure>
-      <figure class="frame">
-        <div class="frame__media"><x-img slot="el-permanyer-piscina-migdia" ratio="2/3" alt="Hoste assegut a la vora de la piscina mirant el jardí i la casa" label="Descans a la piscina"></x-img></div>
-        <figcaption><span class="caption">La casa sempre present des de la zona de bany</span><span class="caption-meta">Jardí</span></figcaption>
       </figure>
     </div>
   </div>

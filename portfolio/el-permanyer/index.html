@@ -28,7 +28,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/libre-caslon-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=ec066da7">
+<link rel="stylesheet" href="/assets/css/site.css?v=bd37bd3e">
 <script>(function(d){if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('js-anim');setTimeout(function(){d.classList.remove('js-anim')},2500)}})(document.documentElement)</script>
 <script type="application/ld+json">
 {
@@ -215,16 +215,19 @@
 </div>
 <main id="contingut">
 <nav class="crumbs" aria-label="Ruta"><ol><li><a href="/">Inici</a></li><li><a href="/portfolio/">Portfolio</a></li><li aria-current="page">El Permanyer</li></ol></nav>
-<section class="page-hero">
-  <div class="page-hero__text">
+<section class="page-hero case-open">
+  <div class="page-hero__text case-open__text">
     <p class="eyebrow">Cas · Turisme rural</p>
     <h1 class="page-title">El <em>Permanyer</em></h1>
     <p class="page-hero__lead">Dos dies en una masia del Lluçanès per fotografiar i gravar com s’hi viu del matí al vespre, i refer el perfil d’Instagram perquè qui hi entra per primer cop entengui els espais i com reservar.</p>
   </div>
-</section>
-
-<section class="section section--flush section--tight" aria-label="Fitxa i obertura">
-  <dl class="case-facts">
+  <figure class="frame case-open__media">
+    <div class="frame__media" style="aspect-ratio: 2/3">
+      <img class="fill" src="/assets/img/el-permanyer-esmorzar-suc.jpg" srcset="/assets/img/el-permanyer-esmorzar-suc-sm.jpg 800w, /assets/img/el-permanyer-esmorzar-suc.jpg 1200w" sizes="(max-width: 1020px) 94vw, 480px" alt="Mà agafant un got de suc de taronja a l’esmorzar exterior amb la masia al fons" width="1200" height="1800" loading="eager" fetchpriority="high" decoding="async">
+    </div>
+    <figcaption><span class="caption">L’esmorzar a fora, amb la casa de pedra al fons</span><span class="caption-meta">Matí</span></figcaption>
+  </figure>
+  <dl class="case-facts case-facts--open">
     <div>
       <dt>Client</dt>
       <dd>El Permanyer<small>Sant Bartomeu del Grau, Lluçanès · <a href="https://www.elpermanyer.com/" rel="noopener">elpermanyer.com</a> · <a href="https://www.instagram.com/elpermanyer/" rel="noopener">@elpermanyer</a></small></dd>
@@ -242,8 +245,10 @@
       <dd>Graó <a href="/serveis/#preus">Complet</a><small>Des de 950 €</small></dd>
     </div>
   </dl>
+</section>
 
-  <figure class="plate" style="margin-top: clamp(28px, 4vw, 48px)">
+<section class="section section--flush section--tight" aria-label="La masia">
+  <figure class="plate">
     <div class="plate__media">
       <img class="fill" src="/assets/img/el-permanyer-masia.jpg" srcset="/assets/img/el-permanyer-masia-sm.jpg 800w, /assets/img/el-permanyer-masia.jpg 1600w" sizes="(max-width: 760px) 94vw, 1088px" alt="La façana de pedra de la masia d’El Permanyer amb l’era i dues gandules al sol" width="1600" height="1067" loading="eager" fetchpriority="high" decoding="async">
     </div>
@@ -270,8 +275,8 @@
   <div class="photo-stream">
     <div class="diptych">
       <figure class="frame">
-        <div class="frame__media"><img class="fill" src="/assets/img/el-permanyer-esmorzar-suc.jpg" srcset="/assets/img/el-permanyer-esmorzar-suc-sm.jpg 800w, /assets/img/el-permanyer-esmorzar-suc.jpg 1200w" sizes="(max-width: 760px) 94vw, 540px" alt="Mà agafant un got de suc de taronja a l’esmorzar exterior amb la masia al fons" width="1200" height="1800" loading="lazy" decoding="async"></div>
-        <figcaption><span class="caption">L’esmorzar a fora, amb la casa de pedra al fons</span><span class="caption-meta">Matí</span></figcaption>
+        <div class="frame__media"><img class="fill" src="/assets/img/el-permanyer-esmorzar-pedra.jpg" srcset="/assets/img/el-permanyer-esmorzar-pedra-sm.jpg 800w, /assets/img/el-permanyer-esmorzar-pedra.jpg 1200w" sizes="(max-width: 760px) 94vw, 540px" alt="Taula exterior per a dos davant el mur de pedra de la masia" width="1200" height="1800" loading="lazy" decoding="async"></div>
+        <figcaption><span class="caption">Racons tranquils al peu de la façana</span><span class="caption-meta">Matí</span></figcaption>
       </figure>
       <figure class="frame">
         <div class="frame__media"><img class="fill" src="/assets/img/el-permanyer-esmorzar-quadres.jpg" srcset="/assets/img/el-permanyer-esmorzar-quadres-sm.jpg 800w, /assets/img/el-permanyer-esmorzar-quadres.jpg 1200w" sizes="(max-width: 760px) 94vw, 540px" alt="Pa torrat, suc, cafè i fuet sobre estovalles de quadres amb ombres de matí" width="1200" height="1800" loading="lazy" decoding="async"></div>
@@ -298,17 +303,6 @@
       <figure class="frame">
         <div class="frame__media" style="aspect-ratio: 2/3"><img class="fill" src="/assets/img/el-permanyer-fusta-embotits.jpg" srcset="/assets/img/el-permanyer-fusta-embotits-sm.jpg 800w, /assets/img/el-permanyer-fusta-embotits.jpg 1200w" sizes="(max-width: 760px) 94vw, 540px" alt="Fusta d’embotits i formatge amb copes de vi negre" width="1200" height="1800" loading="lazy" decoding="async"></div>
         <figcaption><span class="caption">Embotits, formatge i vi a l’ombra</span><span class="caption-meta">Sobretaula</span></figcaption>
-      </figure>
-    </div>
-
-    <div class="diptych">
-      <figure class="frame">
-        <div class="frame__media"><img class="fill" src="/assets/img/el-permanyer-esmorzar-pedra.jpg" srcset="/assets/img/el-permanyer-esmorzar-pedra-sm.jpg 800w, /assets/img/el-permanyer-esmorzar-pedra.jpg 1200w" sizes="(max-width: 760px) 94vw, 540px" alt="Taula exterior per a dos davant el mur de pedra de la masia" width="1200" height="1800" loading="lazy" decoding="async"></div>
-        <figcaption><span class="caption">Racons tranquils al peu de la façana</span><span class="caption-meta">Exterior</span></figcaption>
-      </figure>
-      <figure class="frame">
-        <div class="frame__media"><img class="fill" src="/assets/img/el-permanyer-piscina-migdia.jpg" srcset="/assets/img/el-permanyer-piscina-migdia-sm.jpg 800w, /assets/img/el-permanyer-piscina-migdia.jpg 1200w" sizes="(max-width: 760px) 94vw, 540px" alt="Hoste assegut a la vora de la piscina mirant el jardí i la casa" width="1200" height="1800" loading="lazy" decoding="async"></div>
-        <figcaption><span class="caption">La casa sempre present des de la zona de bany</span><span class="caption-meta">Jardí</span></figcaption>
       </figure>
     </div>
   </div>
