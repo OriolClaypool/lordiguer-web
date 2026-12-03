@@ -624,29 +624,26 @@ def primary_topic(a):
     return TOPICS[key], tone
 
 
-def guide_card(a, num=None, heading="h3"):
-    tags = " ".join(a.get("tags", []))
-    label, tone = primary_topic(a)
-    num_html = f'<span class="guide-card__n">Guia {num:02d}</span>' if num is not None else f'<span class="guide-card__n">{esc(a.get("category", "Guia"))}</span>'
-    secondary = [TOPICS[t] for t in a.get("tags", []) if t in TOPICS and TOPICS[t] != label][:2]
-    extra_tags = "".join(f'<span class="guide-card__subtag">{esc(x)}</span>' for x in secondary)
-    return (
-        f'<article class="guide-card guide-card--{tone}" data-tags="{tags}">'
-        f'<a class="guide-card__link" href="{a["path"]}">'
-        f'<div class="guide-card__meta">{num_html}'
-        f'<span class="guide-card__tag guide-card__tag--{tone}">{esc(label)}</span>'
-        f'{extra_tags}'
-        f'<span class="guide-card__time">{a["minutes"]} min</span></div>'
-        f'<{heading} class="guide-card__title">{esc(a["title"])}</{heading}>'
-        f'<p class="guide-card__excerpt">{esc(a["description"])}</p>'
-        f'<span class="guide-card__more">Llegir la guia {ARROW}</span>'
-        f'</a></article>'
-    )
-
-
-def guide_grid(articles, cols=2, numbered=False):
-    cards = [guide_card(a, num=(i + 1 if numbered else None)) for i, a in enumerate(articles)]
-    return f'<div class="guide-grid guide-grid--{cols}">' + "".join(cards) + "</div>"
+def guide_index(articles, numbered=False):
+    """Índex de guies en files: una sola etiqueta de color, títol, extracte i temps."""
+    rows = []
+    for i, a in enumerate(articles, start=1):
+        label, tone = primary_topic(a)
+        num = f'<span class="guide-row__n">{i:02d}</span>' if numbered else ""
+        rows.append(
+            f'<li data-tags="{" ".join(a.get("tags", []))}"><a class="guide-row" href="{a["path"]}">'
+            f'{num}'
+            f'<span class="guide-row__tag guide-card__tag guide-card__tag--{tone}">{esc(label)}</span>'
+            f'<span class="guide-row__main">'
+            f'<strong class="guide-row__title">{esc(a["title"])}</strong>'
+            f'<span class="guide-row__desc">{esc(a["description"])}</span>'
+            f'</span>'
+            f'<span class="guide-row__end"><span class="guide-row__time">{a["minutes"]} min</span>'
+            f'<span class="svc__arrow" aria-hidden="true">{ARROW}</span></span>'
+            f'</a></li>'
+        )
+    cls = "guide-index" if numbered else "guide-index guide-index--plain"
+    return f'<ol class="{cls}">' + "".join(rows) + "</ol>"
 
 
 def diari_home(articles, limit=4):
@@ -657,22 +654,7 @@ def diari_home(articles, limit=4):
             break
         if a not in chosen:
             chosen.append(a)
-    rows = []
-    for i, a in enumerate(chosen[:limit], start=1):
-        label, tone = primary_topic(a)
-        rows.append(
-            f'<li><a class="guide-row" href="{a["path"]}">'
-            f'<span class="guide-row__n">{i:02d}</span>'
-            f'<span class="guide-row__tag guide-card__tag--{tone}">{esc(label)}</span>'
-            f'<span class="guide-row__main">'
-            f'<strong class="guide-row__title">{esc(a["title"])}</strong>'
-            f'<span class="guide-row__desc">{esc(a["description"])}</span>'
-            f'</span>'
-            f'<span class="guide-row__end"><span class="guide-row__time">{a["minutes"]} min</span>'
-            f'<span class="svc__arrow" aria-hidden="true">{ARROW}</span></span>'
-            f'</a></li>'
-        )
-    return '<ol class="guide-index">' + "".join(rows) + "</ol>"
+    return guide_index(chosen[:limit], numbered=True)
 
 
 def diari_index(articles):
@@ -687,7 +669,7 @@ def diari_index(articles):
   <h2 class="eyebrow" id="tots-els-articles">Filtra per tipus de negoci o tema</h2>
   <div class="filters" role="group" aria-label="Filtra les guies per negoci o tema">{''.join(chips)}</div>
 </div>
-{guide_grid(articles, cols=2, numbered=True)}
+{guide_index(articles)}
 <p class="filters__empty" hidden>No hi ha cap guia d’aquest tema.</p>"""
 
 
@@ -696,7 +678,7 @@ def article_cards(articles, limit):
 
 
 def article_rows(articles):
-    return guide_grid(articles, cols=3, numbered=False)
+    return guide_index(articles)
 
 
 def ig_url(handle):
@@ -1239,7 +1221,7 @@ def article_body(meta, body, articles):
     <h2 class="eyebrow" id="mes-diari">Altres guies per al teu negoci</h2>
     <a class="text-link" href="/diari/">Totes les guies {ARROW}</a>
   </div>
-  {guide_grid(rel, cols=3)}
+  {guide_index(rel)}
 </section>"""
     toc_html = ""
     if len(toc) > 2:
@@ -1252,8 +1234,10 @@ def article_body(meta, body, articles):
         ratio = rp.get("ratio", "3/2")
         cap = esc(rp.get("caption", ""))
         cmeta = esc(rp.get("meta", "Cas real"))
+        w, h = (float(x) for x in ratio.split("/"))
+        vcls = " article-photo--v" if h > w else ""
         photo_html = (
-            f'\n  <figure class="plate article-photo">'
+            f'\n  <figure class="plate article-photo{vcls}">'
             f'<div class="plate__media" style="aspect-ratio: {ratio}">'
             f'<x-img slot="{rp["slot"]}" ratio="{ratio}" alt="{esc(rp["alt"])}" label="{esc(rp["alt"])}" eager></x-img>'
             f'</div>'

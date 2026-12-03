@@ -382,7 +382,7 @@
       });
     });
   }
-  bindFilterGroup('.diari', '.guide-card');
+  bindFilterGroup('.diari', '.guide-index > li');
   bindFilterGroup('[data-archive]', '.archive-card');
 
   /* ---------- Animacions suaus i variades ---------- */
