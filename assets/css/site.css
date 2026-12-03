@@ -454,6 +454,7 @@ html:not(.is-local) .ba:not(:has(.frame:not(.is-pending))) { display: none !impo
   color: var(--graphite);
   max-width: 40rem;
 }
+.page-hero__more { font-size: 1.02rem; line-height: 1.62; color: var(--graphite); max-width: 40rem; margin-top: -4px; }
 .page-hero__side { margin-top: 18px; max-width: 38rem; display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
 .page-hero__side p { font-size: 1.125rem; line-height: 1.62; color: var(--graphite); }
 

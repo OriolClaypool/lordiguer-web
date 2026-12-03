@@ -34,14 +34,14 @@ a la web publicada no surt.
 | `el-permanyer-taula-porxo` | 3/2 | Taula parada sota el porxo | /, /diari/fotos-restaurant-amb-el-mobil/, /es/, /es/portfolio/el-permanyer/, /portfolio/, /portfolio/el-permanyer/ | foto |
 | `equip-oriol` | 4/5 | Retrat de l’Oriol | /qui-som/ | pendent |
 | `equip-paula` | 4/5 | Retrat de la Paula | /qui-som/ | pendent |
-| `panera-arrelat-blat-escairat` | 2/3 | Producte de proximitat | /comerc-proximitat/, /diari/fotografiar-lots-de-nadal/, /es/comercio-de-proximidad/, /es/portfolio/cesta-de-navidad-arrelat/, /es/productores/, /portfolio/, /portfolio/panera-de-nadal-arrelat/, /productors/ | foto |
-| `panera-arrelat-cistell-mans` | 2/3 | La panera de Nadal d’Arrela’t | /, /campanya-de-nadal/, /comerc-proximitat/, /diari/fotografiar-lots-de-nadal/, /es/, /es/comercio-de-proximidad/, /es/portfolio/cesta-de-navidad-arrelat/, /es/productores/, /portfolio/, /portfolio/panera-de-nadal-arrelat/, /productors/ | foto |
-| `panera-arrelat-melmelada` | 2/3 | Melmelada de gerds Red Passion | /diari/campanya-de-nadal-petit-negoci/, /es/portfolio/cesta-de-navidad-arrelat/, /portfolio/, /portfolio/panera-de-nadal-arrelat/ | foto |
+| `panera-arrelat-blat-escairat` | 2/3 | Blat forment escairat Mas Terricabras | /diari/fotografiar-lots-de-nadal/, /es/portfolio/cesta-de-navidad-arrelat/, /portfolio/, /portfolio/panera-de-nadal-arrelat/ | foto |
+| `panera-arrelat-cistell-mans` | 2/3 | La panera de Nadal d’Arrela’t | /, /campanya-de-nadal/, /diari/fotografiar-lots-de-nadal/, /es/, /es/portfolio/cesta-de-navidad-arrelat/, /portfolio/, /portfolio/panera-de-nadal-arrelat/ | foto |
+| `panera-arrelat-melmelada` | 2/3 | Melmelada de gerds Red Passion | /diari/campanya-de-nadal-petit-negoci/, /es/portfolio/cesta-de-navidad-arrelat/, /es/productores/, /portfolio/, /portfolio/panera-de-nadal-arrelat/, /productors/ | foto |
 | `panera-arrelat-prat-vaques` | 3/2 | El prat el dia de la sessió | /diari/que-explicar-producte-local-xarxes/, /es/portfolio/cesta-de-navidad-arrelat/, /es/productores/, /portfolio/, /portfolio/panera-de-nadal-arrelat/, /productors/ | foto |
-| `panera-arrelat-torro` | 2/3 | Detall de torró artesà | /campanya-de-nadal/, /diari/fotografiar-lots-de-nadal/, /es/portfolio/cesta-de-navidad-arrelat/, /portfolio/, /portfolio/panera-de-nadal-arrelat/ | foto |
+| `panera-arrelat-torro` | 2/3 | Detall de torró artesà | /campanya-de-nadal/, /comerc-proximitat/, /diari/fotografiar-lots-de-nadal/, /es/comercio-de-proximidad/, /es/portfolio/cesta-de-navidad-arrelat/, /portfolio/, /portfolio/panera-de-nadal-arrelat/ | foto |
 | `panera-arrelat-us-1` | 9/16 | Captura · publicació 1 | /portfolio/panera-de-nadal-arrelat/ | pendent |
 | `panera-arrelat-us-2` | 9/16 | Captura · publicació 2 | /portfolio/panera-de-nadal-arrelat/ | pendent |
-| `panera-arrelat-vi-herba` | 2/3 | Productors i cellers | /, /404.html, /diari/preparar-celler-sessio-fotos-video/, /es/, /es/portfolio/cesta-de-navidad-arrelat/, /es/servicios/, /fotografia/, /portfolio/, /portfolio/panera-de-nadal-arrelat/, /serveis/ | foto |
+| `panera-arrelat-vi-herba` | 2/3 | Productors i cellers | /, /404.html, /diari/preparar-celler-sessio-fotos-video/, /es/, /es/portfolio/cesta-de-navidad-arrelat/, /es/productores/, /es/servicios/, /fotografia/, /portfolio/, /portfolio/panera-de-nadal-arrelat/, /productors/, /serveis/ | foto |
 | `panera-arrelat-vi-mans` | 2/3 | Vi Ça Liula a les mans | /, /es/, /es/portfolio/cesta-de-navidad-arrelat/, /es/productores/, /es/servicios/, /portfolio/panera-de-nadal-arrelat/, /productors/, /serveis/ | foto |
-| `panera-arrelat-xocolata` | 2/3 | Xocolata Negra 70 % Sant Cacau | /es/portfolio/cesta-de-navidad-arrelat/, /portfolio/panera-de-nadal-arrelat/ | foto |
+| `panera-arrelat-xocolata` | 2/3 | Lots i regals | /comerc-proximitat/, /es/comercio-de-proximidad/, /es/portfolio/cesta-de-navidad-arrelat/, /portfolio/panera-de-nadal-arrelat/ | foto |
 | `video-hero` (accepta vídeo) | 16/9 | Vídeo en bucle d’un rodatge | /video/ | pendent |
