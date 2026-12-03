@@ -13,6 +13,7 @@ a la web publicada no surt.
 | `comunitat-mans` (accepta vídeo) | 9/16 | Clip vertical 9:16 · unes mans treballant | /comunitat/ | pendent |
 | `cooperatives-hero` | 3/2 | Socis d’una cooperativa durant la collita | /cooperatives/ | pendent |
 | `el-permanyer-cuina` | 3/2 | Cuina d’una de les cases | /es/portfolio/el-permanyer/, /portfolio/, /portfolio/el-permanyer/ | foto |
+| `el-permanyer-dinar-taula` | 2/3 | Taula parada sota el porxo | /es/restaurantes/, /restaurants/ | foto |
 | `el-permanyer-dinar-video` (accepta vídeo) | 9/16 | Clip · el dinar | /portfolio/el-permanyer/ | pendent |
 | `el-permanyer-esmorzar-pedra` | 2/3 | Turisme rural | /, /404.html, /es/, /es/portfolio/el-permanyer/, /es/servicios/, /portfolio/, /portfolio/el-permanyer/, /serveis/ | foto |
 | `el-permanyer-esmorzar-quadres` | 2/3 | Taula d’esmorzar | /es/portfolio/el-permanyer/, /fotografia/, /portfolio/, /portfolio/el-permanyer/ | foto |
@@ -31,7 +32,7 @@ a la web publicada no surt.
 | `el-permanyer-porxo-vall` | 3/2 | Porxo, barbacoa i vall | /diari/web-propia-o-booking-reserva-directa/, /es/portfolio/el-permanyer/, /portfolio/, /portfolio/el-permanyer/ | foto |
 | `el-permanyer-sala-arcs` | 3/2 | Sala d’estar i menjador | /diari/preparar-casa-rural-sessio-fotos/, /es/portfolio/el-permanyer/, /es/servicios/, /fotografia/, /portfolio/, /portfolio/el-permanyer/, /serveis/ | foto |
 | `el-permanyer-taula-exterior` | 16/9 | Esmorzar al sol davant la pedra | /qui-som/ | foto |
-| `el-permanyer-taula-porxo` | 3/2 | Taula parada sota el porxo | /, /diari/fotos-restaurant-amb-el-mobil/, /es/, /es/portfolio/el-permanyer/, /es/restaurantes/, /portfolio/, /portfolio/el-permanyer/, /restaurants/ | foto |
+| `el-permanyer-taula-porxo` | 3/2 | Taula parada sota el porxo | /, /diari/fotos-restaurant-amb-el-mobil/, /es/, /es/portfolio/el-permanyer/, /portfolio/, /portfolio/el-permanyer/ | foto |
 | `equip-oriol` | 4/5 | Retrat de l’Oriol | /qui-som/ | pendent |
 | `equip-paula` | 4/5 | Retrat de la Paula | /qui-som/ | pendent |
 | `panera-arrelat-blat-escairat` | 2/3 | Producte de proximitat | /, /comerc-proximitat/, /diari/fotografiar-lots-de-nadal/, /es/, /es/comercio-de-proximidad/, /es/portfolio/cesta-de-navidad-arrelat/, /es/productores/, /portfolio/, /portfolio/panera-de-nadal-arrelat/, /productors/ | foto |

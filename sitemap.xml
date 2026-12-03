@@ -3,7 +3,7 @@
   <url><loc>https://lordiguer.cat/</loc><lastmod>2026-11-29</lastmod><priority>1.0</priority><xhtml:link rel="alternate" hreflang="ca" href="https://lordiguer.cat/"/><xhtml:link rel="alternate" hreflang="es" href="https://lordiguer.cat/es/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://lordiguer.cat/"/></url>
   <url><loc>https://lordiguer.cat/cooperatives/</loc><lastmod>2026-11-29</lastmod><priority>0.9</priority><xhtml:link rel="alternate" hreflang="ca" href="https://lordiguer.cat/cooperatives/"/><xhtml:link rel="alternate" hreflang="es" href="https://lordiguer.cat/es/cooperativas/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://lordiguer.cat/cooperatives/"/></url>
   <url><loc>https://lordiguer.cat/productors/</loc><lastmod>2026-11-29</lastmod><priority>0.9</priority><xhtml:link rel="alternate" hreflang="ca" href="https://lordiguer.cat/productors/"/><xhtml:link rel="alternate" hreflang="es" href="https://lordiguer.cat/es/productores/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://lordiguer.cat/productors/"/></url>
-  <url><loc>https://lordiguer.cat/restaurants/</loc><lastmod>2026-11-29</lastmod><priority>0.9</priority><xhtml:link rel="alternate" hreflang="ca" href="https://lordiguer.cat/restaurants/"/><xhtml:link rel="alternate" hreflang="es" href="https://lordiguer.cat/es/restaurantes/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://lordiguer.cat/restaurants/"/></url>
+  <url><loc>https://lordiguer.cat/restaurants/</loc><lastmod>2026-12-03</lastmod><priority>0.9</priority><xhtml:link rel="alternate" hreflang="ca" href="https://lordiguer.cat/restaurants/"/><xhtml:link rel="alternate" hreflang="es" href="https://lordiguer.cat/es/restaurantes/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://lordiguer.cat/restaurants/"/></url>
   <url><loc>https://lordiguer.cat/serveis/</loc><lastmod>2026-11-29</lastmod><priority>0.9</priority><xhtml:link rel="alternate" hreflang="ca" href="https://lordiguer.cat/serveis/"/><xhtml:link rel="alternate" hreflang="es" href="https://lordiguer.cat/es/servicios/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://lordiguer.cat/serveis/"/></url>
   <url><loc>https://lordiguer.cat/turisme-rural/</loc><lastmod>2026-11-29</lastmod><priority>0.9</priority><xhtml:link rel="alternate" hreflang="ca" href="https://lordiguer.cat/turisme-rural/"/><xhtml:link rel="alternate" hreflang="es" href="https://lordiguer.cat/es/turismo-rural/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://lordiguer.cat/turisme-rural/"/></url>
   <url><loc>https://lordiguer.cat/campanya-de-nadal/</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
@@ -14,7 +14,7 @@
   <url><loc>https://lordiguer.cat/es/servicios/</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority><xhtml:link rel="alternate" hreflang="ca" href="https://lordiguer.cat/serveis/"/><xhtml:link rel="alternate" hreflang="es" href="https://lordiguer.cat/es/servicios/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://lordiguer.cat/serveis/"/></url>
   <url><loc>https://lordiguer.cat/fotografia/</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://lordiguer.cat/portfolio/</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
-  <url><loc>https://lordiguer.cat/portfolio/el-permanyer/</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority><xhtml:link rel="alternate" hreflang="ca" href="https://lordiguer.cat/portfolio/el-permanyer/"/><xhtml:link rel="alternate" hreflang="es" href="https://lordiguer.cat/es/portfolio/el-permanyer/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://lordiguer.cat/portfolio/el-permanyer/"/></url>
+  <url><loc>https://lordiguer.cat/portfolio/el-permanyer/</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority><xhtml:link rel="alternate" hreflang="ca" href="https://lordiguer.cat/portfolio/el-permanyer/"/><xhtml:link rel="alternate" hreflang="es" href="https://lordiguer.cat/es/portfolio/el-permanyer/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://lordiguer.cat/portfolio/el-permanyer/"/></url>
   <url><loc>https://lordiguer.cat/portfolio/panera-de-nadal-arrelat/</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority><xhtml:link rel="alternate" hreflang="ca" href="https://lordiguer.cat/portfolio/panera-de-nadal-arrelat/"/><xhtml:link rel="alternate" hreflang="es" href="https://lordiguer.cat/es/portfolio/cesta-de-navidad-arrelat/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://lordiguer.cat/portfolio/panera-de-nadal-arrelat/"/></url>
   <url><loc>https://lordiguer.cat/video/</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://lordiguer.cat/xarxes-socials/</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
@@ -25,51 +25,51 @@
   <url><loc>https://lordiguer.cat/es/contacto/</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority><xhtml:link rel="alternate" hreflang="ca" href="https://lordiguer.cat/contacte/"/><xhtml:link rel="alternate" hreflang="es" href="https://lordiguer.cat/es/contacto/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://lordiguer.cat/contacte/"/></url>
   <url><loc>https://lordiguer.cat/es/cooperativas/</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority><xhtml:link rel="alternate" hreflang="ca" href="https://lordiguer.cat/cooperatives/"/><xhtml:link rel="alternate" hreflang="es" href="https://lordiguer.cat/es/cooperativas/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://lordiguer.cat/cooperatives/"/></url>
   <url><loc>https://lordiguer.cat/es/productores/</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority><xhtml:link rel="alternate" hreflang="ca" href="https://lordiguer.cat/productors/"/><xhtml:link rel="alternate" hreflang="es" href="https://lordiguer.cat/es/productores/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://lordiguer.cat/productors/"/></url>
-  <url><loc>https://lordiguer.cat/es/restaurantes/</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority><xhtml:link rel="alternate" hreflang="ca" href="https://lordiguer.cat/restaurants/"/><xhtml:link rel="alternate" hreflang="es" href="https://lordiguer.cat/es/restaurantes/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://lordiguer.cat/restaurants/"/></url>
+  <url><loc>https://lordiguer.cat/es/restaurantes/</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority><xhtml:link rel="alternate" hreflang="ca" href="https://lordiguer.cat/restaurants/"/><xhtml:link rel="alternate" hreflang="es" href="https://lordiguer.cat/es/restaurantes/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://lordiguer.cat/restaurants/"/></url>
   <url><loc>https://lordiguer.cat/es/turismo-rural/</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority><xhtml:link rel="alternate" hreflang="ca" href="https://lordiguer.cat/turisme-rural/"/><xhtml:link rel="alternate" hreflang="es" href="https://lordiguer.cat/es/turismo-rural/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://lordiguer.cat/turisme-rural/"/></url>
   <url><loc>https://lordiguer.cat/qui-som/</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://lordiguer.cat/es/portfolio/cesta-de-navidad-arrelat/</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority><xhtml:link rel="alternate" hreflang="ca" href="https://lordiguer.cat/portfolio/panera-de-nadal-arrelat/"/><xhtml:link rel="alternate" hreflang="es" href="https://lordiguer.cat/es/portfolio/cesta-de-navidad-arrelat/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://lordiguer.cat/portfolio/panera-de-nadal-arrelat/"/></url>
-  <url><loc>https://lordiguer.cat/es/portfolio/el-permanyer/</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority><xhtml:link rel="alternate" hreflang="ca" href="https://lordiguer.cat/portfolio/el-permanyer/"/><xhtml:link rel="alternate" hreflang="es" href="https://lordiguer.cat/es/portfolio/el-permanyer/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://lordiguer.cat/portfolio/el-permanyer/"/></url>
-  <url><loc>https://lordiguer.cat/on-treballem/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/alt-camp/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/alt-penedes/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/alt-urgell/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/anoia/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/bages/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/baix-llobregat/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/baix-penedes/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/barcelones/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/es/portfolio/el-permanyer/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority><xhtml:link rel="alternate" hreflang="ca" href="https://lordiguer.cat/portfolio/el-permanyer/"/><xhtml:link rel="alternate" hreflang="es" href="https://lordiguer.cat/es/portfolio/el-permanyer/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://lordiguer.cat/portfolio/el-permanyer/"/></url>
+  <url><loc>https://lordiguer.cat/on-treballem/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/alt-camp/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/alt-penedes/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/alt-urgell/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/anoia/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/bages/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/baix-llobregat/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/baix-penedes/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/barcelones/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
   <url><loc>https://lordiguer.cat/on-treballem/barcelones/disseny-web/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://lordiguer.cat/on-treballem/barcelones/fotografia/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://lordiguer.cat/on-treballem/barcelones/video/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://lordiguer.cat/on-treballem/barcelones/xarxes-socials/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/bergueda/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/bergueda/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
   <url><loc>https://lordiguer.cat/on-treballem/bergueda/disseny-web/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://lordiguer.cat/on-treballem/bergueda/fotografia/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://lordiguer.cat/on-treballem/bergueda/video/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://lordiguer.cat/on-treballem/bergueda/xarxes-socials/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/cerdanya/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/conca-de-barbera/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/garraf/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/garrotxa/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/llucanes/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/maresme/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/moianes/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/osona/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/cerdanya/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/conca-de-barbera/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/garraf/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/garrotxa/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/llucanes/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/maresme/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/moianes/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/osona/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
   <url><loc>https://lordiguer.cat/on-treballem/osona/disseny-web/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://lordiguer.cat/on-treballem/osona/fotografia/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://lordiguer.cat/on-treballem/osona/video/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://lordiguer.cat/on-treballem/osona/xarxes-socials/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/ripolles/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/segarra/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/selva/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/solsones/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/valles-occidental/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/ripolles/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/segarra/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/selva/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/solsones/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/valles-occidental/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
   <url><loc>https://lordiguer.cat/on-treballem/valles-occidental/disseny-web/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://lordiguer.cat/on-treballem/valles-occidental/fotografia/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://lordiguer.cat/on-treballem/valles-occidental/video/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://lordiguer.cat/on-treballem/valles-occidental/xarxes-socials/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://lordiguer.cat/on-treballem/valles-oriental/</loc><lastmod>2026-10-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://lordiguer.cat/on-treballem/valles-oriental/</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
   <url><loc>https://lordiguer.cat/diari/calendari-xarxes-casa-rural/</loc><lastmod>2026-11-29</lastmod><priority>0.5</priority></url>
   <url><loc>https://lordiguer.cat/diari/campanya-de-nadal-petit-negoci/</loc><lastmod>2026-11-29</lastmod><priority>0.5</priority></url>
   <url><loc>https://lordiguer.cat/diari/fitxa-de-google-del-teu-negoci/</loc><lastmod>2026-11-27</lastmod><priority>0.5</priority></url>
